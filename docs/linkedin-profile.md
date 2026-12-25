@@ -31,17 +31,19 @@ Selected highlights:
 - Appointed Chair of the NTS Surface Treatment Competence: screened 14+ European suppliers, built a relational supplier/process database, advised across ASML and KLA (Super Invar 32-5 electroless nickel plating, Tribobond 55 PVD coating PER, YieldStar 500 Stavax recast plan), and authored the in-house Surface Treatment Laboratory (STL) R&D business case.
 - Delivered qualification tooling, hardware, and HIL validation across five ASML platforms (TWINSCAN NXT, NXE:3800, EXE:5000, EXE:5200, YieldStar 500), including leading a multi-engineer EXE:5000 Cable Slab tooling team from CAD to machined cleanroom hardware and leading mockup architecture for a Safety PLC Emulator.
 - Architected NTS's Research Funding Initiative (RFI): built a multi-criteria ranking framework and a 634-triple RDF/OWL 2 semantic knowledge graph to screen ~40 EU/Dutch R&D opportunities (Chips JU, Horizon Europe, Eurostars, NXTGEN) and structure four consortium pilots.
-- Invented PneuAct during my PhD: a fully 3D-printed, non-magnetic, lubricant-free 850 RPM pneumatic stepper actuator safe inside MRI scanners (2 robotics patents, IEEE ICRA & RA-L, featured on Hackaday). Active open-source contributor (170+ GitHub repositories, 490+ stars, Top-3% Stack Overflow with 14k+ reputation).
+- Invented PneuAct during my PhD: a fully 3D-printed, non-magnetic, lubricant-free 850 RPM pneumatic stepper actuator safe inside MRI scanners (2 robotics patents, IEEE ICRA & RA-L, featured on Hackaday), and co-founded PneuRobotics to commercialize MRI-compatible pneumatic surgical robotics alongside translational projects such as PneuARMM.
+- Co-founder of NovoSurface B.V. (novosurface.nl), focused on precision electrochemical surface treatment and finishing for high-tech metal components. Active open-source contributor (240 public GitHub repositories, 1,590+ stars, Top-3% Stack Overflow with 14k+ reputation).
 
 Open to senior technical leadership roles (System Architect, Principal Mechanical/Mechatronics Engineer, Surface Integrity / R&D Lead) and high-impact engineering collaborations across the Netherlands and Europe.
 
-Contact: f.s.farimani@gmail.com | GitHub: github.com/Foadsf
+Website: https://foadsf.github.io/ | Contact: f.s.farimani@gmail.com | GitHub: github.com/Foadsf
 
 ---
 
 ## 3. Featured Section Blueprint (Pin Top 3-4 Items)
 
-1. **GitHub Engineering & Resume Portfolio (`github.com/Foadsf`)** - Highlights 170+ open-source repositories spanning CAD/CAE automation, Python/C# tooling, and FreeCAD/NX workflows.
+1. **Personal Website & Portfolio (`foadsf.github.io`)** - Canonical overview of semiconductor systems, NovoSurface B.V., PneuAct / PneuRobotics, engineering foundations, and role-targeted CVs.
+2. **GitHub Engineering & Resume Portfolio (`github.com/Foadsf`)** - Highlights 240 public repositories (1,590+ stars) spanning CAD/CAE automation, Python/C# tooling, and FreeCAD/NX workflows.
 2. **PneuAct MRI-Compatible Actuator (IEEE RA-L / ICRA + Hackaday Feature)** - Instant visual proof of original hardware invention.
 3. **ASML Technology Conference 2024 Summary Card (Public-Safe One-Pager)** - High-level story of solving the 280 MPa flexure fatigue paradox and achieving 2x lifetime without disclosing confidential details.
 4. **Role-Targeted CV PDF** - Link or upload the PDF matching your active job lane (`v1-systems-rd`, `v6-surface-treatment-materials`, `v7-semiconductor-equipment`, or `v10-robotics-hardware`).
@@ -72,6 +74,11 @@ Precision mechanics, multi-engineer tooling leadership, compliant mechanisms, an
 - Matured NXE:3800 wafer-stage source heat shields and defectivity shields through analytical thermal calculations (wxMaxima), RCW/LCW flow checks, bolt calculations, ANSYS thermal reviews, and full ASML release closure (PDR, CDR, PIR, TPD/PMI, 12NC/BOM).
 - Delivered early mechanical feasibility on ATCM installation guiding and EXE:5000 VES 3-bellow vs. 4-bellow force decouplers (COMVAT supplier data, pressure drop, ANSYS/APDL); automated Siemens NX workflows via NXOpen (C#/Python) and initiated the VDL ETG NX engineering community.
 
+### Co-founder | PneuRobotics
+*Enschede / Apeldoorn, Netherlands*
+
+- Co-founded PneuRobotics to translate and commercialize MRI-compatible pneumatic actuation and surgical-robotics technologies originating from doctoral research (PneuAct) alongside translational clinical projects such as PneuARMM with the University of Twente and Medisch Spectrum Twente.
+
 ### PhD Researcher, Surgical Robotics | University of Twente
 *2014 - 2020 | Enschede, Netherlands*
 
@@ -92,6 +99,11 @@ Control Systems Technology group (Prof. Maarten Steinbuch).
 *2006 - 2009 | Tehran, Iran*
 
 - Designed, simulated, and prototyped tendon-actuated MRI/CT needle-insertion robots with remote-center-of-motion (RCM) kinematics; co-supervised 6+ students, co-authored 4 peer-reviewed publications, and earned 2 robotics patents.
+
+### Lead Mechanical Engineer & Project Manager | Deble Co.
+*2004 - 2005 | Tehran, Iran*
+
+- Led a multidisciplinary team designing and prototyping a robotic plaster (gatch) 3D-printing gantry across SolidWorks architecture, CATIA multidomain dynamics, ANSYS structural FEA, and extrusion trials (alongside B.Sc. Mechanical Engineering at Sharif University of Technology, with internships at ACECR-Sharif and Saipa Press).
 
 ---
 
