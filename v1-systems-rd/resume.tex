@@ -1,6 +1,5 @@
 \documentclass[10pt,a4paper]{article}
-
-\usepackage[margin=0.55in]{geometry}
+\usepackage[margin=0.50in]{geometry}
 \usepackage{enumitem}
 \usepackage{titlesec}
 \usepackage{hyperref}
@@ -9,80 +8,62 @@
 \usepackage{lmodern}
 \usepackage{tabularx}
 
-\definecolor{accent}{HTML}{2B5797}
+\definecolor{accent}{HTML}{123A63}
+\definecolor{muted}{HTML}{4A5D70}
 \hypersetup{colorlinks=true,urlcolor=accent,linkcolor=accent}
 \titleformat{\section}{\large\bfseries\color{accent}}{}{0em}{}[\titlerule]
-\titlespacing*{\section}{0pt}{6pt}{4pt}
-\setlist[itemize]{nosep,left=0pt,label=\textbullet,topsep=2pt}
+\titlespacing*{\section}{0pt}{5pt}{3pt}
+\setlist[itemize]{nosep,left=0pt,label=\textbullet,topsep=1.5pt}
 \pagestyle{empty}
 \setlength{\parindent}{0pt}
 
 \begin{document}
-
 \begin{center}
- {\LARGE\bfseries Foad S. Farimani, PhD} \\[3pt]
- {\small Lead Systems Engineer\enspace$\mid$\enspace Surgical Robotics \& Semiconductor Systems}
- \\[3pt]
- {\footnotesize
-  Apeldoorn, Netherlands\enspace$\mid$\enspace
-  Dutch citizen\enspace$\mid$\enspace
-  +31\,614685010\enspace$\mid$\enspace
-  \href{mailto:f.s.farimani@gmail.com}{f.s.farimani@gmail.com}\enspace$\mid$\enspace
-  \href{https://linkedin.com/in/fsfarimani}{LinkedIn}\enspace$\mid$\enspace
-  \href{https://github.com/Foadsf}{GitHub}
- }
+ {\LARGE\bfseries Foad S. Farimani, PhD} \\[2pt]
+ {\small System Lead Engineer\enspace$\mid$\enspace Precision Systems, Surface Integrity \& R\&D Architecture} \\[2pt]
+ {\footnotesize Apeldoorn, Netherlands\enspace$\mid$\enspace Dutch citizen\enspace$\mid$\enspace +31\,614685010\enspace$\mid$\enspace \href{mailto:f.s.farimani@gmail.com}{f.s.farimani@gmail.com}\enspace$\mid$\enspace \href{https://linkedin.com/in/fsfarimani}{LinkedIn}\enspace$\mid$\enspace \href{https://github.com/Foadsf}{GitHub}}
 \end{center}
 
 \section{Professional Summary}
-Systems engineer with 10+ years delivering precision hardware across ASML's DUV/EUV supply chain and MRI-compatible surgical robotics. At NTS, owns qualification tooling, sensor assembly release, surface treatment strategy, and fatigue root-cause resolution for lithography modules. PhD work produced patented pneumatic actuators for image-guided surgery and peer-reviewed publications in IEEE venues.
-
-\section{Core Competencies}
-\begin{center}
-\small Systems Architecture\enspace$\cdot$\enspace Mechatronics\enspace$\cdot$\enspace Motion Control\enspace$\cdot$\enspace Air Bearings\enspace$\cdot$\enspace Precision Engineering\enspace$\cdot$\enspace MRI-compatible Robotics\enspace$\cdot$\enspace Thermal Management\enspace$\cdot$\enspace Surface Treatment\enspace$\cdot$\enspace EU Grant Writing\enspace$\cdot$\enspace V\&V\enspace$\cdot$\enspace Siemens NX\enspace$\cdot$\enspace Python / C\#
-\end{center}
+Systems engineer with 10+ years delivering qualified hardware across ASML's DUV, EUV, and High-NA supply chain, optical metrology (KLA), and MRI-compatible surgical robotics. Combines root-cause metallurgy, qualification tooling, HIL validation, competence leadership, and EU R\&D strategy from requirements through production release.
 
 \section{Professional Experience}
-
-\textbf{System Lead Engineer} \hfill NTS D\&E, Hengelo \\
-{\small\textit{Tier-1 ASML supplier}} \hfill {\small Mar 2022--Present}
+\textbf{System Lead Engineer \& Surface Treatment Competence Chair} \hfill NTS D\&E, Hengelo \\
+{\small\textit{Tier-1 supplier to ASML, KLA \& high-tech OEMs}} \hfill {\small Mar 2022--Present}
 \begin{itemize}
- \item Owned qualification tooling workstreams for ASML lithography modules, translating pressure decay, particle validation, electrical/mechanical checks, HMI behavior, and acceptance criteria into review-ready engineering deliverables.
- \item Resolved a fatigue life risk in Inconel 718 folded leaf springs by tracing failures to EDM recast layer, coordinating plasma polishing and Kolsterising/K33 trials, and validating 2x life improvement on representative leaf springs; recognized at ASML's Technology Conference 2024.
- \item Built the Research Funding Initiative concept linking NTS precision-manufacturing competences to EU/Dutch R\&D programs, screened about 40 opportunities, and translated candidate calls into project/business cases.
+ \item Resolved recurring fatigue failures in EXE:5000 Inconel 718 folded leaf springs by tracing cracks to EDM recast layer, coordinating Plasmatec plasma polishing and Kolsterising/K33 trials, and validating 2x life; credited at ASML Technology Conference 2024.
+ \item Chaired the Surface Treatment team, screened 14+ European suppliers, advised on KLA Super Invar 32-5 electroless nickel plating and ASML Tribobond 55 PVD defects, and authored the STL R\&D business case.
+ \item Led qualification-tooling workstreams (NXT and EXE:5000 E-pin QTools), EXE:5200 SCFS sensor assembly release coordination, and Safety PLC Emulator HIL mockup architecture.
+ \item Architected the Research Funding Initiative (RFI) using a 634-triple RDF/OWL 2 knowledge graph to screen ~40 EU/Dutch R\&D calls into four consortium pilots; represented NTS in ASML Technology Angels.
 \end{itemize}
 
-\vspace{4pt}
+\vspace{3pt}
 \textbf{Lead Mechanical Engineer} \hfill VDL ETG T\&D, Hengelo \\
-{\small\textit{ASML supplier, precision opto-mechanical systems}} \hfill {\small Jul 2020--Feb 2022}
+{\small\textit{Tier-1 ASML precision mechanics \& EUV tooling}} \hfill {\small Jul 2020--Feb 2022}
 \begin{itemize}
- \item Led engineering workstreams for EXE5000 cable slab integration tooling, covering fixtures, hose/cable preforming, molds, CAD interfaces, supplier feedback, and manufacturability closure.
- \item Developed precision-mechanics concepts and calculation packages for YieldStar 500 fiducial interfaces, including leaf-spring stiffness, geometry trade-offs, and tolerance-sensitive optical/mechatronic interfaces.
+ \item Led multi-engineer EXE5000 cable-slab integration tooling workstreams (E0127, E0086, E0079, E0273) from CAD interfaces through supplier DFM, machined hardware, and first formed bends.
+ \item Developed micron-scale compliant leaf-spring concepts and parametric MATLAB and Siemens NX FEA packages for YieldStar 500 optical fiducials; matured NXE:3800 heat shields through PDR/CDR/PIR and TPD/PMI release.
 \end{itemize}
 
-\vspace{4pt}
-\textbf{PhD Researcher} \hfill University of Twente, Enschede \\
-{\small\textit{MRI-compatible Surgical Robotics}} \hfill {\small 2016--2020}
+\vspace{3pt}
+\textbf{PhD \& Robotics Researcher} \hfill University of Twente \& TU Eindhoven \\
+{\small\textit{MRI-compatible surgical robotics}} \hfill {\small 2012--2020}
 \begin{itemize}
- \item Developed PneuAct pneumatic stepper actuators and MRI-compatible robotic concepts for image-guided surgery.
- \item Contributed to the EU Horizon 2020 MURAB consortium and authored peer-reviewed work on MRI-compatible pneumatic actuation.
+ \item Invented PneuAct, a 3D-printed, non-magnetic 850 RPM MRI-compatible pneumatic stepper actuator (two patents, IEEE ICRA and RA-L, Hackaday); contributed to EU H2020 MURAB (EUR 4.34M), PneuARMM (EUR 70K), and PanoSurg (EUR 50K).
 \end{itemize}
 
 \section{Education}
-
-\textbf{PhD}, University of Twente, Enschede \hfill 2016--2020 \\
-{\small Surgical Robotics Laboratory } \\[2pt]
+\textbf{PhD, Surgical Robotics}, University of Twente, Enschede \hfill 2016--2020 \\
 \textbf{MSc, Biomedical Engineering}, Amirkabir University of Technology, Tehran \hfill 2006--2009 \\
-{\small Thesis: Design and prototyping of MRI/CT compatible robot for minimally invasive interventions} \\[2pt]
 \textbf{BSc, Mechanical Engineering}, Sharif University of Technology, Tehran \hfill 2000--2006
 
 \section{Technical Skills}
-
 {\small
 \begin{tabularx}{\textwidth}{@{}lX@{}}
- \textbf{Languages:} & Python, C\#/.NET, C/C++, MATLAB, Fortran \\
- \textbf{CAD/CAE:}   & Siemens NX, SolidWorks, CATIA, FreeCAD, ANSYS, OpenFOAM \\
- \textbf{Other:}    & \LaTeX, Git, Linux, Modelica, Simulink \\
- \textbf{Spoken:}   & English (professional), Dutch (A2), Persian (native) \\
+ \textbf{Systems \& V\&V:} & ASML PGP (PRS/SPS/TPD/TPS/TAR), PDR/CDR/PIR, QTools, Golden Sample, Safety PLC HIL, MBSE (INCOSE) \\
+ \textbf{Surface \& Mechanics:} & Fatigue forensics, SEM/EDS, plasma polishing, Kolsterising, EP, ENP, PVD, compliant mechanisms, tooling \\
+ \textbf{CAD / CAE \& Code:} & Siemens NX, NXOpen (C\#/Python), SolidWorks, CATIA, FreeCAD, ANSYS, Elmer FEM, MATLAB, RDF/OWL/SPARQL \\
+ \textbf{Strategy \& Spoken:} & Horizon Europe, Chips JU, NXTGEN, Eurostars, STL business cases | English (pro), Dutch (A2), Persian (native) \\
 \end{tabularx}
 }
 

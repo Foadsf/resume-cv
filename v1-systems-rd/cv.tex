@@ -1,6 +1,5 @@
-\documentclass[11pt,a4paper]{article}
-
-\usepackage[margin=0.75in]{geometry}
+\documentclass[10.5pt,a4paper]{article}
+\usepackage[margin=0.68in]{geometry}
 \usepackage{enumitem}
 \usepackage{titlesec}
 \usepackage{hyperref}
@@ -10,192 +9,82 @@
 \usepackage{tabularx}
 \usepackage{fancyhdr}
 
-\definecolor{accent}{HTML}{2B5797}
+\definecolor{accent}{HTML}{123A63}
 \hypersetup{colorlinks=true,urlcolor=accent,linkcolor=accent}
 \titleformat{\section}{\Large\bfseries\color{accent}}{}{0em}{}[\titlerule]
-\titlespacing*{\section}{0pt}{10pt}{6pt}
+\titlespacing*{\section}{0pt}{9pt}{5pt}
 \titleformat{\subsection}{\large\bfseries}{}{0em}{}
-\titlespacing*{\subsection}{0pt}{6pt}{3pt}
+\titlespacing*{\subsection}{0pt}{6pt}{2pt}
 \setlist[itemize]{nosep,left=0pt,label=\textbullet,topsep=2pt}
 \pagestyle{fancy}
 \fancyhf{}
 \renewcommand{\headrulewidth}{0pt}
-\fancyfoot[C]{\footnotesize Foad S. Farimani, Curriculum Vitae, Page \thepage}
+\fancyfoot[C]{\footnotesize Foad S. Farimani, Systems \& R\&D Lead CV, Page \thepage}
 \setlength{\parindent}{0pt}
 
 \begin{document}
-
 \begin{center}
- {\LARGE\bfseries Foad S. Farimani, PhD} \\[4pt]
- {\small Lead Systems Engineer\enspace$\mid$\enspace Surgical Robotics \& Semiconductor Systems}
- \\[6pt]
- {\small
-  Apeldoorn, Netherlands\enspace$\mid$\enspace
-  Dutch citizen\enspace$\mid$\enspace
-  +31\,614685010\enspace$\mid$\enspace
-  \href{mailto:f.s.farimani@gmail.com}{f.s.farimani@gmail.com}\enspace$\mid$\enspace
-  \href{https://linkedin.com/in/fsfarimani}{linkedin.com/in/fsfarimani}\enspace$\mid$\enspace
-  \href{https://github.com/Foadsf}{github.com/Foadsf}\enspace$\mid$\enspace
-  \href{https://stackoverflow.com/users/4999991}{Stack Overflow}
- }
+ {\LARGE\bfseries Foad S. Farimani, PhD} \\[3pt]
+ {\small System Lead Engineer\enspace$\mid$\enspace Precision Systems, Surface Integrity \& R\&D Architecture} \\[4pt]
+ {\small Apeldoorn, Netherlands\enspace$\mid$\enspace Dutch citizen\enspace$\mid$\enspace +31\,614685010\enspace$\mid$\enspace \href{mailto:f.s.farimani@gmail.com}{f.s.farimani@gmail.com}\enspace$\mid$\enspace \href{https://linkedin.com/in/fsfarimani}{linkedin.com/in/fsfarimani}\enspace$\mid$\enspace \href{https://github.com/Foadsf}{github.com/Foadsf}}
 \end{center}
 
-\section{Professional Summary}
-Systems engineer with 10+ years delivering precision hardware across ASML's DUV/EUV supply chain and MRI-compatible surgical robotics. At NTS, owns qualification tooling, sensor assembly release, surface treatment strategy, and fatigue root-cause resolution for lithography modules. PhD research at University of Twente produced patented MRI-compatible pneumatic robotic architectures and peer-reviewed work in IEEE venues.
+\section{Professional Profile}
+Systems and R\&D engineer with over a decade of end-to-end delivery across ASML's Tier-1 supply chain (NTS D\&E, VDL ETG T\&D) and academic surgical robotics (University of Twente, TU Eindhoven). Proven track record doubling High-NA EUV flexure fatigue life, chairing a multi-OEM surface-treatment competence, leading qualification tooling and HIL emulation, and architecting collaborative EU/Dutch R\&D programs.
+
+\section{Selected Case Studies}
+\begin{tabularx}{\textwidth}{@{}p{0.26\textwidth}X@{}}
+\textbf{EXE:5000 E-pin Fatigue (2x Life)} & Resolved recurring Inconel 718 folded leaf-spring failures (280 MPa crack initiation vs. 438 MPa peak FEA) by tracing cracks to a ~6 um wire-EDM recast layer and championing Plasmatec plasma polishing plus Bodycote Kolsterising/K33; validated 2x life and credited at ASML Technology Conference 2024. \\[4pt]
+\textbf{Surface Treatment Competence \& KLA ENP} & Chaired the NTS Surface Treatment team, screened 14+ European suppliers, specified high-P electroless nickel plating pretreatment (MIL-C-26074E) for KLA Super Invar 32-5 parts, triaged ASML Tribobond 55 PVD defects, and authored the in-house STL R\&D business case. \\[4pt]
+\textbf{Qualification Tooling \& HIL Validation} & Led NXT and EXE:5000 E-pin QTool workstreams (pressure decay, particle validation, Golden Sample calibration, HMI) and mockup architecture for the Safety PLC Emulator HIL rig. \\[4pt]
+\textbf{Research Funding Initiative (RFI)} & Architected NTS's EU/Dutch R\&D funding engine with a ranking framework and 634-triple RDF/OWL 2 knowledge graph screening ~40 calls into four consortium pilots (Hummink, RUG Cryo-Stage, NXTGEN MBD/PMI viewer, Fraunhofer FIP). \\[4pt]
+\end{tabularx}
 
 \section{Professional Experience}
-
-\subsection{System Lead Engineer, NTS D\&E, Hengelo}
-{\small\textit{Tier-1 ASML supplier, high-precision manufacturing systems}} \hfill {\small Mar 2022--Present}
+\subsection{System Lead Engineer \& Surface Treatment Competence Chair, NTS D\&E, Hengelo}
+{\small\textit{Tier-1 supplier to ASML, KLA \& high-tech OEMs}} \hfill {\small Mar 2022--Present}
 \begin{itemize}
- \item Owned qualification tooling workstreams for ASML lithography modules, translating pressure decay, particle validation, electrical/mechanical checks, HMI behavior, and acceptance criteria into review-ready engineering deliverables.
- \item Resolved a fatigue life risk in Inconel 718 folded leaf springs by tracing failures to EDM recast layer, coordinating plasma polishing and Kolsterising/K33 trials, and validating 2x life improvement on representative leaf springs; recognized at ASML's Technology Conference 2024.
- \item Built the Research Funding Initiative concept linking NTS precision-manufacturing competences to EU/Dutch R\&D programs and screened about 40 opportunities.
- \item Chaired the Surface Treatment team and mapped supplier/process options for electropolishing, plasma polishing, passivation, acid etching, and precision cleaning.
+ \item Resolved recurring fatigue failures in EXE:5000 Inconel 718 folded leaf springs (280 MPa crack initiation vs. 438 MPa peak FEA) by tracing failures to ~6 um EDM recast layer, championing Plasmatec plasma polishing and Kolsterising/K33, and validating 2x life; credited at ASML Technology Conference 2024.
+ \item Chaired the Surface Treatment team, built a relational MS Access and SharePoint supplier database, screened 14+ European suppliers, delivered KLA Super Invar 32-5 ENP pretreatment advice and Tribobond 55 PVD triage, and authored the STL R\&D business case.
+ \item Led qualification-tooling workstreams (QTool Refurbishment, M90, NXT E-pin, EXE:5000 E-pin QTool) linking pressure decay, particle validation, Golden Sample calibration, and HMI behavior into review-ready deliverables.
+ \item Delivered EXE:5200 SCFS sensor assembly system engineering (kickoff, 12NC governance, R1 release), EXE:5000 cooling-plate TCU validation, M90 glue tooling, and Safety PLC Emulator HIL mockup architecture.
+ \item Architected the Research Funding Initiative (RFI) with a ranking framework and 634-triple RDF/OWL 2 knowledge graph screening ~40 EU/Dutch calls into four consortium pilots; represented NTS in ASML Technology Angels and co-initiated FEA/CAE, Fluidics, and Mechanical clusters.
 \end{itemize}
 
 \subsection{Lead Mechanical Engineer, VDL ETG T\&D, Hengelo}
-{\small\textit{ASML supplier, precision opto-mechanical systems}} \hfill {\small Jul 2020--Feb 2022}
+{\small\textit{Tier-1 ASML precision mechanics \& EUV tooling}} \hfill {\small Jul 2020--Feb 2022}
 \begin{itemize}
- \item Led engineering workstreams for EXE5000 cable slab integration tooling, covering fixtures, hose/cable preforming, molds, CAD interfaces, supplier feedback, and manufacturability closure.
- \item Developed precision-mechanics concepts and calculation packages for YieldStar 500 fiducial interfaces, including leaf-spring stiffness, geometry trade-offs, and tolerance-sensitive optical/mechatronic interfaces.
- \item Specialized in sheetmetal design, additive manufacturing, and rapid prototyping.
- \item Implemented advanced fastener techniques including bolt calculation, welding, and glued connections.
- \item Contributed to agile development and concurrent engineering processes.
+ \item Led multi-engineer EXE5000 cable-slab integration tooling workstreams across E0127 assembly fixtures, E0086 hose preforming, E0079 shape molds, and E0273 jacket tooling through supplier DFM, machined hardware, and first formed bends.
+ \item Developed micron-scale compliant leaf-spring concepts and parametric MATLAB, Maxima, and Siemens NX FEA calculation packages for YieldStar 500 optical fiducials.
+ \item Matured NXE:3800 wafer-stage source heat shields and defectivity shields through wxMaxima thermal checks, RCW/LCW flow, bolt calculations, ANSYS reviews, PDR/CDR/PIR, and TPD/PMI release.
+ \item Delivered ATCM guiding and EXE:5000 VES 3-bellow versus 4-bellow force-decoupler trade-offs; built NXOpen (C\#/Python) automation and initiated the VDL ETG NX community.
 \end{itemize}
 
-\subsection{PhD Researcher, University of Twente, Enschede}
-{\small\textit{Surgical Robotics Laboratory, MRI-compatible Robotic Systems}} \hfill {\small Dec 2015--Mar 2020}
+\subsection{PhD Researcher \& Robotics Researcher, University of Twente \& TU Eindhoven}
+{\small\textit{MRI-compatible surgical robotics (SRL, RAM \& TU/e CST)}} \hfill {\small 2012--2020}
 \begin{itemize}
- \item Developed PneuAct system: additively manufactured pneumatic stepper actuator for MRI-guided interventions.
- \item Created PneuARMM platform for pneumatically actuated robotic surgeries.
- \item Received EUR 70K healthcare innovation grant for PneuARMM in collaboration with UT and MST Enschede.
- \item Managed rapid prototyping lab, supervising CNC operations and 3D printing capabilities.
- \item Supervised and mentored multiple MSc and BSc students on research projects.
- \item Published 5+ peer-reviewed papers in IEEE ICRA, RA-L, and related venues.
- \item Filed two patents on MRI-compatible robotic architectures.
+ \item Invented PneuAct, a fully 3D-printed, non-magnetic 850 RPM MRI-compatible pneumatic stepper actuator; holds two robotics patents and published in IEEE ICRA and RA-L.
+ \item Contributed to EU Horizon 2020 MURAB (EUR 4.34M), PneuARMM (EUR 70K), and PanoSurg (EUR 50K); led the UT Rapid Prototyping Lab and supervised 20+ students across academia.
 \end{itemize}
 
-\subsection{Researcher, University of Twente, Enschede}
-{\small\textit{Robotics and Mechatronics, MURAB \& PanoSurg projects}} \hfill {\small Aug 2014--Nov 2015}
-\begin{itemize}
- \item Designed and prototyped McRobot system for MRI-guided thorax interventions.
- \item Contributed to EU-funded MURAB project (MRI and Ultrasound Robotic Assisted Biopsy, EUR 4.34M project budget).
- \item Developed enhanced reality interfaces for minimally invasive procedures through PanoSurg, a EUR 50K Pioneers in Healthcare award.
- \item Implemented collision avoidance algorithms for human-robot collaboration.
-\end{itemize}
-
-\subsection{Researcher, TU Eindhoven}
-{\small\textit{Control Systems Technology, Prof. Maarten Steinbuch}} \hfill {\small Aug 2012--Feb 2014}
-\begin{itemize}
- \item System design of MRI-guided robots for minimally invasive surgery (McRobot project).
- \item Applied biomimicry principles to patient-mounted mechanisms for interventional procedures.
- \item Designed MRI-compatible force cells and sensors for surgical feedback.
- \item Supervised MSc students; contributed to grant proposals for medical robotics research.
-\end{itemize}
-
-\subsection{Research Assistant, Amirkabir University of Technology, Tehran}
-{\small\textit{Biomedical Engineering Faculty, Motion Analysis Group}} \hfill {\small Jan 2006--Jan 2010}
-\begin{itemize}
- \item Developed MRI-compatible robot designs for minimally invasive procedures.
- \item Created robots for radioactive agent injection and needle positioning.
- \item Contributed to exoskeleton robot design for rehabilitation.
-\end{itemize}
-
-\subsection{R\&D Project Director, Deble Co., Tehran}
-\hfill {\small Jan 2004--Jun 2005}
-\begin{itemize}
- \item Designed and prototyped a 3D printing system for construction using Iranian plaster (gatch).
- \item Managed system design, project planning, and experimental validation.
- \item Coordinated engineering team across mechanical, electrical, and control domains.
-\end{itemize}
+\section{Technical Capabilities}
+\begin{tabularx}{\textwidth}{@{}lX@{}}
+\textbf{Systems \& V\&V} & ASML PGP (PRS/SPS/TPD/TPS/TAR), PDR/CDR/PIR, QTools, Golden Sample, Safety PLC HIL, MBSE (INCOSE) \\
+\textbf{Surface \& Mechanics} & Fatigue forensics, SEM/EDS, plasma polishing, Kolsterising, EP, ENP, PVD, compliant mechanisms, tooling \\
+\textbf{CAD / CAE \& Code} & Siemens NX, NXOpen (C\#/Python), SolidWorks, CATIA, FreeCAD, ANSYS, Elmer FEM, MATLAB, RDF/OWL/SPARQL \\
+\textbf{Strategy \& Spoken} & Horizon Europe, Chips JU, NXTGEN, Eurostars, STL business cases | English (pro), Dutch (A2), Persian (native) \\
+\end{tabularx}
 
 \section{Education}
+\textbf{PhD, Surgical Robotics}, University of Twente, Enschede, Netherlands \hfill 2016--2020 \\
+\textbf{MSc, Biomedical Engineering}, Amirkabir University of Technology, Tehran, Iran \hfill 2006--2009 \\
+\textbf{BSc, Mechanical Engineering}, Sharif University of Technology, Tehran, Iran \hfill 2000--2006
 
-\textbf{PhD} \hfill University of Twente, Enschede, 2016--2020 \\
-{\small Surgical Robotics Laboratory, Faculty of Engineering Technology }
-
-\vspace{4pt}
-\textbf{MSc, Biomedical Engineering} \hfill Amirkabir University of Technology, Tehran, 2006--2009 \\
-{\small Thesis: ``Design and prototyping of MRI/CT compatible robot for minimally invasive interventions'' \\
-Supervisor: Prof. Rostami \quad Focus: Medical robotics in Motion Analysis Lab}
-
-\vspace{4pt}
-\textbf{BSc, Mechanical Engineering} \hfill Sharif University of Technology, Tehran, 2000--2006 \\
-{\small Thesis: ``Design and prototyping of a construction assistance robot'' \quad Specialization: Solid State Design}
-
-\section{Publications}
-
-\begin{enumerate}[label={[\arabic*]}]
- \item ``Mechanism Design of a Patient-Mounted MRI-Compatible Robot''
- \item ``PneuAct-II: Hybrid Manufactured Electromagnetically Stealth Pneumatic Stepper Actuator''
- \item ``Dynamic Modeling of MRI-Compatible Assistant Surgery Robot''
- \item ``Introducing PneuAct: Parametrically-Designed MRI-Compatible Pneumatic Stepper Actuator''
- \item ``Primary Design of MRI-Compatible Needle for the purpose of soft tissue insertion''
- \item ``Frictional characteristics of Fusion Deposition Modeling (FDM) manufactured surfaces''
-\end{enumerate}
-
-\section{Patents}
-
-\begin{enumerate}[label={[P\arabic*]}]
- \item MRI-compatible Surgery Assistant Robot
- \item Drugs Injection Smart Robot
-\end{enumerate}
-
-\section{Grants \& Funded Research}
-
+\section{Selected Patents, Grants \& Publications}
 \begin{itemize}
- \item \textbf{MURAB}, EU Horizon 2020, EUR 4.34M project budget (2015). MRI and Ultrasound Robotic Assisted Biopsy.
- \item \textbf{PneuARMM}, EUR 70K healthcare innovation grant, collaboration UT--MST Enschede (2018).
- \item \textbf{PanoSurg}, EUR 50K Pioneers in Healthcare award, collaboration UT--ZGT Hengelo (2015).
+ \item Patent: ``MRI-Compatible Surgery Assistant Robot'' (IR 66064)
+ \item Patent: ``Drugs Injection Smart Robot'' (IR 100300872)
+ \item Grants \& Consortia: EU Horizon 2020 MURAB (EUR 4.34M), PneuARMM Pioneers in Healthcare (EUR 70K, UT/MST), PanoSurg Pioneers in Healthcare (EUR 50K, UT/ZGT).
+ \item Publications: Peer-reviewed articles in IEEE RA-L, IEEE ICRA, and Rapid Prototyping Journal on PneuAct MRI-compatible pneumatic actuation and additive-manufacturing surface friction.
 \end{itemize}
-
-\section{Technical Skills}
-
-\begin{tabularx}{\textwidth}{@{}lX@{}}
- \textbf{Programming:}  & Python (NumPy, SciPy, Jupyter), C\#/.NET/WPF/XAML, C/C++, MATLAB/Simulink/Octave, Fortran \\
- \textbf{CAD/CAE:}    & Siemens NX, SolidWorks, CATIA, FreeCAD, Inventor, Fusion 360, ANSYS, COMSOL, OpenFOAM, Elmer FEM \\
- \textbf{Simulation:}   & Modelica, Simulink, system modeling \\
- \textbf{Platforms:}   & Git, Linux, Windows, Docker \\
- \textbf{Documentation:} & \LaTeX, AsciiDoc, Markdown, LibreOffice, Inkscape, GIMP, Blender \\
- \textbf{Methodologies:} & Systems Engineering (V-model), Agile/Scrum, Lean Manufacturing, Concurrent Engineering \\
-\end{tabularx}
-
-\section{Open Source \& Community}
-
-\begin{tabularx}{\textwidth}{@{}lX@{}}
- \textbf{GitHub:}     & 166 repositories, 490+ stars. Notable: Cmathtuts (438$\star$), NXOpen\_Python\_tutorials (75$\star$), awsomeEngSci (41$\star$), NXtips (37$\star$), Awesome-FLOSS-CAS (34$\star$), ModelicaPDE (20$\star$) \\
- \textbf{Stack Overflow:} & 14,467 reputation, 19 gold / 100 silver / 261 bronze badges. Top tags: Python, Windows, PyAudio, NumPy \\
- \textbf{FLOSS Advocacy:} & Maintainer of Awesome-FLOSS-CAS; open-source software advocate and contributor \\
-\end{tabularx}
-
-\section{Leadership \& Activities}
-
-\begin{itemize}
- \item Chair of Surface Treatment Competence at NTS D\&E
- \item Research Funding Initiative Lead at NTS D\&E
- \item ASML Technology Angel Team member for strategic business roadmap
- \item Secretary of Iranian Network at University of Twente (IrNUT)
- \item Open source software advocate and contributor
-\end{itemize}
-
-\section{Languages}
-
-English (professional working proficiency)\enspace$\cdot$\enspace
-Dutch (elementary, A2)\enspace$\cdot$\enspace
-Persian/Farsi (native)
-
-\section{Industrial Internships}
-
-\textbf{Saipa Press Co.}, Tehran \hfill Jul--Dec 2005 \\
-{\small Robot maintenance for ABB robots with pneumatic end effectors.}
-
-\vspace{4pt}
-\textbf{ACECR-Sharif University Branch}, Tehran \hfill Jan--Jun 2002 \\
-{\small Human-powered vehicles and ultra-light airplanes; mechanical design and power transmission.}
-
-\section{References}
-
-Available upon request.
-
 \end{document}

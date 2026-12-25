@@ -53,7 +53,13 @@ def claim_markers(claim: dict) -> list[str]:
             phrase = " ".join(words[i : i + size])
             if any(ch.isdigit() for ch in phrase) or any(
                 key.lower() in phrase.lower()
-                for key in ["Cable", "YieldStar", "E-pin", "QTool", "Surface", "MURAB", "SCFS", "RFI"]
+                for key in [
+                    "Cable", "YieldStar", "E-pin", "QTool", "qualification", "Surface",
+                    "MURAB", "SCFS", "RFI", "KLA", "Invar", "Tribobond", "Stavax", "STL",
+                    "Safety PLC", "NXOpen", "PneuAct", "PneuARMM", "PanoSurg", "RDF",
+                    "Technology Angels", "cooling plates", "Competence", "Works Council",
+                    "GitHub", "Stack Overflow", "ATCM", "VES", "NXE"
+                ]
             ):
                 markers.append(phrase.lower())
     return markers

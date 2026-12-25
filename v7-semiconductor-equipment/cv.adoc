@@ -1,0 +1,68 @@
+= Foad S. Farimani, PhD - Semiconductor Equipment & Supplier Technical Lead CV
+:doctype: article
+:icons: font
+:nofooter:
+
+_Semiconductor Equipment Lead | ASML DUV, EUV & High-NA Platforms · KLA · Full PGP_
+
+Apeldoorn, Netherlands | Dutch citizen | +31 614685010 | mailto:f.s.farimani@gmail.com[] | https://linkedin.com/in/fsfarimani[LinkedIn] | https://github.com/Foadsf[GitHub]
+
+== Professional Profile
+
+Senior semiconductor equipment engineer combining dual Tier-1 supply-chain execution (VDL ETG T&D and NTS D&E) with direct embedded ASML collaboration (Technology Angels). Proven across DUV, EUV, High-NA EUV, and optical metrology: from mechanical tooling, compliant flexures, and thermal shielding to automated qualification tooling, HIL emulation, and surface-integrity breakthroughs.
+
+== Selected Case Studies
+
+[cols="1,3",options="header"]
+|===
+| Case | Verified Contribution
+| ASML EXE:5000 High-NA Flagships | Doubled Inconel 718 E-pin flexure fatigue life (ASML TC2024), led multi-engineer Cable Slab tooling (E0127/E0086/E0079/E0273) to physical bends, triaged Tribobond 55 PVD lift-pin PER, built E-pin QTool criteria, and evaluated VES bellows & Cooling Plates.
+| ASML EXE:5200 & TWINSCAN NXT | Owned EXE:5200 SCFS (SMLM) sensor assembly system engineering (kickoff, 12NC, R1 release); led NXT E-pin QTool STS (pressure decay, particle validation, DAQ/HMI) and QTool Refurbishment.
+| ASML NXE:3800 & YieldStar 500 | Matured NXE:3800 source heat & defectivity shields (wxMaxima, RCW/LCW, bolts, PDR/CDR/PIR, TPD/PMI); delivered YieldStar 500 compliant fiducial leaf springs (VDL) and Stavax EDM recast validation plan (NTS).
+| KLA & ASML Technology Angels | Delivered KLA Super Invar 32-5 high-P ENP pretreatment spec & 15-plater shortlist; embedded inside ASML Technology Angels mapping ReMa deliverables across NXT, NXE, and EXE for RFQ positioning.
+|===
+
+== Professional Experience
+
+=== System Lead Engineer & Surface Treatment Competence Chair, NTS D&E, Hengelo
+_Tier-1 supplier to ASML & KLA_ | Mar 2022--Present
+
+* Resolved EXE:5000 Inconel 718 folded leaf-spring fatigue failures (280 MPa crack initiation vs. 438 MPa peak FEA) via ~6 um EDM recast diagnosis, Plasmatec plasma polishing, and Bodycote K33, validating 2x life (ASML Technology Conference 2024).
+* Chaired the Surface Treatment competence: screened 14+ European suppliers, delivered KLA Super Invar 32-5 high-P ENP pretreatment advice (MIL-C-26074E), triaged EXE:5000 Tribobond 55 PVD defects, and authored the YieldStar 500 Stavax 10 um recast validation plan.
+* Led qualification-tooling delivery (QTool Refurbishment, M90, NXT E-pin, EXE:5000 E-pin QTool) and hardware release across M90 Glue Tool, EXE:5000 Cooling Plates, EXE:5200 SCFS sensor assembly, and Safety PLC Emulator HIL.
+* Embedded inside ASML Technology Angels (Oct-Nov 2024) mapping ReMa deliverables across NXT, NXE, and EXE platforms; architected NTS's RFI funding strategy and STL business case.
+
+=== Lead Mechanical Engineer, VDL ETG T&D, Hengelo
+_Tier-1 ASML EUV & metrology supplier_ | Jul 2020--Feb 2022
+
+* Led multi-engineer EXE5000 cable-slab integration tooling workstreams (E0127, E0086, E0079, E0273) from CAD decomposition through supplier DFM, machined molds, and validated first formed cable bends.
+* Engineered YieldStar 500 Z-direction compliant leaf springs (MATLAB, Maxima, Siemens NX FEA, Concept 4 CAD) and early ATCM/VES force-decoupler concepts (COMVAT data, ANSYS/APDL).
+* Matured NXE:3800 source heat shields and defectivity shields through wxMaxima thermal analysis, RCW/LCW flow, bolt calculations, PDR/CDR/PIR, 12NC/BOM cleanup, and TPD/PMI release.
+
+=== PhD Researcher, University of Twente & TU Eindhoven
+_Precision MRI-compatible robotics_ | 2012--2020
+
+* Invented PneuAct 850 RPM non-magnetic pneumatic stepper actuators (two patents, IEEE ICRA & RA-L) and contributed to EU Horizon 2020 MURAB (EUR 4.34M).
+
+== Technical Capabilities
+
+[cols="1,4",frame=none,grid=none]
+|===
+|*Semiconductor OEM:* |ASML TWINSCAN NXT, NXE:3800, EXE:5000, EXE:5200, YieldStar 500, KLA; ReMa, SCFS, WSHS, E-pin, Cable Slab
+|*ASML PGP & Release:* |PRS, SPS, STS, TPS, TAR, PDR, CDR, PIR, ADR, PER, TPD/PMI, 12NC/BOM, Teamcenter TC11, Golden Sample, QTools
+|*Engineering Depth:* |Compliant flexures, surface integrity (EP/plasma/K33/ENP/PVD), thermal/RCW/LCW, HIL Safety PLC, cleanroom tooling
+|*Tools & Spoken:* |Siemens NX, NXOpen (C#/Python), ANSYS/APDL, MATLAB, wxMaxima, Python, Git; English (pro), Dutch (A2), Persian (native)
+|===
+
+== Education
+
+* PhD, Surgical Robotics, University of Twente, Enschede, Netherlands (2016--2020)
+* MSc, Biomedical Engineering, Amirkabir University of Technology, Tehran, Iran (2006--2009)
+* BSc, Mechanical Engineering, Sharif University of Technology, Tehran, Iran (2000--2006)
+
+== Selected Patents, Grants & Publications
+
+* Patent: "MRI-Compatible Surgery Assistant Robot" (IR 66064)
+* Patent: "Drugs Injection Smart Robot" (IR 100300872)
+* Grants & Consortia: EU Horizon 2020 MURAB (EUR 4.34M), PneuARMM Pioneers in Healthcare (EUR 70K, UT/MST), PanoSurg Pioneers in Healthcare (EUR 50K, UT/ZGT).
+* Publications: Peer-reviewed articles in IEEE RA-L, IEEE ICRA, and Rapid Prototyping Journal on PneuAct MRI-compatible pneumatic actuation and additive-manufacturing surface friction.

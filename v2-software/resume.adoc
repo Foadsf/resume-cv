@@ -3,54 +3,47 @@
 :icons: font
 :nofooter:
 
-_Software Engineer / Architect | C#/.NET, Python | Open Source Contributor (14k+ SO, 490+ GitHub★)_
+_Engineering Software Architect | C#/.NET, Python, HIL & CAD/CAE Automation_
 
 Apeldoorn, Netherlands | Dutch citizen | +31 614685010 | mailto:f.s.farimani@gmail.com[] | https://linkedin.com/in/fsfarimani[LinkedIn] | https://github.com/Foadsf[GitHub] | https://stackoverflow.com/users/4999991[Stack Overflow]
 
 == Professional Summary
 
-Software engineer who writes production C#/.NET tooling and Python analysis pipelines for ASML's semiconductor supply chain, and previously built real-time control software for MRI-compatible surgical robots. Top-3% Stack Overflow contributor (14k+ reputation) with 166 GitHub repositories and 490+ stars.
-
-== Core Competencies
-
-C#/.NET / WPF / XAML · Python (NumPy, SciPy, Jupyter) · Software Architecture · NXOpen Automation · Real-Time Control · Git / CI-CD · Open Source · Numerical Computing · C/C++ · MATLAB/Simulink · Technical Documentation
+Engineering software architect writing production C#/.NET tools, Python analysis pipelines, Siemens NXOpen automation, HIL emulation software, and semantic RDF/OWL knowledge graphs across ASML's Tier-1 supply chain. Top-3% Stack Overflow contributor (14k+ reputation) with 170+ GitHub repositories (490+ stars).
 
 == Professional Experience
 
-=== System Lead Engineer, NTS D&E, Hengelo
-_Tier-1 ASML supplier_ | Mar 2022–Present
+=== System Lead Engineer (HIL, Tooling & Software Workflows), NTS D&E, Hengelo
+_Tier-1 ASML supplier_ | Mar 2022--Present
 
-* Bridged mockup design, hardware-in-the-loop testing, and software validation needs in the Safety PLC Emulator workstream.
-* Supported qualification tooling workstreams connecting pressure decay, particle validation, electrical/mechanical checks, HMI behavior, and acceptance criteria.
-* Built Python and C# analysis workflows for fatigue calculations, precision-engineering checks, and NXOpen/CAD automation.
+* Led mockup architecture and the May 2025 refactoring milestone in the Safety PLC Emulator HIL workstream to validate safety-critical logic without production hardware.
+* Architected a 634-triple RDF/OWL 2 semantic knowledge graph (SPARQL-validated) and an MS Access / SharePoint / PowerApps supplier database supporting RFI and Surface Treatment operations.
+* Built Python and C#/.NET analysis workflows, connected QTool PSEE/PSER software, NI DAQ, and HMI acceptance logic, and proposed an open-source STEP AP242/QIF MBD/PMI viewer under NXTGEN SI06.
+* Authored the VisualSVN-to-Git CI/CD migration business case (NTS adopted Azure DevOps Git) and contributed to INCOSE Sig-MBSE on generative AI for process engineering.
 
-=== Lead Mechanical Engineer, VDL ETG T&D, Hengelo
-_ASML supplier, precision opto-mechanical systems_ | Jul 2020–Feb 2022
+=== Lead Mechanical Engineer (CAD & Calculation Automation), VDL ETG T&D, Hengelo
+_Tier-1 ASML precision equipment_ | Jul 2020--Feb 2022
 
-* Developed precision-mechanics concepts and calculation packages for YieldStar 500 fiducial interfaces, including leaf-spring stiffness, geometry trade-offs, and CAD-facing design decisions.
-* Led EXE5000 cable slab integration tooling workstreams, keeping CAD interfaces, supplier feedback, and manufacturability constraints visible.
+* Built Siemens NXOpen (C# and Python) CAD automation, parametric MATLAB stiffness scripts for YieldStar 500 flexures, and wxMaxima thermal worksheets for NXE:3800 heat shields.
+* Initiated the VDL ETG Siemens NX engineering community and led multi-engineer EXE5000 cable-slab tooling interfaces inside Teamcenter TC11.
 
-=== PhD Researcher, University of Twente, Enschede
-_MRI-compatible Surgical Robotics_ | 2016-2020
+=== PhD & Robotics Researcher, University of Twente & TU Eindhoven
+_Surgical robotics software, CAM & control_ | 2012--2020
 
-* Designed and tested MRI-compatible pneumatic stepper actuators, sensor interfaces, experimental setups, and control-oriented prototypes.
-* Authored peer-reviewed work on MRI-compatible pneumatic actuation and contributed open-source engineering code/tutorials.
+* Built FreeCAD Python API parametric actuator generators (MotoP/PneuAct), Simulink control loops, Fusion 360 Python G-code pipelines, and Elmer FEM tissue simulations for EU H2020 MURAB.
 
 == Education
 
-*PhD*, University of Twente, Enschede | 2016–2020
-
-*MSc, Biomedical Engineering*, Amirkabir University of Technology, Tehran | 2006–2009 +
-Thesis: _Design and prototyping of MRI/CT compatible robot for minimally invasive interventions_
-
-*BSc, Mechanical Engineering*, Sharif University of Technology, Tehran | 2000–2006
+*PhD, Surgical Robotics*, University of Twente, Enschede | 2016--2020 +
+*MSc, Biomedical Engineering*, Amirkabir University of Technology, Tehran | 2006--2009 +
+*BSc, Mechanical Engineering*, Sharif University of Technology, Tehran | 2000--2006
 
 == Technical Skills
 
 [cols="1,4",frame=none,grid=none]
 |===
-|*Languages:* |Python, C#/.NET, C/C++, MATLAB, Fortran
-|*CAD/CAE:*  |Siemens NX, SolidWorks, CATIA, FreeCAD, ANSYS, OpenFOAM
-|*Other:*   |LaTeX, Git, Linux, Modelica, Simulink
-|*Spoken:*   |English (professional), Dutch (A2), Persian (native)
+|*Languages:* |Python (NumPy, SciPy, RDFLib), C#/.NET/WPF/XAML, C/C++, MATLAB, PowerShell, SPARQL, SQL, Fortran
+|*CAD / CAE APIs:* |Siemens NXOpen (C#/Python), FreeCAD Python API, Fusion 360 CAM/G-code, ANSYS/APDL, Elmer FEM, OpenFOAM
+|*Systems & DevOps:* |Git, Azure DevOps, CI/CD, Safety PLC HIL, NI DAQ, PSEE/PSER, RDF/OWL 2/SKOS, STEP AP242/QIF, Linux, LaTeX
+|*Spoken:* |English (professional), Dutch (A2), Persian (native)
 |===

@@ -2,57 +2,69 @@
   "variants": [
     {
       "id": "v1-systems-rd",
-      "status": "existing",
-      "target_roles": ["System Architect", "R&D Manager", "Engineering Lead"],
-      "lead_evidence": ["nts_epin_fatigue_2x", "nts_qtool_family", "nts_scfs_sensor_assembly", "nts_rfi", "murab_consortium"]
+      "status": "implemented",
+      "target_roles": ["System Architect", "Principal Systems Engineer", "R&D Engineering Lead"],
+      "lead_evidence": ["nts_epin_fatigue_2x", "nts_qtool_family", "nts_euv_modules", "nts_rfi", "nts_surface_treatment_team", "murab_consortium"]
     },
     {
       "id": "v2-software",
-      "status": "existing",
-      "target_roles": ["C#/.NET Developer", "Software Engineer", "Software Architect for engineering tools"],
-      "lead_evidence": ["nts_safety_plc_emulator", "nts_qtool_family"]
+      "status": "implemented",
+      "target_roles": ["C#/.NET Developer", "Engineering Software Architect", "CAD/CAE Automation Engineer"],
+      "lead_evidence": ["nts_safety_plc_emulator", "nts_software_toolchain", "vdl_nxopen_automation", "nts_rfi", "open_source_community"]
     },
     {
       "id": "v3-program-mgr",
-      "status": "existing",
+      "status": "implemented",
       "target_roles": ["Technical Program Manager", "Project Manager", "Innovation Program Lead"],
-      "lead_evidence": ["nts_rfi", "nts_qtool_family", "nts_surface_treatment_team"]
+      "lead_evidence": ["nts_rfi", "nts_qtool_family", "nts_surface_treatment_team", "nts_supplier_benchmark", "vdl_cable_slab_tooling", "nts_competence_building"]
     },
     {
       "id": "v4-mechanical-lead",
       "status": "implemented",
       "target_roles": ["Lead Mechanical Engineer", "Senior Mechanical Engineer", "Precision Mechanics Lead", "Tooling Lead"],
-      "lead_evidence": ["vdl_cable_slab_tooling", "vdl_ys500_fiducial_mechanics", "vdl_nxe3800_heat_shields", "nts_epin_fatigue_2x"]
+      "lead_evidence": ["vdl_cable_slab_tooling", "vdl_ys500_fiducial_mechanics", "vdl_nxe3800_heat_shields", "nts_epin_fatigue_2x", "nts_ys500_recast"]
     },
     {
       "id": "v5-mechatronics-systems",
       "status": "implemented",
       "target_roles": ["Mechatronics System Engineer", "System Integration Engineer", "Test/Validation System Engineer", "HIL/Test Architect"],
-      "lead_evidence": ["nts_qtool_family", "nts_safety_plc_emulator", "nts_scfs_sensor_assembly", "publications_patents"]
+      "lead_evidence": ["nts_qtool_family", "nts_safety_plc_emulator", "nts_euv_modules", "publications_patents", "vdl_ys500_fiducial_mechanics"]
     },
     {
       "id": "v6-surface-treatment-materials",
-      "status": "planned",
-      "target_roles": ["Surface Treatment Engineer", "Materials/Process Engineer", "Manufacturing Innovation Lead"],
-      "lead_evidence": ["nts_epin_fatigue_2x", "nts_surface_treatment_team"]
+      "status": "implemented",
+      "target_roles": ["Surface Treatment Engineer", "Materials & Process Lead", "Surface Integrity Specialist", "Manufacturing Innovation Lead"],
+      "lead_evidence": ["nts_epin_fatigue_2x", "nts_surface_treatment_team", "nts_supplier_benchmark", "nts_kla_nickel_plating", "nts_tribobond_pvd", "nts_ys500_recast", "nts_stl_business_case"]
     },
     {
       "id": "v7-semiconductor-equipment",
-      "status": "planned",
-      "target_roles": ["Semiconductor Equipment Engineer", "Supplier Technical Lead", "Product Development Engineer"],
-      "lead_evidence": ["nts_qtool_family", "nts_epin_fatigue_2x", "nts_scfs_sensor_assembly", "vdl_cable_slab_tooling"]
+      "status": "implemented",
+      "target_roles": ["Semiconductor Equipment Engineer", "Supplier Technical Lead", "ASML Supply-Chain Systems Lead", "Product Development Engineer"],
+      "lead_evidence": ["nts_epin_fatigue_2x", "nts_qtool_family", "nts_euv_modules", "vdl_cable_slab_tooling", "vdl_nxe3800_heat_shields", "nts_kla_nickel_plating", "nts_tech_angels"]
     },
     {
       "id": "v8-rd-innovation-manager",
-      "status": "planned",
-      "target_roles": ["R&D Manager", "Innovation Manager", "Research Funding Manager"],
-      "lead_evidence": ["nts_rfi", "nts_surface_treatment_team", "murab_consortium"]
+      "status": "implemented",
+      "target_roles": ["R&D Manager", "Innovation Manager", "Research Funding & Grant Lead", "Technology Strategist"],
+      "lead_evidence": ["nts_rfi", "nts_stl_business_case", "nts_surface_treatment_team", "nts_competence_building", "murab_consortium", "pneuarmm_grant", "panosurg_award"]
+    },
+    {
+      "id": "v9-medical-robotics-research",
+      "status": "implemented",
+      "target_roles": ["Surgical Robotics Engineer", "Medical Device R&D Lead", "Principal Robotics Researcher"],
+      "lead_evidence": ["publications_patents", "murab_consortium", "pneuarmm_grant", "panosurg_award", "vdl_ys500_fiducial_mechanics", "nts_qtool_family"]
     },
     {
       "id": "v10-robotics-hardware",
       "status": "implemented",
       "target_roles": ["Robotics Hardware Engineer", "Robotics Systems Engineer", "Full-Stack Hardware Engineer", "Manufacturing/Test Engineer (robotics)"],
-      "lead_evidence": ["publications_patents", "murab_consortium", "vdl_cable_slab_tooling", "nts_safety_plc_emulator", "nts_qtool_family", "nts_scfs_sensor_assembly"]
+      "lead_evidence": ["publications_patents", "murab_consortium", "vdl_cable_slab_tooling", "nts_safety_plc_emulator", "nts_qtool_family", "nts_euv_modules"]
+    },
+    {
+      "id": "v11-independent-consultant",
+      "status": "implemented",
+      "target_roles": ["Independent Systems & Mechatronics Consultant", "Fixed-Scope Engineering SOW Advisor", "Technical EU R&D Grant Architect"],
+      "lead_evidence": ["nts_qtool_family", "nts_epin_fatigue_2x", "nts_rfi", "vdl_cable_slab_tooling", "vdl_nxopen_automation", "nts_kla_nickel_plating"]
     }
   ]
 }

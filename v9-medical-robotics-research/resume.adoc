@@ -1,0 +1,58 @@
+= Foad S. Farimani, PhD
+:doctype: article
+:icons: font
+:nofooter:
+
+_Surgical Robotics & Medical Device R&D Lead (PhD) | Novel Actuators · Mechatronics · V&V_
+
+Apeldoorn, Netherlands | Dutch citizen | +31 614685010 | mailto:f.s.farimani@gmail.com[] | https://linkedin.com/in/fsfarimani[LinkedIn] | https://github.com/Foadsf[GitHub] | https://stackoverflow.com/users/4999991[Stack Overflow]
+
+== Professional Summary
+
+Surgical robotics PhD and industrial Tier-1 systems lead combining original MRI-compatible actuator invention (PneuAct 850 RPM, two patents, IEEE ICRA & RA-L, EU H2020 MURAB EUR 4.34M) with 6 years of semiconductor precision mechanics, cleanroom qualification tooling, and hardware-in-the-loop safety validation.
+
+== Selected Highlights
+
+* Invented PneuAct: fully 3D-printed, non-magnetic, lubricant-free 850 RPM MRI-compatible pneumatic stepper actuators (two robotics patents, IEEE ICRA & RA-L, Hackaday feature).
+* Delivered clinical & EU consortia (EU H2020 MURAB EUR 4.34M, PneuARMM EUR 70K with MST, PanoSurg EUR 50K with ZGT) plus 6 years of industrial Tier-1 V&V, HIL safety emulation, and precision mechanics.
+
+== Professional Experience
+
+=== System Lead Engineer, NTS D&E, Hengelo
+_High-precision systems, V&V & HIL validation_ | Mar 2022--Present
+
+* Led qualification-tooling workstreams (automated pressure decay, particle validation, Golden Sample calibration, HMI) and Safety PLC Emulator HIL mockup architecture validating safety-critical motion logic.
+* Resolved recurring fatigue failures in Inconel 718 flexures (2x life, ASML TC2024) and architected EU/Dutch R&D funding pilots (including RUG Cryo-Stage and Fraunhofer FIP).
+
+=== Lead Mechanical Engineer, VDL ETG T&D, Hengelo
+_Precision opto-mechanics & cleanroom tooling_ | Jul 2020--Feb 2022
+
+* Engineered micron-scale compliant leaf springs for YieldStar 500 optical fiducials (MATLAB stiffness sweeps & Siemens NX FEA) and led multi-engineer EXE5000 cleanroom tooling through supplier DFM and formal release.
+
+=== PhD Researcher, Surgical Robotics, University of Twente (SRL & RAM), Enschede
+_MRI-compatible robotics, clinical grants & prototyping lab_ | 2014--2020
+
+* Invented PneuAct, a fully 3D-printed, non-magnetic, lubricant-free 850 RPM MRI-compatible pneumatic stepper actuator with optical sensing (IEEE ICRA & RA-L, Hackaday).
+* Contributed to EU H2020 MURAB (EUR 4.34M; KUKA safety & Elmer FEM tissue modeling), PneuARMM (EUR 70K with MST Enschede), and PanoSurg (EUR 50K with ZGT Hengelo).
+* Commissioned and ran the Rapid Prototyping Lab (Stratasys Fortus 250mc, CNC, Fusion 360 CAM/Python G-code, laser) and supervised 15+ thesis students.
+
+=== Junior Researcher & MSc RA, TU Eindhoven & Amirkabir University
+_MRI/CT surgical mechanisms & biomechanics_ | 2006--2014
+
+* Designed biomimetic patient-mounted MRI/CT thorax mechanisms and compliant force cells at TU/e; built tendon-actuated RCM needle-insertion robots at Amirkabir (4 papers, 2 patents, 6+ students).
+
+== Education
+
+*PhD, Surgical Robotics*, University of Twente, Enschede | 2016--2020 +
+*MSc, Biomedical Engineering*, Amirkabir University of Technology, Tehran | 2006--2009 +
+*BSc, Mechanical Engineering*, Sharif University of Technology, Tehran | 2000--2006
+
+== Technical Skills
+
+[cols="1,4",frame=none,grid=none]
+|===
+|*Medical Robotics:* |MRI-compatible actuation (PneuAct 850 RPM), patient-mounted mechanisms, RCM kinematics, tendon drives, tissue force rigs
+|*Clinical & V&V:* |Safety-critical HIL emulation, qualification tooling, dFMEA, design reviews (PDR/CDR/PIR), clinical hospital co-development
+|*Prototyping & CAE:* |Stratasys FDM, CNC/CAM/G-code, Siemens NX, SolidWorks, CATIA, FreeCAD, ANSYS, Elmer FEM, MATLAB/Simulink
+|*Code & Spoken:* |Python, C#/.NET, C/C++, Git, LaTeX, EU/NL clinical grants; English (pro), Dutch (A2), Persian (native)
+|===

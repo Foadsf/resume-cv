@@ -26,8 +26,8 @@ build_all.cmd
 
 Run quality gates without building:
 ```cmd
-python tools\detect_cv_slop.py v1-systems-rd v2-software v3-program-mgr v4-mechanical-lead v5-mechatronics-systems
-python tools\validate_claims.py v4-mechanical-lead v5-mechatronics-systems
+python tools\detect_cv_slop.py v1-systems-rd v2-software v3-program-mgr v4-mechanical-lead v5-mechatronics-systems v6-surface-treatment-materials v7-semiconductor-equipment v8-rd-innovation-manager v9-medical-robotics-research v10-robotics-hardware v11-independent-consultant
+python tools\validate_claims.py v1-systems-rd v2-software v3-program-mgr v4-mechanical-lead v5-mechatronics-systems v6-surface-treatment-materials v7-semiconductor-equipment v8-rd-innovation-manager v9-medical-robotics-research v10-robotics-hardware v11-independent-consultant
 ```
 
 Verify PDF output:
@@ -41,10 +41,11 @@ Prerequisites: `asciidoctor-pdf` (Ruby gem), `miktex`/`pdflatex` (for LaTeX mode
 ## Architecture
 
 **Data layer** (`data/`): JSON files treated as YAML by the Python tools.
-- `claims.yml` — evidence ledger mapping claims to confidence levels, allowed variants, and source documents. Every metric or strong verb in a bullet must trace to a claim here.
-- `variants.yml` — variant registry with target roles and lead evidence per variant. Includes planned variants (v6–v8) not yet implemented.
-- `vocabulary_blocklist.yml` — forbidden phrases, weak opening verbs, and overclaim verbs requiring evidence.
-- `vocabulary_allowlist.yml` — approved technical terms (semiconductor equipment domain).
+- `claims.yml` - evidence ledger mapping claims to allowed variants and public-safe phrasing. Every metric or strong verb in a bullet must trace to a claim here.
+- `variants.yml` - variant registry with target roles and lead evidence across all 11 implemented variants (`v1` through `v11`).
+- `vocabulary_blocklist.yml` - forbidden phrases, weak opening verbs, and overclaim verbs requiring evidence.
+- `vocabulary_allowlist.yml` - approved technical terms (semiconductor equipment domain).
+- `docs/linkedin-profile.md` - ready-to-paste LinkedIn positioning kit synchronized with the 11 variants.
 
 **Quality gates** (`tools/`): Two Python validators that `build_all.cmd` runs before building.
 - `detect_cv_slop.py` — fails on forbidden phrases, warns on short/weak/generic bullets, detects missing compound-adjective hyphens (e.g. "MRI compatible" → "MRI-compatible"), and fails if any resume is missing an Education section. Scans `.tex`, `.adoc`, `.md` files.

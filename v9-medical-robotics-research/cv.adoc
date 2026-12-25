@@ -1,0 +1,72 @@
+= Foad S. Farimani, PhD - Surgical Robotics & Medical R&D CV
+:doctype: article
+:icons: font
+:nofooter:
+
+_Surgical Robotics & Medical Device R&D Lead (PhD) | Novel Actuators · Mechatronics · V&V_
+
+Apeldoorn, Netherlands | Dutch citizen | +31 614685010 | mailto:f.s.farimani@gmail.com[] | https://linkedin.com/in/fsfarimani[LinkedIn] | https://github.com/Foadsf[GitHub] | https://stackoverflow.com/users/4999991[Stack Overflow]
+
+== Professional Profile
+
+Full-stack medical-robotics and precision-hardware engineer bridging academic invention (TU Eindhoven, University of Twente, Amirkabir University) with industrial Tier-1 design-for-manufacture, risk closure, and verification rigor from ASML's semiconductor supply chain. Proven across patient-mounted MRI robots, novel pneumatic actuation, clinical grants, and regulated safety-critical V&V.
+
+== Selected Case Studies
+
+[cols="1,3",options="header"]
+|===
+| Case | Verified Contribution
+| PneuAct I-III & Optical MRI Sensing | Invented a new class of fully 3D-printed, electromagnetically stealth 850 RPM pneumatic stepper actuators (zero metal, electronics, or lubrication) plus MRI optical encoding; published at IEEE ICRA and RA-L and featured on Hackaday.
+| EU H2020 MURAB, PneuARMM & PanoSurg | Contributed KUKA collision safety and Elmer FEM tissue modeling to EU H2020 MURAB (EUR 4.34M); co-authored PneuARMM (EUR 70K with MST Enschede) patient-mounted chest biopsy robot and PanoSurg (EUR 50K with ZGT Hengelo).
+| TU/e & Amirkabir MRI Mechanisms | Designed biomimetic patient-mounted MRI/CT thorax robots and compliant force cells at TU Eindhoven; built tendon-actuated RCM needle-insertion robots at Amirkabir University (4 publications, 2 patents, 6+ students).
+| Industrial V&V & Precision Transfer | Scaled academic hardware skills into ASML Tier-1 production: Safety PLC HIL emulation, automated qualification tooling, micron-scale compliant leaf springs, and 2x flexure fatigue resolution (ASML TC2024).
+|===
+
+== Professional Experience
+
+=== System Lead Engineer, NTS D&E, Hengelo
+_High-precision systems, V&V & HIL validation_ | Mar 2022--Present
+
+* Led automated qualification-tooling workstreams (pressure decay, particle validation, Golden Sample calibration, HMI) and Safety PLC Emulator HIL mockup architecture.
+* Resolved Inconel 718 flexure fatigue failures (2x life, ASML TC2024), chaired the Surface Treatment competence, and architected NTS's EU/Dutch R&D funding engine (~40 opportunities, 4 consortium pilots).
+
+=== Lead Mechanical Engineer, VDL ETG T&D, Hengelo
+_Precision opto-mechanics & cleanroom tooling_ | Jul 2020--Feb 2022
+
+* Engineered micron-scale compliant leaf springs (MATLAB, Siemens NX FEA), led multi-engineer EXE5000 cleanroom tooling through supplier DFM, and closed formal PDR/CDR/PIR and TPD/PMI releases.
+
+=== PhD Researcher, Surgical Robotics, University of Twente (SRL & RAM), Enschede
+_MRI-compatible robotics, clinical grants & prototyping lab_ | 2014--2020
+
+* Invented PneuAct I-III, fully 3D-printed, non-magnetic, lubricant-free 850 RPM MRI-compatible pneumatic stepper actuators with optical encoders (IEEE ICRA & RA-L, Hackaday); built FreeCAD Python parametric generators (MotoP) and disposable MIS designs (McRobot 4.1).
+* Contributed to EU Horizon 2020 MURAB (EUR 4.34M; KUKA preemptive collision safety & Elmer FEM mechanical tissue imaging), PneuARMM (EUR 70K, UT/MST), and PanoSurg (EUR 50K, UT/ZGT).
+* Purchased, commissioned, and taught the Rapid Prototyping Lab (Stratasys Fortus 250mc, StepCraft CNC, Fusion 360 CAM/Python G-code, Trotec laser) while supervising 15+ students.
+
+=== Junior Researcher & MSc Research Assistant, TU Eindhoven (CST) & Amirkabir University
+_MRI/CT surgical mechanisms & biomechanics_ | 2006--2014
+
+* Designed biomimetic patient-mounted MRI/CT thorax robots, Simulink control loops, and MRI-compatible compliant force cells under Prof. Maarten Steinbuch at TU Eindhoven (2012--2014).
+* Designed, simulated, and prototyped tendon-actuated MRI/CT needle-insertion robots with RCM kinematics at Amirkabir University (2006--2009; 6+ students, 4 publications, 2 patents).
+
+== Technical Capabilities
+
+[cols="1,4",frame=none,grid=none]
+|===
+|*Medical Robotics:* |MRI-compatible actuation (PneuAct 850 RPM), patient-mounted mechanisms, RCM kinematics, tendon drives, tissue force rigs
+|*Clinical & V&V:* |Safety-critical HIL emulation, qualification tooling, dFMEA, design reviews (PDR/CDR/PIR), clinical hospital co-development
+|*Prototyping & CAE:* |Stratasys FDM, CNC/CAM/G-code, Siemens NX, SolidWorks, CATIA, FreeCAD, ANSYS, Elmer FEM, MATLAB/Simulink
+|*Code & Spoken:* |Python, C#/.NET, C/C++, Git, LaTeX, EU/NL clinical grants; English (pro), Dutch (A2), Persian (native)
+|===
+
+== Education
+
+* PhD, Surgical Robotics, University of Twente, Enschede, Netherlands (2016--2020)
+* MSc, Biomedical Engineering, Amirkabir University of Technology, Tehran, Iran (2006--2009)
+* BSc, Mechanical Engineering, Sharif University of Technology, Tehran, Iran (2000--2006)
+
+== Selected Patents, Grants & Publications
+
+* Patent: "MRI-Compatible Surgery Assistant Robot" (IR 66064)
+* Patent: "Drugs Injection Smart Robot" (IR 100300872)
+* Grants & Consortia: EU Horizon 2020 MURAB (EUR 4.34M), PneuARMM Pioneers in Healthcare (EUR 70K, UT/MST), PanoSurg Pioneers in Healthcare (EUR 50K, UT/ZGT).
+* Publications: Peer-reviewed articles in IEEE RA-L, IEEE ICRA, and Rapid Prototyping Journal on PneuAct MRI-compatible pneumatic actuation and additive-manufacturing surface friction.

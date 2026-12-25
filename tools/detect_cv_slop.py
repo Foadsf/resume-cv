@@ -89,7 +89,7 @@ def main() -> int:
                 warnings.append(f"{rel}:{idx}: weak opening verb: {bullet}")
             has_project_or_object = bool(
                 re.search(
-                    r"\b(EXE|EXE5000|NXE|NXT|YieldStar|QTool|qualification tooling|qualification-tooling|wafer stage|wafer-stage|E-pin|SCFS|Cable Slab|PneuAct|PneuARMM|PanoSurg|MURAB|RFI|Research Funding Initiative|Surface Treatment|Safety PLC|MBSE|FEM/CAE|CAD|PDR|CDR|PIR|TPD|PMI|MRI compatible|MRI-compatible|pneumatic|bellows|force decoupler|force-decoupler)\b",
+                    r"\b(EXE|EXE5000|NXE|NXT|YieldStar|QTool|qualification tooling|qualification-tooling|wafer stage|wafer-stage|E-pin|SCFS|Cable Slab|PneuAct|PneuARMM|PanoSurg|MURAB|RFI|Research Funding Initiative|Surface Treatment|Safety PLC|MBSE|FEM/CAE|CAD|PDR|CDR|PIR|TPD|PMI|MRI compatible|MRI-compatible|pneumatic|bellows|force decoupler|force-decoupler|KLA|Super Invar|Tribobond|Stavax|STL|Technology Angels|NXOpen|RDF|OWL|Hummink|CryoLeap|NXTGEN|Fraunhofer|Works Council|GitHub|Stack Overflow|IEEE|Hackaday|hardware-in-the-loop|rapid prototyping)\b",
                     bullet,
                     re.IGNORECASE,
                 )

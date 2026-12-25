@@ -1,0 +1,54 @@
+= Foad S. Farimani, PhD
+:doctype: article
+:icons: font
+:nofooter:
+
+_Surface Treatment Competence Chair | Fatigue Forensics, Coatings & Precision Finishing_
+
+Apeldoorn, Netherlands | Dutch citizen | +31 614685010 | mailto:f.s.farimani@gmail.com[] | https://linkedin.com/in/fsfarimani[LinkedIn] | https://github.com/Foadsf[GitHub]
+
+== Professional Summary
+
+Surface engineering leader and PhD mechanical engineer who doubled High-NA EUV flexure fatigue life (ASML Technology Conference 2024), chaired the NTS Group Surface Treatment Competence, qualified 14+ European surface-finishing suppliers, resolved blocking ASML and KLA coating/plating escalations, and authored the in-house Surface Treatment Laboratory (STL) R&D business case.
+
+== Selected Highlights
+
+* Doubled fatigue life (2x) on ASML EXE:5000 Inconel 718 folded leaf springs by tracing 280 MPa crack initiation to ~6 um wire-EDM recast and championing Plasmatec plasma polishing + Bodycote Kolsterising/K33 (ASML TC2024).
+* Appointed Chair of NTS Surface Treatment Competence: screened 14+ European suppliers via controlled 6-coupon benchmarks, advised KLA (Super Invar 32-5 ENP) and ASML (Tribobond 55 PVD, YS500 Stavax recast), and authored the STL R&D business case.
+
+== Professional Experience
+
+=== Surface Treatment Competence Chair & System Lead Engineer, NTS D&E, Hengelo
+_Tier-1 supplier to ASML, KLA & high-tech OEMs_ | Mar 2022--Present
+
+* Resolved recurring fatigue failures in EXE:5000 Inconel 718 folded leaf springs (280 MPa crack initiation vs. 438 MPa peak FEA) by tracing failures to ~6 um EDM recast layer and validating 2x life via Plasmatec plasma polishing and Bodycote Kolsterising/K33; credited at ASML Technology Conference 2024.
+* Chaired the NTS Surface Treatment competence, built a relational MS Access and SharePoint supplier database, and screened 14+ European shops across voltage-controlled EP, plasma polishing, Kolsterising, and PECM via 6-coupon benchmarks.
+* Delivered multi-OEM process consulting: specified KLA Super Invar 32-5 high-P ENP pretreatment (MIL-C-26074E, 15-plater EU shortlist), triaged EXE:5000 Tribobond 55 PVD lift-pin defects, and authored a 12-strip 10 um acid-etch recast plan for YieldStar 500 Stavax flexures.
+* Authored the in-house Surface Treatment Laboratory (STL) R&D business case, equipment architecture, and 6-week profit-pull roadmap, and audited dry-EP vendor claims under technical proof gates.
+
+=== Lead Mechanical Engineer, VDL ETG T&D, Hengelo
+_Tier-1 ASML precision mechanics & EUV tooling_ | Jul 2020--Feb 2022
+
+* Developed micron-scale compliant leaf springs for YieldStar 500 optical fiducials (parametric MATLAB stiffness sweeps & Siemens NX FEA) and matured NXE:3800 wafer-stage heat/defectivity shields through TPD/PMI release.
+* Led multi-engineer EXE5000 cable-slab tooling workstreams across cleanroom fixtures, molds, and supplier DFM closure.
+
+=== PhD Researcher, University of Twente
+_Additive manufacturing tribology & surgical robotics_ | 2016--2020
+
+* Published peer-reviewed research on frictional characteristics of FDM-manufactured surfaces (Rapid Prototyping Journal, 2020) and invented 3D-printed lubricant-free 850 RPM MRI pneumatic actuators (two patents, IEEE ICRA & RA-L).
+
+== Education
+
+*PhD, Surgical Robotics*, University of Twente, Enschede | 2016--2020 +
+*MSc, Biomedical Engineering*, Amirkabir University of Technology, Tehran | 2006--2009 +
+*BSc, Mechanical Engineering*, Sharif University of Technology, Tehran | 2000--2006
+
+== Technical Skills
+
+[cols="1,4",frame=none,grid=none]
+|===
+|*Surface Processes:* |Plasma polishing, Kolsterising (K33), electropolishing, high-P ENP, PVD (Tribobond), acid etching, passivation, PECM, dry-EP
+|*Metallurgy & QA:* |Wire-EDM recast forensics, SEM/EDS, metallography, fatigue testing, hydrogen embrittlement, MIL-C-26074E, AMS2700, ASTM A380/A967
+|*Alloys & Cleanroom:* |Inconel 718, Super Invar 32-5, Stavax (AISI 420), titanium alloys, stainless flexures, EUV cleanliness & TPD/PMI
+|*Tools & Spoken:* |Siemens NX, ANSYS, Python, MATLAB, MS Access/PowerApps, LaTeX; English (pro), Dutch (A2), Persian (native)
+|===

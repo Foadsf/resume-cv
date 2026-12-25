@@ -1,0 +1,88 @@
+\documentclass[10.5pt,a4paper]{article}
+\usepackage[margin=0.68in]{geometry}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{hyperref}
+\usepackage{xcolor}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{tabularx}
+\usepackage{fancyhdr}
+
+\definecolor{accent}{HTML}{123A63}
+\hypersetup{colorlinks=true,urlcolor=accent,linkcolor=accent}
+\titleformat{\section}{\Large\bfseries\color{accent}}{}{0em}{}[\titlerule]
+\titlespacing*{\section}{0pt}{9pt}{5pt}
+\titleformat{\subsection}{\large\bfseries}{}{0em}{}
+\titlespacing*{\subsection}{0pt}{6pt}{2pt}
+\setlist[itemize]{nosep,left=0pt,label=\textbullet,topsep=2pt}
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\fancyfoot[C]{\footnotesize Foad S. Farimani, Surface Treatment \& Materials Process Lead CV, Page \thepage}
+\setlength{\parindent}{0pt}
+
+\begin{document}
+\begin{center}
+ {\LARGE\bfseries Foad S. Farimani, PhD} \\[3pt]
+ {\small Surface Treatment Competence Chair\enspace$\mid$\enspace Fatigue Forensics, Coatings \& Precision Finishing} \\[4pt]
+ {\small Apeldoorn, Netherlands\enspace$\mid$\enspace Dutch citizen\enspace$\mid$\enspace +31\,614685010\enspace$\mid$\enspace \href{mailto:f.s.farimani@gmail.com}{f.s.farimani@gmail.com}\enspace$\mid$\enspace \href{https://linkedin.com/in/fsfarimani}{linkedin.com/in/fsfarimani}\enspace$\mid$\enspace \href{https://github.com/Foadsf}{github.com/Foadsf}}
+\end{center}
+
+\section{Professional Profile}
+Precision surface-integrity and materials-process leader with hands-on forensic failure analysis, multi-OEM consulting (ASML and KLA), European supplier qualification, and R\&D lab architecture. Bridges metallurgy (SEM/EDS, wire-EDM recast, hydrogen embrittlement, PVD, ENP, Kolsterising, plasma polishing, electropolishing) with semiconductor cleanliness, tolerances, and business execution.
+
+\section{Selected Case Studies}
+\begin{tabularx}{\textwidth}{@{}p{0.26\textwidth}X@{}}
+\textbf{EXE:5000 Inconel 718 Fatigue (2x Life)} & Solved the 280 MPa vs. 438 MPa FEA paradox via SEM/EDS and etched metallography exposing a ~6 um wire-EDM recast skin + brass-wire Zn; validated ~20\% (plasma), ~50\% (plasma+K33) on strips and 2x life on actual folded leaf springs (ASML TC2024). \\[4pt]
+\textbf{14+ European Supplier Qualification} & Ran a two-wave European audit (voltage-controlled EP, chemistry, Inconel 718 maturity, NDA) across Hegin, Multivalent/INNPLATE, Plasmatec, Plasotec, Bodycote, Ter Hoek (PECM), Vecom, Derustit, GTB, Galvame, and others using 6 wire-EDM T-coupons. \\[4pt]
+\textbf{KLA Super Invar 32-5 Nickel Plating} & Answered KLA's blocking pretreatment question for MIL-C-26074E Class 4 Grade B high-P ENP (12-15 um, EUV pre-clean), specifying the 5-step clean/etch/activate/strike/plate chain and a 15-plater EU shortlist. \\[4pt]
+\textbf{ASML Tribobond 55 PVD \& YS500 Stavax} & Separated arcing vs. delamination on Ionbond Tribobond 55 titanium lift pins at fixture contacts; authored a 12-strip 10 um acid-etch recast validation plan (AMS2700 hydrogen-embrittlement controls) for YieldStar 500 AISI 420 flexures. \\[4pt]
+\textbf{Surface Treatment Laboratory (STL)} & Authored the Norma Hengelo in-house R\&D lab business case (equipment architecture, metrology, co-funding routes, 6-week profit-pull roadmap) and enforced 4 technical proof gates on dry-EP vendor claims. \\[4pt]
+\end{tabularx}
+
+\section{Professional Experience}
+\subsection{Surface Treatment Competence Chair \& System Lead Engineer, NTS D\&E, Hengelo}
+{\small\textit{Tier-1 supplier to ASML, KLA \& high-tech OEMs}} \hfill {\small Mar 2022--Present}
+\begin{itemize}
+ \item Resolved recurring fatigue failures in EXE:5000 Inconel 718 folded leaf springs by tracing 280 MPa crack initiation to ~6 um wire-EDM recast layer and validating ~20\% (plasma), ~50\% (plasma+K33) on strips and 2x life on actual leaf springs; credited at ASML Technology Conference 2024.
+ \item Appointed Chair of the NTS Surface Treatment competence: built an MS Access / SharePoint / PowerApps supplier database aligned with Norma purchasing, organized Bodycote technical training, and briefed executive leadership.
+ \item Screened 14+ European surface-treatment suppliers across two structured waves (Hegin, Multivalent/INNPLATE, Plasmatec, Plasotec, Bodycote, Ter Hoek, Vecom, Derustit, GTB, Galvame) using 6 wire-EDM Inconel 718 T-coupons.
+ \item Delivered multi-OEM process consulting for KLA (Super Invar 32-5 high-P ENP pretreatment chain \& 15-plater shortlist), ASML EXE:5000 (Tribobond 55 PVD arcing/delamination triage on Ti lift pins), and ASML YieldStar 500 (Stavax AISI 420 10 um acid-etch recast validation plan with AMS2700 embrittlement controls).
+ \item Authored the in-house Surface Treatment Laboratory (STL) R\&D business case, CapEx/OpEx model, and 6-week profit-pull roadmap; audited dry-EP claims against four technical proof gates.
+\end{itemize}
+
+\subsection{Lead Mechanical Engineer, VDL ETG T\&D, Hengelo}
+{\small\textit{Tier-1 ASML precision mechanics \& EUV tooling}} \hfill {\small Jul 2020--Feb 2022}
+\begin{itemize}
+ \item Engineered YieldStar 500 compliant leaf springs (MATLAB stiffness scripts, Siemens NX FEA) and matured NXE:3800 wafer-stage heat/defectivity shields through cleanliness, thermal, and TPD/PMI release.
+ \item Led multi-engineer EXE5000 cable-slab tooling workstreams aligning cleanroom material selection, rubber/hose/metal-AM suppliers, and ASML reviews.
+\end{itemize}
+
+\subsection{PhD Researcher, University of Twente}
+{\small\textit{Additive manufacturing tribology \& surgical robotics}} \hfill {\small 2016--2020}
+\begin{itemize}
+ \item Authored peer-reviewed tribology research on FDM-manufactured surfaces (Rapid Prototyping Journal, 2020) and invented PneuAct lubricant-free 850 RPM pneumatic stepper actuators (two patents, IEEE ICRA/RA-L).
+\end{itemize}
+
+\section{Technical Capabilities}
+\begin{tabularx}{\textwidth}{@{}lX@{}}
+\textbf{Surface Processes} & Plasma polishing, Kolsterising (K33), electropolishing, high-P ENP, PVD (Tribobond), acid etching, passivation, PECM, dry-EP \\
+\textbf{Metallurgy \& QA} & Wire-EDM recast forensics, SEM/EDS, metallography, fatigue testing, hydrogen embrittlement, MIL-C-26074E, AMS2700, ASTM A380/A967 \\
+\textbf{Alloys \& Cleanroom} & Inconel 718, Super Invar 32-5, Stavax (AISI 420), titanium alloys, stainless flexures, EUV cleanliness \& TPD/PMI \\
+\textbf{Tools \& Spoken} & Siemens NX, ANSYS, Python, MATLAB, MS Access/PowerApps, \LaTeX{} | English (pro), Dutch (A2), Persian (native) \\
+\end{tabularx}
+
+\section{Education}
+\textbf{PhD, Surgical Robotics}, University of Twente, Enschede, Netherlands \hfill 2016--2020 \\
+\textbf{MSc, Biomedical Engineering}, Amirkabir University of Technology, Tehran, Iran \hfill 2006--2009 \\
+\textbf{BSc, Mechanical Engineering}, Sharif University of Technology, Tehran, Iran \hfill 2000--2006
+
+\section{Selected Patents, Grants \& Publications}
+\begin{itemize}
+ \item Patent: ``MRI-Compatible Surgery Assistant Robot'' (IR 66064)
+ \item Patent: ``Drugs Injection Smart Robot'' (IR 100300872)
+ \item Grants \& Consortia: EU Horizon 2020 MURAB (EUR 4.34M), PneuARMM Pioneers in Healthcare (EUR 70K, UT/MST), PanoSurg Pioneers in Healthcare (EUR 50K, UT/ZGT).
+ \item Publications: Peer-reviewed articles in IEEE RA-L, IEEE ICRA, and Rapid Prototyping Journal on PneuAct MRI-compatible pneumatic actuation and additive-manufacturing surface friction.
+\end{itemize}
+\end{document}

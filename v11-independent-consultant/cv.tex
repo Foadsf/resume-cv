@@ -1,0 +1,86 @@
+\documentclass[10.5pt,a4paper]{article}
+\usepackage[margin=0.68in]{geometry}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{hyperref}
+\usepackage{xcolor}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{tabularx}
+\usepackage{fancyhdr}
+
+\definecolor{accent}{HTML}{123A63}
+\hypersetup{colorlinks=true,urlcolor=accent,linkcolor=accent}
+\titleformat{\section}{\Large\bfseries\color{accent}}{}{0em}{}[\titlerule]
+\titlespacing*{\section}{0pt}{9pt}{5pt}
+\titleformat{\subsection}{\large\bfseries}{}{0em}{}
+\titlespacing*{\subsection}{0pt}{6pt}{2pt}
+\setlist[itemize]{nosep,left=0pt,label=\textbullet,topsep=2pt}
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\fancyfoot[C]{\footnotesize Foad S. Farimani, Independent Systems \& Mechatronics Consultant CV, Page \thepage}
+\setlength{\parindent}{0pt}
+
+\begin{document}
+\begin{center}
+ {\LARGE\bfseries Foad S. Farimani, PhD} \\[3pt]
+ {\small Independent Systems \& Mechatronics Consultant (PhD)\enspace$\mid$\enspace Fixed-Scope Engineering \& EU R\&D} \\[4pt]
+ {\small Apeldoorn, Netherlands\enspace$\mid$\enspace Dutch citizen\enspace$\mid$\enspace +31\,614685010\enspace$\mid$\enspace \href{mailto:f.s.farimani@gmail.com}{f.s.farimani@gmail.com}\enspace$\mid$\enspace \href{https://linkedin.com/in/fsfarimani}{linkedin.com/in/fsfarimani}\enspace$\mid$\enspace \href{https://github.com/Foadsf}{github.com/Foadsf}\enspace$\mid$\enspace\href{https://stackoverflow.com/users/4999991}{Stack Overflow}}
+\end{center}
+
+\section{Professional Profile}
+Independent PhD engineering advisor specializing in deliverable-based technical packages where physics, mechatronics, software automation, and R\&D funding intersect. Brings 10+ years of verified execution across ASML's DUV/EUV/High-NA supply chain, KLA process consulting, and European surgical robotics consortia.
+
+\section{Selected Case Studies}
+\begin{tabularx}{\textwidth}{@{}p{0.26\textwidth}X@{}}
+\textbf{Root-Cause Fatigue \& Surface Integrity} & Doubled fatigue life (2x) on ASML EXE:5000 Inconel 718 folded leaf springs (ASML TC2024), screened 14+ European surface-treatment suppliers, specified KLA Super Invar 32-5 high-P ENP pretreatment, and authored the STL R\&D business case. \\[4pt]
+\textbf{Qualification Tooling \& Safety HIL} & Led NXT and EXE:5000 E-pin QTool workstreams (pressure decay, particle validation, Golden Sample calibration, HMI) and Safety PLC Emulator HIL mockup architecture. \\[4pt]
+\textbf{Precision Mechanics \& Release} & Led multi-engineer EXE:5000 Cable Slab tooling (E0127/E0086/E0079/E0273) through machined hardware and trial bends; engineered YieldStar 500 compliant leaf springs and NXE:3800 thermal/TPD releases. \\[4pt]
+\textbf{EU \& Dutch R\&D Grant Architecture} & Architected NTS's Research Funding Initiative (~40 screened opportunities, 634-triple RDF/OWL 2 KG, 4 consortium pilots) alongside EUR 4.46M+ in prior Horizon 2020 and clinical robotics grants. \\[4pt]
+\end{tabularx}
+
+\section{Professional Experience}
+\subsection{System Lead Engineer \& Surface Treatment Competence Chair, NTS D\&E, Hengelo}
+{\small\textit{Tier-1 supplier to ASML \& KLA}} \hfill {\small Mar 2022--Present}
+\begin{itemize}
+ \item Resolved recurring EXE:5000 Inconel 718 folded leaf-spring fatigue failures via ~6 um EDM recast diagnosis, Plasmatec plasma polishing, and Kolsterising/K33, validating 2x life (ASML Technology Conference 2024).
+ \item Chaired the Surface Treatment competence: screened 14+ European suppliers, advised on KLA Super Invar 32-5 high-P ENP pretreatment, triaged Tribobond 55 PVD defects, and authored the STL R\&D business case.
+ \item Led ASML qualification-tooling workstreams (QTool Refurbishment, M90, NXT, EXE:5000), EXE:5200 SCFS system engineering, and Safety PLC Emulator HIL mockup architecture.
+ \item Architected NTS's Research Funding Initiative (~40 EU/Dutch calls, 634-triple RDF/OWL 2 KG, 4 consortium pilots) and represented NTS in ASML Technology Angels.
+\end{itemize}
+
+\subsection{Lead Mechanical Engineer, VDL ETG T\&D, Hengelo}
+{\small\textit{Tier-1 ASML precision opto-mechanics}} \hfill {\small Jul 2020--Feb 2022}
+\begin{itemize}
+ \item Led multi-engineer EXE5000 cable-slab tooling workstreams across E0127, E0086, E0079, and E0273 through supplier DFM, machined hardware, and validated first formed cable bends.
+ \item Developed YieldStar 500 compliant leaf-spring MATLAB/NX FEA packages, matured NXE:3800 heat shields through PDR/CDR/PIR and TPD/PMI release, and built NXOpen (C\#/Python) CAD automation.
+\end{itemize}
+
+\subsection{PhD Researcher, University of Twente \& TU Eindhoven}
+{\small\textit{MRI-compatible surgical robotics}} \hfill {\small 2012--2020}
+\begin{itemize}
+ \item Invented PneuAct 850 RPM non-magnetic MRI pneumatic stepper actuators (two patents, IEEE ICRA \& RA-L); delivered in EU H2020 MURAB (EUR 4.34M), PneuARMM (EUR 70K), and PanoSurg (EUR 50K).
+\end{itemize}
+
+\section{Technical Capabilities}
+\begin{tabularx}{\textwidth}{@{}lX@{}}
+\textbf{Systems \& V\&V} & Requirements, TPS mapping, QTool architecture, PDR/CDR/PIR, TPD/PMI, HIL/Safety PLC validation, MBSE \\
+\textbf{Mechanics \& Surface} & Siemens NX, SolidWorks, CATIA, FreeCAD, ANSYS, Elmer FEM, OpenFOAM, compliant flexures, surface integrity \\
+\textbf{Software \& Grants} & Python, C\#/.NET, NXOpen, MATLAB, RDF/OWL/SPARQL, Git, \LaTeX{}, Horizon Europe / Chips JU / Eurostars / NXTGEN \\
+\textbf{Engagement \& Spoken} & Fixed-scope milestone SOWs (Netherlands \& Europe, hybrid/remote) | English (pro), Dutch (A2), Persian (native) \\
+\end{tabularx}
+
+\section{Education}
+\textbf{PhD, Surgical Robotics}, University of Twente, Enschede, Netherlands \hfill 2016--2020 \\
+\textbf{MSc, Biomedical Engineering}, Amirkabir University of Technology, Tehran, Iran \hfill 2006--2009 \\
+\textbf{BSc, Mechanical Engineering}, Sharif University of Technology, Tehran, Iran \hfill 2000--2006
+
+\section{Selected Patents, Grants \& Publications}
+\begin{itemize}
+ \item Patent: ``MRI-Compatible Surgery Assistant Robot'' (IR 66064)
+ \item Patent: ``Drugs Injection Smart Robot'' (IR 100300872)
+ \item Grants \& Consortia: EU Horizon 2020 MURAB (EUR 4.34M), PneuARMM Pioneers in Healthcare (EUR 70K, UT/MST), PanoSurg Pioneers in Healthcare (EUR 50K, UT/ZGT).
+ \item Publications: Peer-reviewed articles in IEEE RA-L, IEEE ICRA, and Rapid Prototyping Journal on PneuAct MRI-compatible pneumatic actuation and additive-manufacturing surface friction.
+\end{itemize}
+\end{document}
