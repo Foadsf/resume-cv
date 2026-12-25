@@ -34,3 +34,6 @@ __pycache__/
 # Private evidence ledger — full version with local source paths + internal notes
 # (public repo ships only the sanitized data/claims.yml)
 data/claims.private.yml
+
+# Local agent metadata
+.claude/
