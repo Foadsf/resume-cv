@@ -6,8 +6,8 @@ Ready-to-paste, public-safe LinkedIn copy synchronized with the 11 role-targeted
 
 ## 1. Headline Options (Pick Based on Primary Search Lane)
 
-1. **Broad Senior Systems & Semiconductor Lead (Recommended Default)**
-   `System Lead Engineer (PhD) | ASML DUV/EUV/High-NA Supply Chain | Precision Mechanics, Surface Integrity & R&D Strategy`
+1. **Broad Senior Systems, Venture & Semiconductor Lead (Active Live Headline)**
+   `Co-founder (NovoSurface B.V., PneuRobotics) & System Lead Engineer (PhD) | ASML DUV/EUV/High-NA, Surface Integrity & Precision Mechatronics`
 
 2. **Surface Treatment & Precision Manufacturing Specialist**
    `Surface Treatment Competence Chair & System Lead Engineer (PhD) | Fatigue Forensics, EUV Flexures & Precision Finishing (ASML / KLA)`
@@ -24,19 +24,18 @@ Ready-to-paste, public-safe LinkedIn copy synchronized with the 11 role-targeted
 
 I turn hard physical constraints into qualified hardware, repeatable engineering systems, and funded R&D programs.
 
-Over the past 10+ years across ASML's Tier-1 semiconductor supply chain (NTS Development & Engineering, VDL ETG Technology & Development) and Dutch academic surgical robotics (University of Twente, TU Eindhoven), my work has sat where deep first-principles mechanics meets system integration, software automation, and business strategy.
+Over the past 10+ years across ASML's Tier-1 semiconductor supply chain (NTS Development & Engineering, VDL ETG Technology & Development) and Dutch academic surgical robotics (University of Twente, TU Eindhoven), my work has sat where first-principles mechanics meets system integration, surface engineering, and deep-tech ventures.
 
 Selected highlights:
-- Doubled fatigue life (2x) on High-NA EUV (EXE:5000) Inconel 718 folded leaf springs by tracing cracks that defied peak FEA stress to a wire-EDM recast layer and championing plasma polishing + Kolsterising (K33). Credited at the ASML Technology Conference 2024.
-- Appointed Chair of the NTS Surface Treatment Competence: screened 14+ European suppliers, built a relational supplier/process database, advised across ASML and KLA (Super Invar 32-5 electroless nickel plating, Tribobond 55 PVD coating PER, YieldStar 500 Stavax recast plan), and authored the in-house Surface Treatment Laboratory (STL) R&D business case.
-- Delivered qualification tooling, hardware, and HIL validation across five ASML platforms (TWINSCAN NXT, NXE:3800, EXE:5000, EXE:5200, YieldStar 500), including leading a multi-engineer EXE:5000 Cable Slab tooling team from CAD to machined cleanroom hardware and leading mockup architecture for a Safety PLC Emulator.
-- Architected NTS's Research Funding Initiative (RFI): built a multi-criteria ranking framework and a 634-triple RDF/OWL 2 semantic knowledge graph to screen ~40 EU/Dutch R&D opportunities (Chips JU, Horizon Europe, Eurostars, NXTGEN) and structure four consortium pilots.
-- Invented PneuAct during my PhD: a fully 3D-printed, non-magnetic, lubricant-free 850 RPM pneumatic stepper actuator safe inside MRI scanners (2 robotics patents, IEEE ICRA & RA-L, featured on Hackaday), and co-founded PneuRobotics to commercialize MRI-compatible pneumatic surgical robotics alongside translational projects such as PneuARMM.
-- Co-founder of NovoSurface B.V. (novosurface.nl), focused on precision electrochemical surface treatment and finishing for high-tech metal components. Active open-source contributor (240 public GitHub repositories, 1,590+ stars, Top-3% Stack Overflow with 14k+ reputation).
+- Co-founder of NovoSurface B.V. (novosurface.nl), focused on precision electrochemical surface treatment and finishing for high-tech metal components, and co-founder of PneuRobotics, commercializing MRI-compatible pneumatic surgical robotics.
+- Doubled fatigue life (2x) on High-NA EUV (EXE:5000) Inconel 718 folded leaf springs by tracing cracks to wire-EDM recast damage and championing plasma polishing + Kolsterising (K33), credited at the ASML Technology Conference 2024.
+- Chaired the NTS Surface Treatment Competence across ASML and KLA (14+ European suppliers screened, Super Invar 32-5 electroless nickel plating, Tribobond 55 PVD triage, YieldStar 500 Stavax recast plan, Surface Treatment Lab business case).
+- Delivered qualification tooling, cleanroom hardware, and HIL validation across five ASML platforms (TWINSCAN NXT, NXE:3800, EXE:5000, EXE:5200, YieldStar 500), including leading a multi-engineer EXE:5000 Cable Slab tooling team and mockup architecture for a Safety PLC Emulator.
+- Architected NTS's Research Funding Initiative (~40 EU/Dutch R&D calls, 634-triple RDF/OWL 2 knowledge graph, 4 consortium pilots), co-initiated the Mechanical Engineering competence cluster (FEA/CAE, Fluidics/Pneumatics), and helped guide the software department's SVN-to-Git migration.
+- Invented PneuAct (PhD, University of Twente): a fully 3D-printed, non-magnetic, lubricant-free 850 RPM MRI-safe pneumatic stepper actuator (IEEE ICRA & RA-L, Hackaday, 2 robotics patents). Co-authored EU H2020 MURAB (EUR 4.34M; Deputy Coordinator & Interim PM), PIHC PneuARMM (EUR 70K), and PanoSurg (EUR 50K), and supervised 32 academic collaborators across UT, TU/e, and Amirkabir.
+- Open-source engineering builder (168 original GitHub repos): freecad-nxstyle, Katydid, freecad-strata, CanonCAD, octalab/octc, pyvsm, pdae-asymp, microtopos, holoscope, c99gui, and barellm.
 
-Open to senior technical leadership roles (System Architect, Principal Mechanical/Mechatronics Engineer, Surface Integrity / R&D Lead) and high-impact engineering collaborations across the Netherlands and Europe.
-
-Website: https://foadsf.github.io/ | Contact: f.s.farimani@gmail.com | GitHub: github.com/Foadsf
+Website & full portfolio: https://foadsf.github.io/ | Academic collaborations: https://foadsf.github.io/collaborations/ | GitHub: https://github.com/Foadsf | Contact: f.s.farimani@gmail.com
 
 ---
 
