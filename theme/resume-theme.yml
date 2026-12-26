@@ -9,42 +9,48 @@ font:
       bold_italic: fonts/lmroman10-bolditalic.ttf
 page:
   background-color: FDFDFB
-  margin: [0.31in, 0.36in, 0.31in, 0.36in]
+  margin: [0.55in, 0.7in, 0.45in, 0.7in]
 base:
+  text-align: left
   font-family: Latin Modern Roman
   font-color: 263238
   border-color: C8D8DD
   border-width: 0.45
-  font-size: 7.85
-  line-height: 1.03
+  font-size: 9.2
+  line-height: 1.17
+prose:
+  margin-bottom: 4
 heading:
+  min-height-after: 45
+  h1-text-align: left
   font-color: 153E52
   font-style: bold
-  h1-font-size: 13.2
-  h2-font-size: 9.3
-  h3-font-size: 8.4
+  h1-font-size: 19
+  h2-font-size: 12.5
+  h3-font-size: 10
   line-height: 1
-  margin-bottom: 2
-  margin-top: 3.8
+  margin-bottom: 3
+  margin-top: 5
 title-page:
   display: none
 link:
   font-color: 1F6F78
 list:
-  indent: 8.5
-  item-spacing: 0.4
+  indent: 11
+  item-spacing: 2
   marker-font-color: B86B35
 table:
-  font-size: 7.15
+  font-size: 9
   border-color: D6E1E5
   grid-color: E3EAED
-  cell-padding: [1.4, 2.4, 1.4, 2.4]
+  cell-padding: [1.2, 3, 1.2, 3]
   head:
     background-color: EAF3F5
     font-color: 153E52
     font-style: bold
   body:
-    stripe-background-color: F6FAFA
+    background-color: FDFDFB
+    stripe-background-color: FDFDFB
 description-list:
   term-font-style: bold
   term-font-color: 153E52

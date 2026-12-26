@@ -1,6 +1,6 @@
 # Project Overview
 
-This repository is a "code-based" document generation project containing the source code for a variant-based resume and Curriculum Vitae (CV) system for Foad S. Farimani, PhD. The project leverages **LaTeX** and **AsciiDoc** to produce PDFs tailored for three distinct professional role families:
+This repository is a "code-based" document generation project containing the source code for a variant-based resume and Curriculum Vitae (CV) system for Foad S. Farimani, PhD. The project leverages **LaTeX** and **AsciiDoc** to produce PDFs tailored for eleven role families (listed in `data/variants.yml`), for example:
 1. **v1-systems-rd:** Systems Architect, R&D Manager, and Engineering Lead.
 2. **v2-software:** .NET/C# Developer and Software Architect.
 3. **v3-program-mgr:** Program Manager and Project Manager.
@@ -32,6 +32,7 @@ asciidoctor-pdf cv.adoc
 
 ## Development Conventions
 
-- **Master Templates:** The `/template` directory contains the master source files (`resume-onepage.tex/adoc` and `cv-full.tex/adoc`). These master files use `[V1]`, `[V2]`, and `[V3]` comment blocks to outline the content differences between the roles.
-- **Variant Instantiation:** The three variant folders (`v1-systems-rd/`, `v2-software/`, `v3-program-mgr/`) act as ready-to-compile instances. When modifying core content, updates should ideally originate in the `template/` files and then be manually propagated or adapted to the respective `vX-*` target folders to maintain consistency across the variants.
+- **Master Templates:** The `/template` directory contains a starting point for new variants (`resume-onepage` and `cv-full`).
+- **Variant Instantiation:** The `vN-*` folders are ready to compile. Edit the `.adoc` files, then run `python tools/adoc_to_tex.py` to write the `.tex` files.
+- **Tone:** Plain first person, short and confident, without breakthrough language, internal part numbers, supplier names or grant amounts. See `docs/writing-style-guide.md`.
 - **Clean Builds:** Always ensure that `build.cmd` or equivalent logic is used to delete temporary auxiliary files so that the repository remains clean and unpolluted with intermediate compilation artifacts.

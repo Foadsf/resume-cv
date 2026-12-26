@@ -1,49 +1,53 @@
 = Foad S. Farimani, PhD
 :doctype: article
 :icons: font
+:nofooter:
 
-Systems Engineer & Architect · Hardware Inventor · Robotics & Precision Manufacturing
+_Robotics hardware engineer_
 
-Apeldoorn, Netherlands | Dutch citizen | +31 614685010 | f.s.farimani@gmail.com | linkedin.com/in/fsfarimani | github.com/Foadsf | https://stackoverflow.com/users/4999991[Stack Overflow]
+Apeldoorn, Netherlands | Dutch citizen | +31 614685010 | mailto:f.s.farimani@gmail.com[] | https://linkedin.com/in/fsfarimani[LinkedIn] | https://github.com/Foadsf[GitHub]
 
-== Summary
+== Profile
 
-I'm a systems engineer and a lifelong inventor. I filed my first two robotics patents in Iran in my twenties, then designed a robot motor that runs on nothing but air, no metal, no electronics, fast enough to drive a surgical robot inside a live MRI scanner (IEEE ICRA, RA-L, picked up by Hackaday). I bring that blank-page-to-shipped instinct to the world's most demanding precision manufacturing: for ASML's machines I doubled the fatigue life of a critical flexure (credited at ASML's 2024 Technology Conference), chair the surface-treatment competence, and built a research-funding pipeline that opened EU and national R&D programs for the company. I move fluently across CAD, CAE, CAM, and PLM, and I lead the teams that turn ideas into hardware.
+I design and build robot hardware. For my PhD I invented a 3D-printed motor that runs on air, for robots inside MRI scanners. Since 2020 I've worked on precision parts, tooling and test equipment for chip-making machines, so I design hardware that can be made, tested and shipped.
 
 == Experience
 
-=== System Lead Engineer, NTS D&E, Hengelo
-_Mar 2022-Present_
+=== System Lead Engineer, NTS Development & Engineering, Hengelo
+_Supplier to ASML and other machine builders. Chair of the surface treatment competence._ | Mar 2022 to present
 
-* Doubled the fatigue life of a critical Inconel 718 flexure by hunting a recurring failure down to its root cause in the metallurgy and killing it at the source; ASML credited the result at its 2024 Technology Conference.
-* Built NTS's Research Funding Initiative from nothing: a pipeline linking the company's engineering strengths to EU and Dutch R&D money (Chips JU, Horizon Europe, ChipTech Twente), with ~40 opportunities screened.
-* Chair the Surface Treatment competence, standing up NTS's in-house precision-finishing capability and the supplier network behind it.
-* Run systems engineering and architecture on ASML module programs, from requirements and design reviews through release.
+* Led work on the test equipment used to qualify modules, covering leak tests, particle tests, calibration and the operator interface.
+* Led the design of a mock-up for testing safety PLC software without the real machine (hardware-in-the-loop).
+* Found out why a set of leaf springs kept breaking too early: wire cutting (EDM) leaves a thin damaged layer on the surface. Polishing it off and hardening the surface doubled their life, and ASML's engineers credited me with the idea.
+* Did the system engineering for a sensor assembly, from kick-off to its first release, and tested the water flow through cooling plates.
 
-=== Lead Mechanical Engineer, VDL ETG T&D
-_Jul 2020-Feb 2022_
+=== Lead Mechanical Engineer, VDL ETG Technology & Development, Hengelo
+_Supplier to ASML_ | Jul 2020 to Feb 2022
 
-* Led a multi-engineer team that cracked the densest cable-and-hose routing problem in ASML's EXE5000, building the integration tooling end to end, from fixtures and molds to supplier and manufacturability sign-off.
-* Designed the precision leaf-spring mechanics behind YieldStar 500's optical fiducials, where microns of stiffness decide whether the metrology hits alignment.
-* Shaped the early VES force-decoupler bellows, the parts that keep a precision stage from shaking itself apart, balancing pressure, stiffness, and what suppliers could actually build.
+* Led a team of engineers designing the tooling for a cable and hose assembly in an EUV machine: fixtures, forming tools and molds, up to the first bent cables.
+* Worked out leaf springs for mounting optical reference marks in a measuring machine, with MATLAB calculations and finite element analysis in Siemens NX.
+* Compared bellows designs on stiffness and pressure drop, using ANSYS.
 
-=== PhD Researcher, Surgical Robotics, University of Twente
-_2016-2020_
+=== Researcher, University of Twente and TU Eindhoven
+_Surgical robots. Deputy coordinator and interim project manager of MURAB (Horizon 2020)._ | 2012 to 2020
 
-* Invented PneuAct: a 3D-printed pneumatic stepper motor with no metal and no electronics, running at 850 RPM safely inside an MRI scanner. Published at IEEE ICRA and RA-L; featured on Hackaday and U-Today.
-* Designed and prototyped patient-mounted surgical robots end to end: mechanism, actuation, sensing, and control.
-* Delivered research inside the EU's EUR 4.34M MURAB consortium (robotic MRI and ultrasound biopsy), plus the PneuARMM and PanoSurg grants.
+* Invented PneuAct, a 3D-printed stepper motor that runs on air and works inside MRI scanners. Published at IEEE ICRA and in IEEE RA-L, and featured on Hackaday.
+* Built the optical position sensing, the control and the test benches for these motors.
+* Helped win Pioneers in Healthcare funding for two projects with hospitals: PneuARMM, a robot arm for lung procedures (MST, Enschede), and PanoSurg, 3D views from bladder endoscopy (ZGT, Hengelo).
 
 == Education
 
-*PhD, Surgical Robotics* | University of Twente, Enschede | 2016-2020 +
-*MSc, Biomedical Engineering* | Amirkabir University of Technology, Tehran | 2006-2009 +
-*BSc, Mechanical Engineering* | Sharif University of Technology, Tehran | 2000-2006
+*PhD, Surgical Robotics*, University of Twente, Enschede | 2025 +
+*MSc, Biomedical Engineering*, Amirkabir University of Technology, Tehran | 2009 +
+*BSc, Mechanical Engineering*, Sharif University of Technology, Tehran | 2006
 
-== Technical Skills
+== Skills
 
-Systems engineering:: Architecture, requirements, interfaces, MBSE, design reviews (PDR/CDR), V&V, configuration and release
-Design & PLM:: CAD (Siemens NX, SolidWorks, CATIA), CAE/FEM (ANSYS/APDL), CAM, PLM/PDM
-Robotics & hardware:: Novel actuator and mechanism design, pneumatic actuation, compliant mechanisms, sensing, motion control, rapid prototyping, 3D printing
-Manufacturing:: Design-for-manufacture, precision tooling, fixtures and molds, surface treatment, supplier and manufacturability closure
-Leadership:: Team and competence leadership, R&D funding strategy, stakeholder alignment
+[cols="1,4",frame=none,grid=none]
+|===
+|*Robots* |Motor and mechanism design, pneumatics, flexures, sensors, control
+|*Making* |3D printing, CNC milling, laser cutting, fixtures and molds, design for manufacturing, surface treatment
+|*Testing* |Test benches, hardware-in-the-loop, leak and particle tests, calibration
+|*Software* |Siemens NX, SolidWorks, CATIA, FreeCAD, ANSYS, MATLAB/Simulink, Python, C#
+|*Languages* |English (professional), Dutch (A2), Persian (native)
+|===

@@ -1,199 +1,73 @@
-%% =============================================================================
-%% ONE-PAGE RESUME TEMPLATE, Foad S. Farimani
-%% =============================================================================
-%% VARIANTS: Uncomment/swap the tagged blocks for each target role:
-%%  [V1] Systems/R&D Lead
-%%  [V2] Software Engineer/Architect
-%%  [V3] Program Manager
-%% =============================================================================
-
+% Generated from resume-onepage.adoc by tools/adoc_to_tex.py. Edit the .adoc file instead.
 \documentclass[10pt,a4paper]{article}
-
-%%, Packages ----------------------------------------------------------------
-\usepackage[margin=0.55in]{geometry}
+\usepackage[margin=0.7in]{geometry}
 \usepackage{enumitem}
 \usepackage{titlesec}
-\usepackage{hyperref}
 \usepackage{xcolor}
-\usepackage{fontenc}
 \usepackage[T1]{fontenc}
 \usepackage{lmodern}
+\usepackage{microtype}
 \usepackage{tabularx}
-\usepackage{multicol}
+\usepackage{fancyhdr}
+\usepackage{hyperref}
 
-%%, Colors & Styles ---------------------------------------------------------
-\definecolor{accent}{HTML}{2B5797}
-\hypersetup{colorlinks=true,urlcolor=accent,linkcolor=accent}
-
+\definecolor{accent}{HTML}{123A63}
+\hypersetup{colorlinks=true,urlcolor=accent,linkcolor=accent,pdftitle={Foad S. Farimani, PhD},pdfauthor={Foad S. Farimani}}
 \titleformat{\section}{\large\bfseries\color{accent}}{}{0em}{}[\titlerule]
-\titlespacing*{\section}{0pt}{6pt}{4pt}
-
-\setlist[itemize]{nosep,left=0pt,label=\textbullet,topsep=2pt}
+\titlespacing*{\section}{0pt}{12pt}{5pt}
+\setlist[itemize]{nosep,itemsep=2pt,left=0pt,label=\textbullet,topsep=3pt}
 \pagestyle{empty}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\fancyfoot[C]{\footnotesize Foad S. Farimani, page \thepage}
 \setlength{\parindent}{0pt}
+\raggedbottom
+% Start a new page when fewer than #1 lines are left, so a job stays with its text.
+\newcommand{\keeplines}[1]{\par\ifdim\dimexpr\pagegoal-\pagetotal<#1\baselineskip\newpage\fi}
 
-%% =============================================================================
 \begin{document}
 
-%%, Header ------------------------------------------------------------------
 \begin{center}
- {\LARGE\bfseries Foad S. Farimani} \\[3pt]
- %%--- VARIANT TAGLINE --------------------------------------------------------
- %% [V1] Systems/R\&D Lead:
- {\small Lead Systems Engineer\enspace$\mid$\enspace PhD in Surgical Robotics\enspace$\mid$\enspace Semiconductor \& Medical Devices}
- %% [V2] Software Engineer/Architect:
- % {\small Software Engineer / Architect\enspace$\mid$\enspace C\#/.NET, Python\enspace$\mid$\enspace FLOSS Advocate}
- %% [V3] Program Manager:
- % {\small Program Manager\enspace$\mid$\enspace R\&D Leadership\enspace$\mid$\enspace Cross-Functional Delivery}
- %%----------------------------------------------------------------------------
- \\[3pt]
- {\footnotesize
-  Apeldoorn, Netherlands\enspace$\mid$\enspace
-  \href{mailto:f.s.farimani@gmail.com}{f.s.farimani@gmail.com}\enspace$\mid$\enspace
-  \href{https://linkedin.com/in/fsfarimani}{LinkedIn}\enspace$\mid$\enspace
-  \href{https://github.com/Foadsf}{GitHub}\enspace$\mid$\enspace
-  \href{https://stackoverflow.com/users/4999991}{Stack Overflow (14k+)}
- }
+ {\LARGE\bfseries Foad S. Farimani, PhD} \\[4pt]
+ {\small \textit{Systems engineer for precision machines}} \\[3pt]
+ {\footnotesize Apeldoorn, Netherlands~$\mid$ Dutch citizen~$\mid$ +31 614685010~$\mid$ \href{mailto:f.s.farimani@gmail.com}{f.s.farimani@gmail.com}~$\mid$ \href{https://linkedin.com/in/fsfarimani}{LinkedIn}~$\mid$ \href{https://github.com/Foadsf}{GitHub}}
 \end{center}
-
-%%, Professional Summary ----------------------------------------------------
-\section{Professional Summary}
-%%--- VARIANT SUMMARY ----------------------------------------------------------
-%% [V1] Systems/R&D Lead:
-Systems engineer with 8+ years in high-precision manufacturing and R\&D, including
-PhD research in MRI-compatible surgical robotics. Proven track record delivering
-complex mechatronic systems for ASML supply chain at NTS. Experienced in
-EU Horizon 2020 grant writing and cross-disciplinary team leadership.
-
-%% [V2] Software Engineer/Architect:
-% Software engineer with deep expertise in C\#/.NET and Python, backed by a PhD
-% in surgical robotics requiring real-time control systems. Active open-source
-% contributor (166 repos, 490+ stars on GitHub) and top-2\% Stack Overflow user
-% (14k+ reputation). Background in high-precision systems provides unique
-% perspective on software architecture for embedded and enterprise applications.
-
-%% [V3] Program Manager:
-% Technical program manager combining PhD-level research leadership with
-% industrial project delivery at NTS (ASML supplier). Experienced in
-% EU Horizon 2020 grant acquisition, multi-stakeholder coordination, and
-% translating complex R\&D into production-ready systems. Strong background
-% in systems engineering and cross-functional team management.
-%%------------------------------------------------------------------------------
-
-%%, Core Competencies -------------------------------------------------------
-\section{Core Competencies}
-\begin{center}
-%%--- VARIANT COMPETENCIES -----------------------------------------------------
-%% [V1] Systems/R&D Lead:
-\small
-Systems Architecture\enspace$\cdot$\enspace
-Mechatronics Design\enspace$\cdot$\enspace
-Surgical Robotics\enspace$\cdot$\enspace
-MRI Compatibility\enspace$\cdot$\enspace
-Pneumatic Actuation\enspace$\cdot$\enspace
-Additive Manufacturing\enspace$\cdot$\enspace
-ASML/Semiconductor Tooling\enspace$\cdot$\enspace
-EU Grant Writing\enspace$\cdot$\enspace
-V\&V\enspace$\cdot$\enspace
-Siemens NX\enspace$\cdot$\enspace
-C\#/.NET\enspace$\cdot$\enspace
-Python
-
-%% [V2] Software Engineer/Architect:
-% \small
-% C\#/.NET\enspace$\cdot$\enspace
-% Python\enspace$\cdot$\enspace
-% Software Architecture\enspace$\cdot$\enspace
-% Real-Time Control Systems\enspace$\cdot$\enspace
-% REST APIs\enspace$\cdot$\enspace
-% Git/CI-CD\enspace$\cdot$\enspace
-% Open Source Development\enspace$\cdot$\enspace
-% Numerical Computing\enspace$\cdot$\enspace
-% Embedded Software\enspace$\cdot$\enspace
-% Agile/Scrum\enspace$\cdot$\enspace
-% Technical Documentation
-
-%% [V3] Program Manager:
-% \small
-% Program Management\enspace$\cdot$\enspace
-% R\&D Strategy\enspace$\cdot$\enspace
-% Stakeholder Management\enspace$\cdot$\enspace
-% EU Horizon 2020 Grants\enspace$\cdot$\enspace
-% Risk Management\enspace$\cdot$\enspace
-% Cross-Functional Teams\enspace$\cdot$\enspace
-% Systems Engineering\enspace$\cdot$\enspace
-% Budget Planning\enspace$\cdot$\enspace
-% Agile/Waterfall\enspace$\cdot$\enspace
-% Technical Roadmapping
-%%------------------------------------------------------------------------------
-\end{center}
-
-%%, Experience --------------------------------------------------------------
-\section{Professional Experience}
-
-\textbf{System Lead Engineer} \hfill NTS D\&E, Hengelo \\
-{\small\textit{ASML supplier, high-precision manufacturing}} \hfill {\small Mar 2022--Present}
+\section{Profile}
+I'm a mechanical engineer working on whole systems. Since 2020 I've worked on parts and tools for chip-making machines, first at VDL ETG and now at NTS. Before that I built small robots that work inside MRI scanners. I'm at my best on hard problems that cross disciplines, from the first requirements to tested, released hardware.
+\section{Experience}
+\textbf{System Lead Engineer}, NTS Development \& Engineering, Hengelo \hfill Mar 2022 to present \\
+{\small \textit{Supplier to ASML and other machine builders. Chair of the surface treatment competence.}}
 \begin{itemize}
- %%--- VARIANT BULLETS (pick 3-4 most relevant) --------------------------------
- %% [V1] Systems/R&D Lead:
- \item Led system-level design and integration of precision modules for ASML lithography equipment, managing requirements across mechanical, electrical, and software domains.
- \item Drove verification \& validation processes for high-precision assemblies with sub-micron tolerances.
- \item Authored technical specifications and coordinated with cross-disciplinary engineering teams.
- %% [V2] Software Engineer/Architect:
- % \item Developed C\#/.NET tooling and automation software for production test systems in semiconductor equipment supply chain.
- % \item Architected software interfaces between mechanical design (Siemens NX) and manufacturing execution systems.
- % \item Implemented Python-based data analysis pipelines for quality monitoring.
- %% [V3] Program Manager:
- % \item Managed end-to-end delivery of precision module programs, coordinating mechanical, electrical, and software workstreams.
- % \item Owned project schedules, risk registers, and stakeholder communication for ASML-facing deliverables.
- % \item Drove continuous improvement initiatives across the engineering workflow.
- %%----------------------------------------------------------------------------
+ \item Led work on the test equipment used to qualify modules, covering leak tests, particle tests, calibration and the operator interface.
+ \item Did the system engineering for a sensor assembly, from kick-off to its first release, and tested the water flow through cooling plates.
+ \item Found out why a set of leaf springs kept breaking too early: wire cutting (EDM) leaves a thin damaged layer on the surface. Polishing it off and hardening the surface doubled their life, and ASML's engineers credited me with the idea.
+ \item Chaired the surface treatment competence: compared European suppliers, set up a shared supplier database and advised project teams on polishing, plating and coatings.
 \end{itemize}
-
-\vspace{4pt}
-\textbf{PhD Researcher, Surgical Robotics} \hfill University of Twente \\
-{\small\textit{MRI-Compatible Robotic Systems}} \hfill {\small 20XX--20XX}
+\keeplines{5}\vspace{6pt}
+\textbf{Lead Mechanical Engineer}, VDL ETG Technology \& Development, Hengelo \hfill Jul 2020 to Feb 2022 \\
+{\small \textit{Supplier to ASML}}
 \begin{itemize}
- %% [V1]:
- \item Designed and prototyped MRI-compatible surgical robots using novel pneumatic actuation (PneuAct series).
- \item Published in IEEE ICRA and RA-L; filed patent on MRI-compatible robotic architecture.
- \item Secured EU Horizon 2020 funding as part of multi-institution research consortium.
- %% [V2]:
- % \item Developed real-time control software in C\#/.NET and Python for pneumatic surgical robot prototypes.
- % \item Built simulation and data acquisition systems; integrated sensors with custom control loops.
- % \item Created open-source tools and libraries supporting the research (GitHub contributions).
- %% [V3]:
- % \item Managed multi-year research program with international collaborators across 4 institutions.
- % \item Led EU Horizon 2020 grant writing and reporting; managed research budget and milestones.
- % \item Coordinated clinical requirements with Radboudumc stakeholders for translational research.
+ \item Led a team of engineers designing the tooling for a cable and hose assembly in an EUV machine: fixtures, forming tools and molds, up to the first bent cables.
+ \item Worked out leaf springs for mounting optical reference marks in a measuring machine, with MATLAB calculations and finite element analysis in Siemens NX.
+ \item Took heat shields for an EUV wafer stage through thermal, flow and bolt calculations, design reviews and release for manufacturing.
 \end{itemize}
-
-%%, Education ---------------------------------------------------------------
+\keeplines{5}\vspace{6pt}
+\textbf{Researcher}, University of Twente and TU Eindhoven \hfill 2012 to 2020 \\
+{\small \textit{Surgical robots. Deputy coordinator and interim project manager of MURAB (Horizon 2020).}}
+\begin{itemize}
+ \item Invented PneuAct, a 3D-printed stepper motor that runs on air and works inside MRI scanners. Published at IEEE ICRA and in IEEE RA-L, and featured on Hackaday.
+ \item Co-wrote the winning proposal for MURAB, a Horizon 2020 project on robot-assisted breast biopsy, and served as its deputy coordinator and interim project manager.
+\end{itemize}
 \section{Education}
-
-\textbf{PhD, Surgical Robotics}, University of Twente, Netherlands \hfill 20XX \\
-\textbf{MSc, Mechanical Engineering}, Amirkabir University of Technology, Tehran \hfill 20XX \\
-\textbf{BSc, Mechanical Engineering}, Amirkabir University of Technology, Tehran \hfill 20XX
-
-%%, Selected Highlights -----------------------------------------------------
-\section{Selected Highlights}
-
-\begin{itemize}
- \item \textbf{Patent:} MRI-compatible surgical robot architecture (NL/EU filing).
- \item \textbf{Publications:} 5+ peer-reviewed papers in IEEE ICRA, RA-L, and related venues.
- %% [V1] add: \item \textbf{Grants:} EU Horizon 2020 consortium member; experienced in WBSO applications.
- %% [V2] add: \item \textbf{Open Source:} 166 GitHub repos, 490+ stars; top-2\% Stack Overflow (14k+ rep, 19 gold badges).
- %% [V3] add: \item \textbf{Leadership:} Led cross-functional teams of 5--10 across academic and industrial settings.
-\end{itemize}
-
-%%, Technical Skills --------------------------------------------------------
-\section{Technical Skills}
-
-\begin{tabularx}{\textwidth}{@{}lX@{}}
- \textbf{Languages:} & C\#, Python, Fortran, MATLAB \\
- \textbf{Platforms:}  & .NET, Git, Linux, Windows \\
- \textbf{Engineering:} & Siemens NX, SolidWorks, ANSYS, OpenFOAM \\
- \textbf{Other:}    & \LaTeX, Technical Writing, Dutch (basic), English (fluent), Persian (native) \\
+\textbf{PhD, Surgical Robotics}, University of Twente, Enschede \hfill 2025 \\
+\textbf{MSc, Biomedical Engineering}, Amirkabir University of Technology, Tehran \hfill 2009 \\
+\textbf{BSc, Mechanical Engineering}, Sharif University of Technology, Tehran \hfill 2006
+\section{Skills}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}p{0.2\textwidth}>{\raggedright\arraybackslash}X@{}}
+ \textbf{Systems} & Requirements, interfaces, design reviews (PDR, CDR), verification and validation, ASML product generation process (PGP), MBSE \\[2pt]
+ \textbf{Mechanics} & Leaf springs and flexures, tooling, fatigue, surface treatment, thermal and flow calculations \\[2pt]
+ \textbf{Software} & Siemens NX, SolidWorks, CATIA, FreeCAD, ANSYS, Elmer, MATLAB, Python, C\# \\[2pt]
+ \textbf{Languages} & English (professional), Dutch (A2), Persian (native) \\[2pt]
 \end{tabularx}
 
 \end{document}

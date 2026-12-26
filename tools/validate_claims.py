@@ -22,6 +22,9 @@ METRIC_RE = re.compile(
 )
 
 
+DOI_RE = re.compile(r"10\.\d{4,}/[^\s\]\[{}]+")
+
+
 def load_json_yaml(path: Path) -> dict:
     return json.loads(path.read_text(encoding="utf-8"))
 
@@ -53,13 +56,7 @@ def claim_markers(claim: dict) -> list[str]:
             phrase = " ".join(words[i : i + size])
             if any(ch.isdigit() for ch in phrase) or any(
                 key.lower() in phrase.lower()
-                for key in [
-                    "Cable", "YieldStar", "E-pin", "QTool", "qualification", "Surface",
-                    "MURAB", "SCFS", "RFI", "KLA", "Invar", "Tribobond", "Stavax", "STL",
-                    "Safety PLC", "NXOpen", "PneuAct", "PneuARMM", "PanoSurg", "RDF",
-                    "Technology Angels", "cooling plates", "Competence", "Works Council",
-                    "GitHub", "Stack Overflow", "ATCM", "VES", "NXE"
-                ]
+                for key in ["MURAB", "PneuAct", "PneuARMM", "PanoSurg", "McRobot", "surface treatment", "competence", "NXOpen"]
             ):
                 markers.append(phrase.lower())
     return markers
@@ -76,10 +73,14 @@ def main() -> int:
     )
     args = parser.parse_args()
 
-    claims = load_json_yaml(ROOT / "data" / "claims.yml")["claims"]
+    ledger = load_json_yaml(ROOT / "data" / "claims.yml")
+    claims = ledger["claims"]
+    known_dois = {doi.lower() for doi in ledger["publication_dois"]}
     blocklist = load_json_yaml(ROOT / "data" / "vocabulary_blocklist.yml")
     forbidden = [p.lower() for p in blocklist["forbidden_phrases"]]
     overclaim = [p.lower() for p in blocklist["overclaim_verbs_requiring_evidence"]]
+
+    claim_texts = {claim["public_claim"].lower() for claim in claims}
 
     markers_by_variant: dict[str, list[str]] = {}
     all_markers: list[str] = []
@@ -102,12 +103,19 @@ def main() -> int:
             if phrase in lower:
                 failures.append(f"{rel}: forbidden phrase: {phrase}")
 
+        for doi in DOI_RE.findall(lower):
+            if doi not in known_dois:
+                failures.append(f"{rel}: DOI is not in data/claims.yml: {doi}")
+
         allowed_markers = markers_by_variant.get(variant or "", []) + all_markers
         for idx, line in enumerate(text.splitlines(), start=1):
             stripped = line.strip()
             if not stripped.startswith((r"\item ", "- ", "* ")):
                 continue
             normalized = re.sub(r"\s+", " ", stripped).lower()
+
+            if normalized.replace("\\", "").removeprefix("item ").removeprefix("* ") in claim_texts:
+                continue
 
             if METRIC_RE.search(stripped) and not any(marker in normalized for marker in allowed_markers):
                 warnings.append(f"{rel}:{idx}: metric should be tied to a claim id: {stripped}")

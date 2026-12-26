@@ -3,47 +3,48 @@
 :icons: font
 :nofooter:
 
-_Technical Program Manager | High-Tech Systems Delivery & R&D Strategy_
+_Technical program and project manager_
 
 Apeldoorn, Netherlands | Dutch citizen | +31 614685010 | mailto:f.s.farimani@gmail.com[] | https://linkedin.com/in/fsfarimani[LinkedIn] | https://github.com/Foadsf[GitHub]
 
-== Professional Summary
+== Profile
 
-Technical program manager who coordinates complex hardware, supplier, and R&D delivery across ASML's Tier-1 supply chain. Built NTS's Research Funding Initiative (~40 EU/Dutch calls, 4 consortium pilots), chaired the group Surface Treatment competence (14+ EU suppliers, ASML & KLA cases), led multi-engineer EXE:5000 tooling programs, and delivered multi-partner EU Horizon 2020 robotics consortia.
+I'm an engineer who runs technical projects. I've led engineering teams and supplier work for chip-making machines at VDL ETG and NTS, and was deputy coordinator and interim project manager of a Horizon 2020 project. With a PhD and years of design work behind me, I can judge the technical side myself and keep planning, reviews and suppliers moving.
 
-== Professional Experience
+== Experience
 
-=== System Lead Engineer, Competence Chair & RFI Architect, NTS D&E, Hengelo
-_Tier-1 supplier to ASML, KLA & high-tech OEMs_ | Mar 2022--Present
+=== System Lead Engineer, NTS Development & Engineering, Hengelo
+_Supplier to ASML and other machine builders. Chair of the surface treatment competence._ | Mar 2022 to present
 
-* Architected the NTS Research Funding Initiative (RFI), screening ~40 EU/Dutch R&D opportunities (Chips JU, Horizon Europe, NXTGEN) into four consortium pilots and a bounded executive roadmap.
-* Chaired the Surface Treatment competence, led a 14+ European supplier qualification campaign, resolved ASML and KLA customer escalations, and authored the in-house STL R&D business case.
-* Drove multi-project qualification-tooling delivery (Refurbishment, M90, NXT & EXE:5000 QTools) from requirements through acceptance gates; represented NTS in ASML Technology Angels.
-* Co-initiated the Mechanical Engineering cluster, FEA/CAE and Fluidics teams, and served as elected deputy secretary of the NTS D&E Works Council.
+* Led work on the test equipment used to qualify modules, covering leak tests, particle tests, calibration and the operator interface.
+* Chaired the surface treatment competence: compared European suppliers, set up a shared supplier database and advised project teams on polishing, plating and coatings.
+* Started NTS's research funding programme: screened about 40 Dutch and European calls and developed project ideas with universities and companies.
+* Co-founded the company's mechanical engineering, simulation and fluidics competences.
 
-=== Lead Mechanical Engineer, VDL ETG T&D, Hengelo
-_Tier-1 ASML EUV tooling & precision mechanics_ | Jul 2020--Feb 2022
+=== Lead Mechanical Engineer, VDL ETG Technology & Development, Hengelo
+_Supplier to ASML_ | Jul 2020 to Feb 2022
 
-* Led a multi-engineer EXE5000 cable-slab tooling team via daily scrums across four coupled subtools, aligning internal designers, external partners, suppliers, and ASML reviewers through shop-floor build.
-* Coordinated NXE:3800 heat-shield design reviews (PDR, CDR, PIR), safety closure, 12NC/BOM cleanup, and full TPD/PMI release.
+* Led a team of engineers designing the tooling for a cable and hose assembly in an EUV machine: fixtures, forming tools and molds, up to the first bent cables.
+* Took heat shields for an EUV wafer stage through thermal, flow and bolt calculations, design reviews and release for manufacturing.
 
-=== PhD Researcher & Consortium Contributor, University of Twente & TU Eindhoven
-_EU & clinical surgical robotics consortia_ | 2012--2020
+=== Researcher, University of Twente and TU Eindhoven
+_Surgical robots. Deputy coordinator and interim project manager of MURAB (Horizon 2020)._ | 2012 to 2020
 
-* Delivered technical work packages in EU Horizon 2020 MURAB (EUR 4.34M), PneuARMM (EUR 70K, UT/MST), and PanoSurg (EUR 50K, UT/ZGT) while supervising 20+ students and running the Rapid Prototyping Lab.
+* Co-wrote the winning proposal for MURAB, a Horizon 2020 project on robot-assisted breast biopsy, and served as its deputy coordinator and interim project manager.
+* Helped win Pioneers in Healthcare funding for two projects with hospitals: PneuARMM, a robot arm for lung procedures (MST, Enschede), and PanoSurg, 3D views from bladder endoscopy (ZGT, Hengelo).
 
 == Education
 
-*PhD, Surgical Robotics*, University of Twente, Enschede | 2016--2020 +
-*MSc, Biomedical Engineering*, Amirkabir University of Technology, Tehran | 2006--2009 +
-*BSc, Mechanical Engineering*, Sharif University of Technology, Tehran | 2000--2006
+*PhD, Surgical Robotics*, University of Twente, Enschede | 2025 +
+*MSc, Biomedical Engineering*, Amirkabir University of Technology, Tehran | 2009 +
+*BSc, Mechanical Engineering*, Sharif University of Technology, Tehran | 2006
 
-== Technical Skills
+== Skills
 
 [cols="1,4",frame=none,grid=none]
 |===
-|*Program & Strategy:* |Technical program management, R&D roadmapping, CapEx/OpEx business cases, NRE estimation, risk governance
-|*Funding & Ecosystems:* |Horizon Europe, Chips JU, Eurostars, NXTGEN, WBSO, EFRO, ChipTech Twente, Brainport Industries, Fraunhofer FIP
-|*Semiconductor & V&V:* |ASML PGP lifecycle, PDR/CDR/PIR, TPD/PMI, QTools, supplier qualification, OEM escalation management
-|*Tools & Spoken:* |Siemens NX, Python, C#/.NET, RDF/OWL KG, MS Access/PowerApps, Git; English (pro), Dutch (A2), Persian (native)
+|*Projects* |Planning, risk management, design reviews (PDR, CDR), business cases, cost estimates, supplier selection
+|*Funding* |Horizon Europe, Chips JU, Eurostars, NXTGEN Hightech, WBSO, Pioneers in Healthcare
+|*Technical* |Siemens NX, Python, C#, MS Access, SharePoint, Git
+|*Languages* |English (professional), Dutch (A2), Persian (native)
 |===

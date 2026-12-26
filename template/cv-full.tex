@@ -1,231 +1,111 @@
-%% =============================================================================
-%% FULL CURRICULUM VITAE TEMPLATE, Foad S. Farimani
-%% =============================================================================
-%% VARIANTS: Sections marked with [V1]/[V2]/[V3] should be reordered or
-%% emphasized per target role:
-%%  [V1] Systems/R&D Lead   → Lead with Experience, then Research, then Skills
-%%  [V2] Software Engineer   → Lead with Skills, then Open Source, then Experience
-%%  [V3] Program Manager    → Lead with Experience (mgmt framing), then Grants
-%% =============================================================================
-
+% Generated from cv-full.adoc by tools/adoc_to_tex.py. Edit the .adoc file instead.
 \documentclass[11pt,a4paper]{article}
-
-%%, Packages ----------------------------------------------------------------
 \usepackage[margin=0.75in]{geometry}
 \usepackage{enumitem}
 \usepackage{titlesec}
-\usepackage{hyperref}
 \usepackage{xcolor}
 \usepackage[T1]{fontenc}
 \usepackage{lmodern}
+\usepackage{microtype}
 \usepackage{tabularx}
-\usepackage{longtable}
-\usepackage{multicol}
 \usepackage{fancyhdr}
+\usepackage{hyperref}
 
-%%, BibLaTeX (optional, uncomment if using .bib file) ----------------------
-% \usepackage[backend=biber,style=numeric-comp,sorting=ydnt,maxbibnames=99]{biblatex}
-% \addbibresource{publications.bib}
-
-%%, Colors & Styles ---------------------------------------------------------
-\definecolor{accent}{HTML}{2B5797}
-\hypersetup{colorlinks=true,urlcolor=accent,linkcolor=accent}
-
-\titleformat{\section}{\Large\bfseries\color{accent}}{}{0em}{}[\titlerule]
-\titlespacing*{\section}{0pt}{10pt}{6pt}
-\titleformat{\subsection}{\large\bfseries}{}{0em}{}
-\titlespacing*{\subsection}{0pt}{6pt}{3pt}
-
-\setlist[itemize]{nosep,left=0pt,label=\textbullet,topsep=2pt}
+\definecolor{accent}{HTML}{123A63}
+\hypersetup{colorlinks=true,urlcolor=accent,linkcolor=accent,pdftitle={Foad S. Farimani, PhD},pdfauthor={Foad S. Farimani}}
+\titleformat{\section}{\large\bfseries\color{accent}}{}{0em}{}[\titlerule]
+\titlespacing*{\section}{0pt}{12pt}{5pt}
+\setlist[itemize]{nosep,itemsep=2pt,left=0pt,label=\textbullet,topsep=3pt}
 \pagestyle{fancy}
 \fancyhf{}
 \renewcommand{\headrulewidth}{0pt}
-\fancyfoot[C]{\footnotesize Foad S. Farimani, Curriculum Vitae, Page \thepage}
-
+\fancyfoot[C]{\footnotesize Foad S. Farimani, page \thepage}
 \setlength{\parindent}{0pt}
+\raggedbottom
+% Start a new page when fewer than #1 lines are left, so a job stays with its text.
+\newcommand{\keeplines}[1]{\par\ifdim\dimexpr\pagegoal-\pagetotal<#1\baselineskip\newpage\fi}
 
-%% =============================================================================
 \begin{document}
 
-%%, Header ------------------------------------------------------------------
 \begin{center}
  {\LARGE\bfseries Foad S. Farimani, PhD} \\[4pt]
- %%--- VARIANT TAGLINE --------------------------------------------------------
- %% [V1]:
- {\large Lead Systems Engineer, Surgical Robotics \& Semiconductor Systems}
- %% [V2]:
- % {\large Software Engineer / Architect, C\#/.NET, Python, Open Source}
- %% [V3]:
- % {\large Technical Program Manager, R\&D Leadership \& Systems Delivery}
- %%----------------------------------------------------------------------------
- \\[6pt]
- {\small
-  Apeldoorn, Netherlands\enspace$\mid$\enspace
-  \href{mailto:f.s.farimani@gmail.com}{f.s.farimani@gmail.com}\enspace$\mid$\enspace
-  \href{https://linkedin.com/in/fsfarimani}{linkedin.com/in/fsfarimani}\enspace$\mid$\enspace
-  \href{https://github.com/Foadsf}{github.com/Foadsf}\enspace$\mid$\enspace
-  \href{https://stackoverflow.com/users/4999991}{Stack Overflow}
- }
+ {\small \textit{Systems engineer for precision machines}} \\[3pt]
+ {\footnotesize Apeldoorn, Netherlands~$\mid$ Dutch citizen~$\mid$ +31 614685010~$\mid$ \href{mailto:f.s.farimani@gmail.com}{f.s.farimani@gmail.com}~$\mid$ \href{https://linkedin.com/in/fsfarimani}{LinkedIn}~$\mid$ \href{https://github.com/Foadsf}{GitHub}}
 \end{center}
-
-%%, Professional Summary ----------------------------------------------------
-\section{Professional Summary}
-%%--- VARIANT: See resume template for variant-specific summaries. Expand to
-%%  4-5 lines for CV. Include quantifiable achievements. ---------------------
-%% [V1]:
-Systems engineer with 8+ years spanning high-precision semiconductor manufacturing
-and academic R\&D in surgical robotics. At NTS, delivered complex mechatronic modules
-for ASML lithography systems with sub-micron tolerances. PhD research at University
-of Twente produced patented MRI-compatible robotic architectures, published in top
-IEEE venues. Experienced in EU Horizon 2020 grant acquisition and multi-institution
-research coordination. Passionate about bridging fundamental research and
-industrial-grade system delivery.
-
-%% [V2]:
-% <<< Insert V2 expanded summary here >>>
-
-%% [V3]:
-% <<< Insert V3 expanded summary here >>>
-
-%% =============================================================================
-%% NOTE: REORDER the following sections per variant:
-%%  [V1]: Experience → Education → Research → Publications → Skills → OSS
-%%  [V2]: Skills → Experience → OSS/Community → Education → Publications
-%%  [V3]: Experience → Grants/Leadership → Education → Skills → Publications
-%% =============================================================================
-
-%%, Professional Experience -------------------------------------------------
-\section{Professional Experience}
-
-\subsection{System Lead Engineer, NTS D\&E, Hengelo}
-{\small\textit{ASML supplier, high-precision manufacturing systems}} \hfill {\small Mar 2022--Present}
-
+\section{Profile}
+I'm a mechanical engineer working on whole systems. Since 2020 I've worked on parts and tools for chip-making machines, first at VDL ETG and now at NTS. Before that I built small robots that work inside MRI scanners. I'm at my best on hard problems that cross disciplines, from the first requirements to tested, released hardware.
+\section{Experience}
+\textbf{System Lead Engineer}, NTS Development \& Engineering, Hengelo \hfill Mar 2022 to present \\
+{\small \textit{Supplier to ASML and other machine builders. Chair of the surface treatment competence.}}
 \begin{itemize}
- %% Comprehensive bullets, ALL variants use these, but REORDER by relevance.
- \item Led system-level design and integration of precision modules for ASML lithography equipment.
- \item Managed requirements across mechanical, electrical, and software domains for multi-disciplinary teams.
- \item Drove V\&V processes for high-precision assemblies with sub-micron tolerances.
- \item Developed C\#/.NET tooling and automation software for production test systems.
- \item Authored technical specifications; coordinated with ASML system architects on interfaces.
- \item Implemented Python-based data analysis pipelines for quality monitoring and yield improvement.
- \item Contributed to continuous improvement and lean manufacturing initiatives.
- %% [V2] add: \item Architected software interfaces between Siemens NX CAD and manufacturing execution systems.
- %% [V3] add: \item Owned project schedules, risk registers, and stakeholder communication for customer deliverables.
+ \item Led work on the test equipment used to qualify modules, covering leak tests, particle tests, calibration and the operator interface.
+ \item Did the system engineering for a sensor assembly, from kick-off to its first release, and tested the water flow through cooling plates.
+ \item Led the design of a mock-up for testing safety PLC software without the real machine (hardware-in-the-loop).
+ \item Found out why a set of leaf springs kept breaking too early: wire cutting (EDM) leaves a thin damaged layer on the surface. Polishing it off and hardening the surface doubled their life, and ASML's engineers credited me with the idea.
+ \item Chaired the surface treatment competence: compared European suppliers, set up a shared supplier database and advised project teams on polishing, plating and coatings.
+ \item Started NTS's research funding programme: screened about 40 Dutch and European calls and developed project ideas with universities and companies.
+ \item Co-founded the company's mechanical engineering, simulation and fluidics competences.
 \end{itemize}
-
-\subsection{PhD Researcher, University of Twente, Netherlands}
-{\small\textit{Robotics and Mechatronics Lab, MRI-Compatible Surgical Robotics}} \hfill {\small See variant files for dates}
-
+\keeplines{5}\vspace{6pt}
+\textbf{Lead Mechanical Engineer}, VDL ETG Technology \& Development, Hengelo \hfill Jul 2020 to Feb 2022 \\
+{\small \textit{Supplier to ASML}}
 \begin{itemize}
- \item Designed and prototyped MRI-compatible surgical robots using novel pneumatic actuation systems (PneuAct series).
- \item Developed real-time control software in C\#/.NET and Python for pneumatic actuation.
- \item Built simulation, data acquisition, and sensor integration systems with custom control loops.
- \item Published 5+ peer-reviewed papers in IEEE ICRA, RA-L, and related venues.
- \item Filed patent on MRI-compatible surgical robotic architecture.
- \item Secured EU Horizon 2020 funding as part of multi-institution consortium.
- \item Supervised MSc students and coordinated with clinical partners at Radboudumc.
- \item Investigated additive manufacturing tribology for medical device components.
+ \item Led a team of engineers designing the tooling for a cable and hose assembly in an EUV machine: fixtures, forming tools and molds, up to the first bent cables.
+ \item Worked out leaf springs for mounting optical reference marks in a measuring machine, with MATLAB calculations and finite element analysis in Siemens NX.
+ \item Took heat shields for an EUV wafer stage through thermal, flow and bolt calculations, design reviews and release for manufacturing.
+ \item Compared bellows designs on stiffness and pressure drop, using ANSYS.
+ \item Automated repeated CAD work in Siemens NX with C\# and Python, and started the NX user group.
 \end{itemize}
-
-\subsection{MSc Research, Amirkabir University of Technology, Tehran}
-\hfill {\small See variant files for dates}
+\keeplines{5}\vspace{6pt}
+\textbf{Researcher and PhD candidate}, University of Twente, Enschede \hfill 2014 to 2020 \\
+{\small \textit{Surgical robots. Deputy coordinator and interim project manager of MURAB (Horizon 2020).}}
 \begin{itemize}
- \item <<< Brief description of MSc research/thesis >>>
+ \item Invented PneuAct, a 3D-printed stepper motor that runs on air and works inside MRI scanners. Published at IEEE ICRA and in IEEE RA-L, and featured on Hackaday.
+ \item Co-wrote the winning proposal for MURAB, a Horizon 2020 project on robot-assisted breast biopsy, and served as its deputy coordinator and interim project manager.
+ \item Helped win Pioneers in Healthcare funding for two projects with hospitals: PneuARMM, a robot arm for lung procedures (MST, Enschede), and PanoSurg, 3D views from bladder endoscopy (ZGT, Hengelo).
+ \item Set up and ran the rapid prototyping lab (3D printing, CNC milling, laser cutting) and supervised around twenty BSc and MSc students.
 \end{itemize}
-
-%%, Education ---------------------------------------------------------------
+\keeplines{5}\vspace{6pt}
+\textbf{Researcher}, TU Eindhoven \hfill 2012 to 2014 \\
+{\small \textit{Control Systems Technology group}}
+\begin{itemize}
+ \item Developed McRobot further, a needle robot that sits on the patient, and designed an MRI-compatible force sensor.
+\end{itemize}
+\keeplines{5}\vspace{6pt}
+\textbf{Research assistant}, Amirkabir University of Technology, Tehran \hfill 2006 to 2009 \\
+{\small \textit{Biomedical engineering}}
+\begin{itemize}
+ \item Co-invented McRobot, a needle robot for use in MRI and CT scanners, which led to a patent.
+\end{itemize}
+\keeplines{5}\vspace{6pt}
+\textbf{Team lead}, Deble Co., Tehran \hfill 2004 to 2005 \\
+{\small \textit{Alongside my bachelor's}}
+\begin{itemize}
+ \item Led a small team building a machine that 3D-printed with plaster.
+\end{itemize}
 \section{Education}
-
-\textbf{PhD, Surgical Robotics} \hfill University of Twente, Netherlands, 20XX \\
-{\small Thesis: <<< Title >>> \quad Supervisors: <<< Names >>>}
-
-\vspace{4pt}
-\textbf{MSc, Mechanical Engineering} \hfill Amirkabir University of Technology, Tehran, 20XX \\
-{\small Thesis: <<< Title >>>}
-
-\vspace{4pt}
-\textbf{BSc, Mechanical Engineering} \hfill Amirkabir University of Technology, Tehran, 20XX
-
-%%, Publications ------------------------------------------------------------
+\textbf{PhD, Surgical Robotics}, University of Twente, Enschede \hfill 2025 \\
+\textbf{MSc, Biomedical Engineering}, Amirkabir University of Technology, Tehran \hfill 2009 \\
+\textbf{BSc, Mechanical Engineering}, Sharif University of Technology, Tehran \hfill 2006
 \section{Publications}
-
-%%--- Option A: Manual list (shown here) ----------------------------------------
-%%--- Option B: BibLaTeX (uncomment \printbibliography below) -------------------
-
-\subsection{Journal Articles}
-\begin{enumerate}[label={[J\arabic*]}]
- \item <<< Author list, ``Title,'' \textit{Journal}, vol.~X, no.~Y, pp.~Z, Year. >>>
- \item <<< ... >>>
-\end{enumerate}
-
-\subsection{Conference Papers}
-\begin{enumerate}[label={[C\arabic*]}]
- \item <<< Author list, ``Title,'' in \textit{Proc. IEEE ICRA}, Year. >>>
- \item <<< ... >>>
-\end{enumerate}
-
-%%, Option B: BibLaTeX auto-generated list ---
-% \printbibliography[heading=none]
-
-%%, Patents -----------------------------------------------------------------
+\begin{itemize}
+ \item \textit{Magnetic Resonance Compatible Pneumatic Actuators for Surgical Robotics}. PhD thesis, University of Twente, 2025. \href{https://doi.org/10.3990/1.9789036565547}{doi:10.3990/1.9789036565547}
+ \item \textit{PneuAct-II: Hybrid Manufactured Electromagnetically Stealth Pneumatic Stepper Actuator}. IEEE Robotics and Automation Letters, 2020. \href{https://doi.org/10.1109/lra.2020.2974652}{doi:10.1109/lra.2020.2974652}
+ \item \textit{Frictional characteristics of Fusion Deposition Modeling (FDM) manufactured surfaces}. Rapid Prototyping Journal, 2020. \href{https://doi.org/10.1108/rpj-06-2019-0171}{doi:10.1108/rpj-06-2019-0171}
+ \item \textit{Introducing PneuAct: Parametrically-Designed MRI-Compatible Pneumatic Stepper Actuator}. IEEE ICRA, 2018. \href{https://doi.org/10.1109/icra.2018.8462697}{doi:10.1109/icra.2018.8462697}
+ \item \textit{Primary design of MRI compatible needle for the purpose of soft tissue insertion}. ICBME, 2010. \href{https://doi.org/10.1109/icbme.2010.5705002}{doi:10.1109/icbme.2010.5705002}
+\end{itemize}
 \section{Patents}
-
-\begin{enumerate}[label={[P\arabic*]}]
- \item <<< Inventors, ``Title,'' Patent No.~XXXXX, Filed: YYYY. >>>
-\end{enumerate}
-
-%%, Grants & Funded Research ------------------------------------------------
-\section{Grants \& Funded Research}
-
 \begin{itemize}
- \item \textbf{EU Horizon 2020}, <<< Project name, consortium, your role, funding amount, years >>>
- \item \textbf{WBSO}, <<< Description if applicable >>>
+ \item \textit{MRI Compatible Surgery Assistant Robot}. Iran, 2009. With M. Rostami, S. Hajizadeh Farkoush and A. Salimi.
+ \item \textit{Radio Drug Injection Robot}. Iran, 2011. Co-inventor, with M. H. Salimi.
 \end{itemize}
-
-%%, Technical Skills --------------------------------------------------------
-\section{Technical Skills}
-
-\begin{tabularx}{\textwidth}{@{}lX@{}}
- \textbf{Programming:}  & C\#/.NET, Python, Fortran, MATLAB, Bash \\
- \textbf{CAD/CAE:}    & Siemens NX (advanced, see NXtips repo), SolidWorks, ANSYS, OpenFOAM \\
- \textbf{Platforms:}   & Git, Linux, Windows, Docker, CI/CD \\
- \textbf{Data/Scientific:}& NumPy, Pandas, PyAudio, Matplotlib, Jupyter \\
- \textbf{Documentation:} & \LaTeX, AsciiDoc, Markdown, Technical Writing \\
- \textbf{Methodologies:} & Systems Engineering (V-model), Agile/Scrum, Lean Manufacturing \\
+\section{Skills}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}p{0.2\textwidth}>{\raggedright\arraybackslash}X@{}}
+ \textbf{Systems} & Requirements, interfaces, design reviews (PDR, CDR), verification and validation, ASML product generation process (PGP), MBSE \\[2pt]
+ \textbf{Mechanics} & Leaf springs and flexures, tooling, fatigue, surface treatment, thermal and flow calculations \\[2pt]
+ \textbf{Software} & Siemens NX, SolidWorks, CATIA, FreeCAD, ANSYS, Elmer, MATLAB, Python, C\# \\[2pt]
+ \textbf{Languages} & English (professional), Dutch (A2), Persian (native) \\[2pt]
 \end{tabularx}
-
-%%, Open Source & Community -------------------------------------------------
-\section{Open Source \& Community}
-
-\begin{tabularx}{\textwidth}{@{}lX@{}}
- \textbf{GitHub:}     & 166 repositories, 490+ stars, 474 contributions (2025).
-               Notable: \href{https://github.com/Foadsf/Cmathtuts}{Cmathtuts} (438$\star$),
-               \href{https://github.com/Foadsf/NXOpen_Python_tutorials}{NXOpen\_Python} (75$\star$),
-               \href{https://github.com/Foadsf/awsomeEngSci}{awsomeEngSci} (41$\star$) \\
- \textbf{Stack Overflow:} & 14,467 reputation, 19 gold / 100 silver / 261 bronze badges.
-               Top tags: Python, Windows, PyAudio, NumPy \\
- \textbf{FLOSS Advocacy:} & Maintainer of Awesome-FLOSS-CAS; contributor to ModelicaPDE and others \\
-\end{tabularx}
-
-%%, Languages ---------------------------------------------------------------
-\section{Languages}
-
-English (fluent)\enspace$\cdot$\enspace
-Persian/Farsi (native)\enspace$\cdot$\enspace
-Dutch (basic / A2)\enspace$\cdot$\enspace
-Arabic (basic reading)
-
-%%, Professional Affiliations -----------------------------------------------
-\section{Professional Affiliations}
-
-\begin{itemize}
- \item IEEE Member, Robotics and Automation Society
- \item <<< Other affiliations >>>
-\end{itemize}
-
-%%, References --------------------------------------------------------------
-\section{References}
-
-Available upon request.
 
 \end{document}

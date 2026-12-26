@@ -1,69 +1,84 @@
-= Foad S. Farimani, PhD - Surface Treatment & Materials Process Lead CV
+= Foad S. Farimani, PhD
 :doctype: article
 :icons: font
 :nofooter:
 
-_Surface Treatment Competence Chair | Fatigue Forensics, Coatings & Precision Finishing_
+_Surface treatment, materials and process engineer_
 
 Apeldoorn, Netherlands | Dutch citizen | +31 614685010 | mailto:f.s.farimani@gmail.com[] | https://linkedin.com/in/fsfarimani[LinkedIn] | https://github.com/Foadsf[GitHub]
 
-== Professional Profile
+== Profile
 
-Precision surface-integrity and materials-process leader with hands-on forensic failure analysis, multi-OEM consulting (ASML and KLA), European supplier qualification, and R&D lab architecture. Bridges metallurgy (SEM/EDS, wire-EDM recast, hydrogen embrittlement, PVD, ENP, Kolsterising, plasma polishing, electropolishing) with semiconductor cleanliness, tolerances, and business execution.
+I'm a mechanical engineer specialised in the surfaces of precision metal parts. At NTS I chaired the surface treatment competence and doubled the life of springs that kept breaking, by fixing what wire cutting does to the metal. I cover failure analysis, finishing processes and suppliers.
 
-== Selected Case Studies
+== Experience
 
-[cols="1,3",options="header"]
-|===
-| Case | Verified Contribution
-| EXE:5000 Inconel 718 Fatigue (2x Life) | Solved the 280 MPa vs. 438 MPa FEA paradox via SEM/EDS and etched metallography exposing a ~6 um wire-EDM recast skin + brass-wire Zn; validated ~20% (plasma), ~50% (plasma+K33) on strips and 2x life on actual folded leaf springs (ASML TC2024).
-| 14+ European Supplier Qualification | Ran a two-wave European audit (voltage-controlled EP, chemistry, Inconel 718 maturity, NDA) across Hegin, Multivalent/INNPLATE, Plasmatec, Plasotec, Bodycote, Ter Hoek (PECM), Vecom, Derustit, GTB, Galvame, and others using 6 wire-EDM T-coupons.
-| KLA Super Invar 32-5 Nickel Plating | Answered KLA's blocking pretreatment question for MIL-C-26074E Class 4 Grade B high-P ENP (12-15 um, EUV pre-clean), specifying the 5-step clean/etch/activate/strike/plate chain and a 15-plater EU shortlist.
-| ASML Tribobond 55 PVD & YS500 Stavax | Separated arcing vs. delamination on Ionbond Tribobond 55 titanium lift pins at fixture contacts; authored a 12-strip 10 um acid-etch recast validation plan (AMS2700 hydrogen-embrittlement controls) for YieldStar 500 AISI 420 flexures.
-| Surface Treatment Laboratory (STL) | Authored the Norma Hengelo in-house R&D lab business case (equipment architecture, metrology, co-funding routes, 6-week profit-pull roadmap) and enforced 4 technical proof gates on dry-EP vendor claims.
-|===
+=== System Lead Engineer, NTS Development & Engineering, Hengelo
+_Supplier to ASML and other machine builders. Chair of the surface treatment competence._ | Mar 2022 to present
 
-== Professional Experience
+* Traced early fatigue failures in nickel-alloy leaf springs to the recast layer that wire EDM leaves behind, using electron microscopy and metallography. I proposed plasma polishing and surface hardening, which doubled their life, and ASML's engineers credited me with the idea.
+* Chaired the surface treatment competence: compared European suppliers, set up a shared supplier database and advised project teams on polishing, plating and coatings.
+* Compared suppliers of electropolishing, plasma polishing, surface hardening and electrochemical machining by having them treat the same test pieces.
+* Wrote the test plan for removing the damaged layer from stainless steel springs by acid etching, including checks for hydrogen embrittlement.
+* Advised on nickel plating of a low-expansion alloy, including the cleaning and activation steps before plating, and looked into defects in hard PVD coatings.
+* Built the supplier database for the surface treatment competence in MS Access and SharePoint.
+* Wrote the business case and equipment plan for an in-house surface treatment lab.
 
-=== Surface Treatment Competence Chair & System Lead Engineer, NTS D&E, Hengelo
-_Tier-1 supplier to ASML, KLA & high-tech OEMs_ | Mar 2022--Present
+=== Lead Mechanical Engineer, VDL ETG Technology & Development, Hengelo
+_Supplier to ASML_ | Jul 2020 to Feb 2022
 
-* Resolved recurring fatigue failures in EXE:5000 Inconel 718 folded leaf springs by tracing 280 MPa crack initiation to ~6 um wire-EDM recast layer and validating ~20% (plasma), ~50% (plasma+K33) on strips and 2x life on actual leaf springs; credited at ASML Technology Conference 2024.
-* Appointed Chair of the NTS Surface Treatment competence: built an MS Access / SharePoint / PowerApps supplier database aligned with Norma purchasing, organized Bodycote technical training, and briefed executive leadership.
-* Screened 14+ European surface-treatment suppliers across two structured waves (Hegin, Multivalent/INNPLATE, Plasmatec, Plasotec, Bodycote, Ter Hoek, Vecom, Derustit, GTB, Galvame) using 6 wire-EDM Inconel 718 T-coupons.
-* Delivered multi-OEM process consulting for KLA (Super Invar 32-5 high-P ENP pretreatment chain & 15-plater shortlist), ASML EXE:5000 (Tribobond 55 PVD arcing/delamination triage on Ti lift pins), and ASML YieldStar 500 (Stavax AISI 420 10 um acid-etch recast validation plan with AMS2700 embrittlement controls).
-* Authored the in-house Surface Treatment Laboratory (STL) R&D business case, CapEx/OpEx model, and 6-week profit-pull roadmap; audited dry-EP claims against four technical proof gates.
+* Took heat shields for an EUV wafer stage through thermal, flow and bolt calculations, design reviews and release for manufacturing.
+* Worked out leaf springs for mounting optical reference marks in a measuring machine, with MATLAB calculations and finite element analysis in Siemens NX.
+* Led a team of engineers designing the tooling for a cable and hose assembly in an EUV machine: fixtures, forming tools and molds, up to the first bent cables.
 
-=== Lead Mechanical Engineer, VDL ETG T&D, Hengelo
-_Tier-1 ASML precision mechanics & EUV tooling_ | Jul 2020--Feb 2022
+=== Researcher and PhD candidate, University of Twente, Enschede
+_Surgical robots. Deputy coordinator and interim project manager of MURAB (Horizon 2020)._ | 2014 to 2020
 
-* Engineered YieldStar 500 compliant leaf springs (MATLAB stiffness scripts, Siemens NX FEA) and matured NXE:3800 wafer-stage heat/defectivity shields through cleanliness, thermal, and TPD/PMI release.
-* Led multi-engineer EXE5000 cable-slab tooling workstreams aligning cleanroom material selection, rubber/hose/metal-AM suppliers, and ASML reviews.
+* Studied the friction of 3D-printed surfaces, published in the Rapid Prototyping Journal.
+* Invented PneuAct, a 3D-printed stepper motor that runs on air and works inside MRI scanners. Published at IEEE ICRA and in IEEE RA-L, and featured on Hackaday.
+* Set up and ran the rapid prototyping lab (3D printing, CNC milling, laser cutting) and supervised around twenty BSc and MSc students.
 
-=== PhD Researcher, University of Twente
-_Additive manufacturing tribology & surgical robotics_ | 2016--2020
+=== Researcher, TU Eindhoven
+_Control Systems Technology group_ | 2012 to 2014
 
-* Authored peer-reviewed tribology research on FDM-manufactured surfaces (Rapid Prototyping Journal, 2020) and invented PneuAct lubricant-free 850 RPM pneumatic stepper actuators (two patents, IEEE ICRA/RA-L).
+* Developed McRobot further, a needle robot that sits on the patient, and designed an MRI-compatible force sensor.
 
-== Technical Capabilities
+=== Research assistant, Amirkabir University of Technology, Tehran
+_Biomedical engineering_ | 2006 to 2009
 
-[cols="1,4",frame=none,grid=none]
-|===
-|*Surface Processes:* |Plasma polishing, Kolsterising (K33), electropolishing, high-P ENP, PVD (Tribobond), acid etching, passivation, PECM, dry-EP
-|*Metallurgy & QA:* |Wire-EDM recast forensics, SEM/EDS, metallography, fatigue testing, hydrogen embrittlement, MIL-C-26074E, AMS2700, ASTM A380/A967
-|*Alloys & Cleanroom:* |Inconel 718, Super Invar 32-5, Stavax (AISI 420), titanium alloys, stainless flexures, EUV cleanliness & TPD/PMI
-|*Tools & Spoken:* |Siemens NX, ANSYS, Python, MATLAB, MS Access/PowerApps, LaTeX; English (pro), Dutch (A2), Persian (native)
-|===
+* Co-invented McRobot, a needle robot for use in MRI and CT scanners, which led to a patent.
+
+=== Team lead, Deble Co., Tehran
+_Alongside my bachelor's_ | 2004 to 2005
+
+* Led a small team building a machine that 3D-printed with plaster.
 
 == Education
 
-* PhD, Surgical Robotics, University of Twente, Enschede, Netherlands (2016--2020)
-* MSc, Biomedical Engineering, Amirkabir University of Technology, Tehran, Iran (2006--2009)
-* BSc, Mechanical Engineering, Sharif University of Technology, Tehran, Iran (2000--2006)
+*PhD, Surgical Robotics*, University of Twente, Enschede | 2025 +
+*MSc, Biomedical Engineering*, Amirkabir University of Technology, Tehran | 2009 +
+*BSc, Mechanical Engineering*, Sharif University of Technology, Tehran | 2006
 
-== Selected Patents, Grants & Publications
+== Publications
 
-* Patent: "MRI-Compatible Surgery Assistant Robot" (IR 66064)
-* Patent: "Drugs Injection Smart Robot" (IR 100300872)
-* Grants & Consortia: EU Horizon 2020 MURAB (EUR 4.34M), PneuARMM Pioneers in Healthcare (EUR 70K, UT/MST), PanoSurg Pioneers in Healthcare (EUR 50K, UT/ZGT).
-* Publications: Peer-reviewed articles in IEEE RA-L, IEEE ICRA, and Rapid Prototyping Journal on PneuAct MRI-compatible pneumatic actuation and additive-manufacturing surface friction.
+* _Magnetic Resonance Compatible Pneumatic Actuators for Surgical Robotics_. PhD thesis, University of Twente, 2025. https://doi.org/10.3990/1.9789036565547[doi:10.3990/1.9789036565547]
+* _PneuAct-II: Hybrid Manufactured Electromagnetically Stealth Pneumatic Stepper Actuator_. IEEE Robotics and Automation Letters, 2020. https://doi.org/10.1109/lra.2020.2974652[doi:10.1109/lra.2020.2974652]
+* _Frictional characteristics of Fusion Deposition Modeling (FDM) manufactured surfaces_. Rapid Prototyping Journal, 2020. https://doi.org/10.1108/rpj-06-2019-0171[doi:10.1108/rpj-06-2019-0171]
+* _Introducing PneuAct: Parametrically-Designed MRI-Compatible Pneumatic Stepper Actuator_. IEEE ICRA, 2018. https://doi.org/10.1109/icra.2018.8462697[doi:10.1109/icra.2018.8462697]
+* _Primary design of MRI compatible needle for the purpose of soft tissue insertion_. ICBME, 2010. https://doi.org/10.1109/icbme.2010.5705002[doi:10.1109/icbme.2010.5705002]
+
+== Patents
+
+* _MRI Compatible Surgery Assistant Robot_. Iran, 2009. With M. Rostami, S. Hajizadeh Farkoush and A. Salimi.
+* _Radio Drug Injection Robot_. Iran, 2011. Co-inventor, with M. H. Salimi.
+
+== Skills
+
+[cols="1,4",frame=none,grid=none]
+|===
+|*Processes* |Plasma polishing, electropolishing, nickel plating, PVD coatings, acid etching, passivation, surface hardening, electrochemical machining
+|*Materials* |Nickel alloys, low-expansion alloys, stainless and tool steels, titanium, fatigue, hydrogen embrittlement
+|*Analysis* |SEM/EDS, metallography, roughness, fatigue tests, cleanliness, ASTM A380 and A967, AMS 2700
+|*Software* |Siemens NX, ANSYS, MATLAB, Python, MS Access
+|*Languages* |English (professional), Dutch (A2), Persian (native)
+|===

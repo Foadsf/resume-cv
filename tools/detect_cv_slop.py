@@ -62,6 +62,7 @@ def main() -> int:
 
     blocklist = load_json_yaml(ROOT / "data" / "vocabulary_blocklist.yml")
     forbidden = [p.lower() for p in blocklist["forbidden_phrases"]]
+    retired = {label: re.compile(p, re.IGNORECASE) for label, p in blocklist["retired_patterns"].items()}
     weak_verbs = [p.lower() for p in blocklist["weak_verbs"]]
 
     failures: list[str] = []
@@ -76,6 +77,10 @@ def main() -> int:
             if phrase in lower:
                 failures.append(f"{rel}: forbidden phrase: {phrase}")
 
+        for label, pattern in retired.items():
+            for m in pattern.finditer(text):
+                failures.append(f"{rel}: {label}: {m.group()}")
+
         for idx, line in enumerate(text.splitlines(), start=1):
             bullet = bullet_text(line)
             if not bullet:
@@ -83,25 +88,10 @@ def main() -> int:
             normalized = re.sub(r"\s+", " ", bullet).lower()
             if normalized.startswith("patent:"):
                 continue
-            if len(normalized.split()) < 7:
+            if len(normalized.split()) < 4:
                 warnings.append(f"{rel}:{idx}: very short bullet: {bullet}")
             if any(normalized.startswith(verb) for verb in weak_verbs):
                 warnings.append(f"{rel}:{idx}: weak opening verb: {bullet}")
-            has_project_or_object = bool(
-                re.search(
-                    r"\b(EXE|EXE5000|NXE|NXT|YieldStar|QTool|qualification tooling|qualification-tooling|wafer stage|wafer-stage|E-pin|SCFS|Cable Slab|PneuAct|PneuARMM|PanoSurg|MURAB|RFI|Research Funding Initiative|Surface Treatment|Safety PLC|MBSE|FEM/CAE|CAD|PDR|CDR|PIR|TPD|PMI|MRI compatible|MRI-compatible|pneumatic|bellows|force decoupler|force-decoupler|KLA|Super Invar|Tribobond|Stavax|STL|Technology Angels|NXOpen|RDF|OWL|Hummink|CryoLeap|NXTGEN|Fraunhofer|Works Council|GitHub|Stack Overflow|IEEE|Hackaday|hardware-in-the-loop|rapid prototyping)\b",
-                    bullet,
-                    re.IGNORECASE,
-                )
-            )
-            has_method_or_outcome = bool(
-                re.search(
-                    r"\b(using|via|through|validated|improved|coordinating|including|connecting|bridged|mapped|introduced|identified|standardized|interpreted|authored|worked across|contributed|screened|translated|resolved)\b",
-                    normalized,
-                )
-            )
-            if len(normalized.split()) > 12 and not (has_project_or_object or has_method_or_outcome):
-                warnings.append(f"{rel}:{idx}: generic-looking bullet: {bullet}")
 
     # Check for missing compound-adjective hyphens in running text
     UNHYPHENATED = re.compile(
@@ -114,7 +104,7 @@ def main() -> int:
             path.read_text(encoding="utf-8", errors="ignore").splitlines(), start=1
         ):
             # Skip publication/patent title lines
-            if any(t in line for t in ['``', '"', "Introducing PneuAct", "Mechanism Design", "Dynamic Modeling", "Primary Design"]):
+            if any(t in line for t in ['``', '"', "Introducing PneuAct", "Mechanism Design", "Dynamic Modeling", "Primary Design", "Primary design", "MRI Compatible Surgery"]):
                 continue
             m = UNHYPHENATED.search(line)
             if m:

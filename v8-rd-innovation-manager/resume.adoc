@@ -3,52 +3,50 @@
 :icons: font
 :nofooter:
 
-_R&D Strategy & Innovation Lead (PhD) | EU/Dutch Grants, Competence Building & Deep-Tech_
+_R&D and innovation manager_
 
 Apeldoorn, Netherlands | Dutch citizen | +31 614685010 | mailto:f.s.farimani@gmail.com[] | https://linkedin.com/in/fsfarimani[LinkedIn] | https://github.com/Foadsf[GitHub]
 
-== Professional Summary
+== Profile
 
-PhD R&D strategist and technical builder who translates shop-floor physics into funded consortia, corporate competences, and executable investment cases. Architected NTS's Research Funding Initiative (~40 EU/Dutch calls, 634-triple RDF/OWL 2 KG, 4 consortium pilots), chaired the Surface Treatment competence, authored the STL R&D business case, and delivered EUR 4.46M+ in prior academic grants.
+I'm an engineer with a PhD who gets new things started. At NTS I started the research funding programme, chaired the surface treatment competence and co-founded three more. At the University of Twente I co-wrote a Horizon 2020 project on medical robots and was its deputy coordinator and interim project manager.
 
-== Selected Highlights
+== Experience
 
-* Architected NTS's Research Funding Initiative (RFI): built a ranking framework and 634-triple RDF/OWL 2 knowledge graph screening ~40 EU/NL leads into four pilots (Hummink, RUG Cryo-Stage, NXTGEN SI06, Fraunhofer FIP).
-* Co-initiated three technical competence teams plus the Mechanical Engineering cluster, chaired Surface Treatment, authored the STL R&D business case, and contributed to EUR 4.34M H2020 MURAB, PneuARMM (EUR 70K), and PanoSurg (EUR 50K).
+=== System Lead Engineer, NTS Development & Engineering, Hengelo
+_Supplier to ASML and other machine builders. Chair of the surface treatment competence._ | Mar 2022 to present
 
-== Professional Experience
+* Started NTS's research funding programme: screened about 40 Dutch and European calls and developed project ideas with universities and companies.
+* Chaired the surface treatment competence: compared European suppliers, set up a shared supplier database and advised project teams on polishing, plating and coatings.
+* Wrote the business case and equipment plan for an in-house surface treatment lab.
+* Co-founded the company's mechanical engineering, simulation and fluidics competences.
 
-=== RFI Architect, Competence Chair & System Lead Engineer, NTS D&E, Hengelo
-_Tier-1 high-tech manufacturing & R&D_ | Mar 2022--Present
+=== Lead Mechanical Engineer, VDL ETG Technology & Development, Hengelo
+_Supplier to ASML_ | Jul 2020 to Feb 2022
 
-* Architected the NTS Research Funding Initiative (RFI), building a multi-criteria ranking framework and 634-triple RDF/OWL 2 semantic knowledge graph to screen ~40 EU/Dutch R&D opportunities into four consortium pilots (Hummink, RUG Cryo-Stage, NXTGEN SI06, Fraunhofer FIP).
-* Chaired the Surface Treatment competence, authored the in-house Surface Treatment Laboratory (STL) R&D business case and 6-week profit-pull roadmap, and enforced technical proof gates on vendor CapEx proposals.
-* Resolved EXE:5000 Inconel 718 flexure fatigue failures (2x life, credited at ASML Technology Conference 2024) and represented NTS inside ASML Technology Angels mapping cross-platform ReMa opportunities.
-* Co-initiated the Mechanical Engineering competence cluster, co-founded FEA/CAE, initiated Fluidics, contributed to INCOSE Sig-MBSE, and served as elected deputy secretary of the NTS D&E Works Council.
+* Led a team of engineers designing the tooling for a cable and hose assembly in an EUV machine: fixtures, forming tools and molds, up to the first bent cables.
+* Automated repeated CAD work in Siemens NX with C# and Python, and started the NX user group.
 
-=== Lead Mechanical Engineer, VDL ETG T&D, Hengelo
-_Tier-1 ASML EUV & precision engineering_ | Jul 2020--Feb 2022
+=== Researcher, University of Twente and TU Eindhoven
+_Surgical robots. Deputy coordinator and interim project manager of MURAB (Horizon 2020)._ | 2012 to 2020
 
-* Led multi-engineer EXE5000 cable-slab tooling execution across internal designers, external partners, suppliers, and ASML reviewers; matured YieldStar 500 flexures and NXE:3800 heat shields.
-* Initiated the VDL ETG Siemens NX engineering community and automated CAD workflows via NXOpen (C#/Python).
-
-=== PhD & Robotics Researcher, University of Twente & TU Eindhoven
-_EU & clinical surgical robotics R&D_ | 2012--2020
-
-* Contributed to EU Horizon 2020 MURAB (EUR 4.34M), co-authored PneuARMM (EUR 70K, UT/MST), contributed to PanoSurg (EUR 50K, UT/ZGT), invented PneuAct (two patents, IEEE ICRA/RA-L), and supervised 20+ students.
+* Co-wrote the winning proposal for MURAB, a Horizon 2020 project on robot-assisted breast biopsy, and served as its deputy coordinator and interim project manager.
+* Helped win Pioneers in Healthcare funding for two projects with hospitals: PneuARMM, a robot arm for lung procedures (MST, Enschede), and PanoSurg, 3D views from bladder endoscopy (ZGT, Hengelo).
+* Invented PneuAct, a 3D-printed stepper motor that runs on air and works inside MRI scanners. Published at IEEE ICRA and in IEEE RA-L, and featured on Hackaday.
 
 == Education
 
-*PhD, Surgical Robotics*, University of Twente, Enschede | 2016--2020 +
-*MSc, Biomedical Engineering*, Amirkabir University of Technology, Tehran | 2006--2009 +
-*BSc, Mechanical Engineering*, Sharif University of Technology, Tehran | 2000--2006
+*PhD, Surgical Robotics*, University of Twente, Enschede | 2025 +
+*MSc, Biomedical Engineering*, Amirkabir University of Technology, Tehran | 2009 +
+*BSc, Mechanical Engineering*, Sharif University of Technology, Tehran | 2006
 
-== Technical Skills
+== Skills
 
 [cols="1,4",frame=none,grid=none]
 |===
-|*R&D Funding:* |Horizon Europe, Chips JU, Eurostars, NXTGEN Hightech, WBSO, EFRO/Oost NL, French CIR, Pioneers in Healthcare
-|*Strategy & Org:* |Consortium building, CapEx/OpEx business cases, technology roadmapping, competence clustering, Works Council governance
-|*Semantic & MBSE:* |RDF/OWL 2, SKOS, SPARQL, INCOSE MBSE, STEP AP242/QIF digital thread, Python, C#/.NET, Git
-|*Domain & Spoken:* |Semiconductor lithography, surface engineering, medical robotics; English (pro), Dutch (A2), Persian (native)
+|*Funding* |Horizon Europe, Chips JU, Eurostars, NXTGEN Hightech, WBSO, regional funds, Pioneers in Healthcare
+|*R&D* |Project proposals, consortium building, roadmaps, business cases, starting and chairing competences
+|*Fields* |Chip-making machines, surface treatment, medical robotics, additive manufacturing
+|*Software* |Python, C#, RDF/OWL, Siemens NX, Git
+|*Languages* |English (professional), Dutch (A2), Persian (native)
 |===

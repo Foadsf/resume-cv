@@ -1,70 +1,73 @@
+% Generated from resume.adoc by tools/adoc_to_tex.py. Edit the .adoc file instead.
 \documentclass[10pt,a4paper]{article}
-\usepackage[margin=0.50in]{geometry}
+\usepackage[margin=0.7in]{geometry}
 \usepackage{enumitem}
 \usepackage{titlesec}
-\usepackage{hyperref}
 \usepackage{xcolor}
 \usepackage[T1]{fontenc}
 \usepackage{lmodern}
+\usepackage{microtype}
 \usepackage{tabularx}
+\usepackage{fancyhdr}
+\usepackage{hyperref}
 
 \definecolor{accent}{HTML}{123A63}
-\definecolor{muted}{HTML}{4A5D70}
-\hypersetup{colorlinks=true,urlcolor=accent,linkcolor=accent}
+\hypersetup{colorlinks=true,urlcolor=accent,linkcolor=accent,pdftitle={Foad S. Farimani, PhD},pdfauthor={Foad S. Farimani}}
 \titleformat{\section}{\large\bfseries\color{accent}}{}{0em}{}[\titlerule]
-\titlespacing*{\section}{0pt}{5pt}{3pt}
-\setlist[itemize]{nosep,left=0pt,label=\textbullet,topsep=1.5pt}
+\titlespacing*{\section}{0pt}{12pt}{5pt}
+\setlist[itemize]{nosep,itemsep=2pt,left=0pt,label=\textbullet,topsep=3pt}
 \pagestyle{empty}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\fancyfoot[C]{\footnotesize Foad S. Farimani, page \thepage}
 \setlength{\parindent}{0pt}
+\raggedbottom
+% Start a new page when fewer than #1 lines are left, so a job stays with its text.
+\newcommand{\keeplines}[1]{\par\ifdim\dimexpr\pagegoal-\pagetotal<#1\baselineskip\newpage\fi}
 
 \begin{document}
+
 \begin{center}
- {\LARGE\bfseries Foad S. Farimani, PhD} \\[2pt]
- {\small Mechatronics System Engineer\enspace$\mid$\enspace Qualification Tooling, HIL \& Sensor Integration} \\[2pt]
- {\footnotesize Apeldoorn, Netherlands\enspace$\mid$\enspace Dutch citizen\enspace$\mid$\enspace +31\,614685010\enspace$\mid$\enspace \href{mailto:f.s.farimani@gmail.com}{f.s.farimani@gmail.com}\enspace$\mid$\enspace \href{https://linkedin.com/in/fsfarimani}{LinkedIn}\enspace$\mid$\enspace \href{https://github.com/Foadsf}{GitHub}\enspace$\mid$\enspace\href{https://stackoverflow.com/users/4999991}{Stack Overflow}}
+ {\LARGE\bfseries Foad S. Farimani, PhD} \\[4pt]
+ {\small \textit{Mechatronics engineer: integration, testing and validation}} \\[3pt]
+ {\footnotesize Apeldoorn, Netherlands~$\mid$ Dutch citizen~$\mid$ +31 614685010~$\mid$ \href{mailto:f.s.farimani@gmail.com}{f.s.farimani@gmail.com}~$\mid$ \href{https://linkedin.com/in/fsfarimani}{LinkedIn}~$\mid$ \href{https://github.com/Foadsf}{GitHub}}
 \end{center}
-
-\section{Professional Summary}
-Mechatronics systems engineer connecting precision mechanics, sensors, pneumatics, DAQ electronics, and software into validated qualification tooling and HIL rigs for ASML lithography modules. PhD in MRI-compatible surgical robotics with patented 850 RPM pneumatic stepper actuators and hands-on control validation.
-
-\section{Professional Experience}
-\textbf{System Lead Engineer} \hfill NTS D\&E, Hengelo \\
-{\small\textit{Tier-1 ASML supplier}} \hfill {\small Mar 2022--Present}
+\section{Profile}
+I'm a mechatronics engineer who brings mechanics, sensors, pneumatics and software together and tests the result. At NTS I work on test equipment for modules in chip-making machines. For my PhD I invented an air-powered stepper motor for robots inside MRI scanners.
+\section{Experience}
+\textbf{System Lead Engineer}, NTS Development \& Engineering, Hengelo \hfill Mar 2022 to present \\
+{\small \textit{Supplier to ASML and other machine builders. Chair of the surface treatment competence.}}
 \begin{itemize}
- \item Led qualification-tooling workstreams (QTool Refurbishment, M90, NXT \& EXE:5000 E-pin QTools) connecting automated pressure decay, particle validation, electrical/mechanical checks, NI DAQ, HMI behavior, and Golden Sample calibration.
- \item Led mockup architecture and the May 2025 refactoring milestone in the Safety PLC Emulator hardware-in-the-loop workstream to validate safety-critical logic without production hardware.
- \item Performed system engineering for the EXE:5200 SCFS sensor assembly (kickoff, 12NC governance, R1 release) and led EXE:5000 cooling-plate TCU water flow-resistance validation.
- \item Resolved EXE:5000 Inconel 718 flexure fatigue failures (2x life, ASML TC2024) and co-initiated the FEA/CAE and Fluidics/Pneumatics competence teams.
+ \item Led work on the test equipment used to qualify modules, covering leak tests, particle tests, calibration and the operator interface.
+ \item Led the design of a mock-up for testing safety PLC software without the real machine (hardware-in-the-loop).
+ \item Did the system engineering for a sensor assembly, from kick-off to its first release, and tested the water flow through cooling plates.
+ \item Found out why a set of leaf springs kept breaking too early: wire cutting (EDM) leaves a thin damaged layer on the surface. Polishing it off and hardening the surface doubled their life, and ASML's engineers credited me with the idea.
 \end{itemize}
-
-\vspace{3pt}
-\textbf{Lead Mechanical Engineer} \hfill VDL ETG T\&D, Hengelo \\
-{\small\textit{Tier-1 ASML precision opto-mechatronics}} \hfill {\small Jul 2020--Feb 2022}
+\keeplines{5}\vspace{6pt}
+\textbf{Lead Mechanical Engineer}, VDL ETG Technology \& Development, Hengelo \hfill Jul 2020 to Feb 2022 \\
+{\small \textit{Supplier to ASML}}
 \begin{itemize}
- \item Developed YieldStar 500 compliant leaf-spring concepts and parametric MATLAB and Siemens NX FEA packages for tolerance-sensitive optical fiducial interfaces.
- \item Led multi-engineer EXE5000 cable-slab tooling workstreams (E0127, E0086, E0079, E0273) and evaluated EXE:5000 VES force-decoupler bellows stiffness and pressure-drop behavior.
+ \item Worked out leaf springs for mounting optical reference marks in a measuring machine, with MATLAB calculations and finite element analysis in Siemens NX.
+ \item Led a team of engineers designing the tooling for a cable and hose assembly in an EUV machine: fixtures, forming tools and molds, up to the first bent cables.
+ \item Compared bellows designs on stiffness and pressure drop, using ANSYS.
 \end{itemize}
-
-\vspace{3pt}
-\textbf{PhD \& Robotics Researcher} \hfill University of Twente \& TU Eindhoven \\
-{\small\textit{MRI-compatible surgical robotics}} \hfill {\small 2012--2020}
+\keeplines{5}\vspace{6pt}
+\textbf{Researcher}, University of Twente and TU Eindhoven \hfill 2012 to 2020 \\
+{\small \textit{Surgical robots. Deputy coordinator and interim project manager of MURAB (Horizon 2020).}}
 \begin{itemize}
- \item Invented PneuAct, a 3D-printed, non-magnetic 850 RPM MRI-compatible pneumatic stepper actuator with optical encoding and closed-loop test benches (two patents, IEEE ICRA \& RA-L, EU H2020 MURAB EUR 4.34M).
+ \item Invented PneuAct, a 3D-printed stepper motor that runs on air and works inside MRI scanners. Published at IEEE ICRA and in IEEE RA-L, and featured on Hackaday.
+ \item Built the optical position sensing, the control and the test benches for these motors.
 \end{itemize}
-
 \section{Education}
-\textbf{PhD, Surgical Robotics}, University of Twente, Enschede \hfill 2016--2020 \\
-\textbf{MSc, Biomedical Engineering}, Amirkabir University of Technology, Tehran \hfill 2006--2009 \\
-\textbf{BSc, Mechanical Engineering}, Sharif University of Technology, Tehran \hfill 2000--2006
-
-\section{Technical Skills}
-{\small
-\begin{tabularx}{\textwidth}{@{}lX@{}}
- \textbf{Test \& Validation:} & Qualification tooling (QTools), pressure decay, particle validation, Golden Sample calibration, Safety PLC HIL, NI DAQ, HMI \\
- \textbf{Systems \& Mechatronics:} & ASML PGP (PRS/SPS/TPS/TAR), MBSE, pneumatic actuation, compliant mechanisms, sensors, fluidics, control validation \\
- \textbf{Software \& CAD/CAE:} & Python, C\#/.NET/WPF, MATLAB/Simulink, NXOpen, Git, Siemens NX, SolidWorks, ANSYS/APDL, Elmer FEM \\
- \textbf{Spoken:} & English (professional), Dutch (A2), Persian (native) \\
+\textbf{PhD, Surgical Robotics}, University of Twente, Enschede \hfill 2025 \\
+\textbf{MSc, Biomedical Engineering}, Amirkabir University of Technology, Tehran \hfill 2009 \\
+\textbf{BSc, Mechanical Engineering}, Sharif University of Technology, Tehran \hfill 2006
+\section{Skills}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}p{0.2\textwidth}>{\raggedright\arraybackslash}X@{}}
+ \textbf{Testing} & Test equipment, leak and particle tests, calibration, hardware-in-the-loop, safety PLCs, NI data acquisition \\[2pt]
+ \textbf{Mechatronics} & Pneumatics, sensors, flexures, fluidics, control, requirements and interfaces, MBSE \\[2pt]
+ \textbf{Software} & Python, C\#/.NET, MATLAB/Simulink, Siemens NX, SolidWorks, ANSYS, Elmer, Git \\[2pt]
+ \textbf{Languages} & English (professional), Dutch (A2), Persian (native) \\[2pt]
 \end{tabularx}
-}
 
 \end{document}

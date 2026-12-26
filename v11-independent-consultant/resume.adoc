@@ -3,53 +3,54 @@
 :icons: font
 :nofooter:
 
-_Independent Systems & Mechatronics Consultant (PhD) | Fixed-Scope Engineering & EU R&D_
+_Independent mechanical and mechatronics engineer_
 
-Apeldoorn, Netherlands | Dutch citizen | +31 614685010 | mailto:f.s.farimani@gmail.com[] | https://linkedin.com/in/fsfarimani[LinkedIn] | https://github.com/Foadsf[GitHub] | https://stackoverflow.com/users/4999991[Stack Overflow]
+Apeldoorn, Netherlands | Dutch citizen | +31 614685010 | mailto:f.s.farimani@gmail.com[] | https://linkedin.com/in/fsfarimani[LinkedIn] | https://github.com/Foadsf[GitHub]
 
-== Professional Summary
+== Profile
 
-Independent PhD Systems & Mechatronics Engineer delivering fixed-scope, milestone-driven engineering packages for semiconductor equipment, precision manufacturing, and medical-robotics organizations. Over 10 years of execution across ASML's Tier-1 supply chain (NTS D&E, VDL ETG T&D), KLA optical hardware, and University of Twente surgical robotics.
+I solve hard mechanical and mechatronic problems for companies that make precision machines or medical devices. I've worked on chip-making machines at VDL ETG and NTS since 2020, and on robots for MRI scanners before that. You get a fixed scope and a clear result, on site or remote, in the Netherlands and Europe.
 
-== Fixed-Scope Engineering Packages
+== What I can help with
 
-* Qualification Tooling (QTool) & V&V Architecture: translate TPS requirements into review-ready test-bench concepts, pressure-decay and particle-validation architectures, HMI/HIL interfaces, and Golden Sample acceptance bands.
-* Precision Mechanics & Root-Cause Failure Diagnostics: resolve fatigue, surface-integrity, stiffness, thermal, or flow risks in tolerance-sensitive hardware via calculation packages, FEA, and validated process fixes.
-* Technical EU & Dutch R&D Grant Architecture: screen calls and build consortium work packages, technical narratives, and semantic roadmaps for Horizon Europe, Chips JU, Eurostars, NXTGEN, and MIT programs.
-* Engineering Toolchain & CAD/CAE Automation: deliver scripted Siemens NXOpen (C#/Python) or FreeCAD workflows, Python/C# validation tools, and open-source FEM pipelines.
+* Finding out why a part fails, and fixing it: fatigue, surface damage, stiffness, heat or flow.
+* Designing test equipment: requirements, concept, leak and particle tests, calibration and acceptance limits.
+* Automating engineering work in Siemens NX, FreeCAD, Python or C#.
+* Finding research funding in the Netherlands and Europe, and writing the technical part of a proposal.
 
-== Professional Experience
+== Experience
 
-=== System Lead Engineer & Surface Treatment Competence Chair, NTS D&E, Hengelo
-_Tier-1 supplier to ASML & KLA_ | Mar 2022--Present
+=== System Lead Engineer, NTS Development & Engineering, Hengelo
+_Supplier to ASML and other machine builders. Chair of the surface treatment competence._ | Mar 2022 to present
 
-* Resolved EXE:5000 Inconel 718 flexure fatigue failures (2x life, ASML TC2024), screened 14+ European suppliers, and delivered KLA Super Invar 32-5 ENP and ASML Tribobond 55 PVD process consulting.
-* Led qualification-tooling workstreams (NXT & EXE:5000 QTools), EXE:5200 SCFS sensor assembly release coordination, and Safety PLC Emulator HIL mockup architecture.
-* Architected NTS's Research Funding Initiative (~40 EU/Dutch calls, 634-triple RDF/OWL 2 KG, 4 consortium pilots) and authored the in-house STL R&D business case.
+* Found out why a set of leaf springs kept breaking too early: wire cutting (EDM) leaves a thin damaged layer on the surface. Polishing it off and hardening the surface doubled their life, and ASML's engineers credited me with the idea.
+* Led work on the test equipment used to qualify modules, covering leak tests, particle tests, calibration and the operator interface.
+* Chaired the surface treatment competence: compared European suppliers, set up a shared supplier database and advised project teams on polishing, plating and coatings.
 
-=== Lead Mechanical Engineer, VDL ETG T&D, Hengelo
-_Tier-1 ASML precision opto-mechanics_ | Jul 2020--Feb 2022
+=== Lead Mechanical Engineer, VDL ETG Technology & Development, Hengelo
+_Supplier to ASML_ | Jul 2020 to Feb 2022
 
-* Led multi-engineer EXE5000 cable-slab tooling workstreams (E0127, E0086, E0079, E0273) through supplier DFM, machined hardware, and physical trial bends.
-* Engineered YieldStar 500 compliant fiducial leaf springs (MATLAB, Siemens NX FEA), matured NXE:3800 heat shields through PDR/CDR/PIR/TPD release, and automated NX workflows via NXOpen.
+* Led a team of engineers designing the tooling for a cable and hose assembly in an EUV machine: fixtures, forming tools and molds, up to the first bent cables.
+* Automated repeated CAD work in Siemens NX with C# and Python, and started the NX user group.
 
-=== PhD Researcher, University of Twente & TU Eindhoven
-_MRI-compatible surgical robotics_ | 2012--2020
+=== Researcher, University of Twente and TU Eindhoven
+_Surgical robots. Deputy coordinator and interim project manager of MURAB (Horizon 2020)._ | 2012 to 2020
 
-* Invented PneuAct 850 RPM MRI-compatible pneumatic stepper actuators (two patents, IEEE ICRA/RA-L) and delivered in EU H2020 MURAB (EUR 4.34M), PneuARMM (EUR 70K), and PanoSurg (EUR 50K).
+* Invented PneuAct, a 3D-printed stepper motor that runs on air and works inside MRI scanners. Published at IEEE ICRA and in IEEE RA-L, and featured on Hackaday.
+* Co-wrote the winning proposal for MURAB, a Horizon 2020 project on robot-assisted breast biopsy, and served as its deputy coordinator and interim project manager.
 
 == Education
 
-*PhD, Surgical Robotics*, University of Twente, Enschede | 2016--2020 +
-*MSc, Biomedical Engineering*, Amirkabir University of Technology, Tehran | 2006--2009 +
-*BSc, Mechanical Engineering*, Sharif University of Technology, Tehran | 2000--2006
+*PhD, Surgical Robotics*, University of Twente, Enschede | 2025 +
+*MSc, Biomedical Engineering*, Amirkabir University of Technology, Tehran | 2009 +
+*BSc, Mechanical Engineering*, Sharif University of Technology, Tehran | 2006
 
-== Technical Skills
+== Skills
 
 [cols="1,4",frame=none,grid=none]
 |===
-|*Systems & V&V:* |Requirements, TPS mapping, QTool architecture, PDR/CDR/PIR, TPD/PMI, HIL/Safety PLC validation, MBSE
-|*Mechanics & Surface:* |Siemens NX, SolidWorks, CATIA, FreeCAD, ANSYS, Elmer FEM, OpenFOAM, compliant flexures, surface integrity
-|*Software & Grants:* |Python, C#/.NET, NXOpen, MATLAB, RDF/OWL/SPARQL, Git, LaTeX, Horizon Europe / Chips JU / Eurostars / NXTGEN
-|*Engagement & Spoken:* |Fixed-scope milestone SOWs (Netherlands & Europe, hybrid/remote); English (pro), Dutch (A2), Persian (native)
+|*Systems* |Requirements, test equipment, design reviews (PDR, CDR), hardware-in-the-loop, MBSE
+|*Mechanics* |Flexures, tooling, fatigue, surface treatment, thermal and flow calculations
+|*Software* |Siemens NX, NXOpen, SolidWorks, FreeCAD, ANSYS, Elmer, OpenFOAM, MATLAB, Python, C#
+|*Languages* |English (professional), Dutch (A2), Persian (native)
 |===

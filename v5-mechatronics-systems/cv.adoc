@@ -1,67 +1,85 @@
-= Foad S. Farimani, PhD - Mechatronics & Validation Systems CV
+= Foad S. Farimani, PhD
 :doctype: article
 :icons: font
 :nofooter:
 
-_Mechatronics System Engineer | Qualification Tooling, HIL & Sensor Integration_
+_Mechatronics engineer: integration, testing and validation_
 
-Apeldoorn, Netherlands | Dutch citizen | +31 614685010 | mailto:f.s.farimani@gmail.com[] | https://linkedin.com/in/fsfarimani[LinkedIn] | https://github.com/Foadsf[GitHub] | https://stackoverflow.com/users/4999991[Stack Overflow]
+Apeldoorn, Netherlands | Dutch citizen | +31 614685010 | mailto:f.s.farimani@gmail.com[] | https://linkedin.com/in/fsfarimani[LinkedIn] | https://github.com/Foadsf[GitHub]
 
-== Professional Profile
+== Profile
 
-Mechatronics and validation architect bridging hardware mechanics, instrumentation, real-time control, and test software across ASML's Tier-1 supply chain and surgical robotics. Experienced delivering automated qualification tools (pressure decay, particle validation, Golden Sample calibration, HMI), Safety PLC HIL emulation, and sensor-module integration.
+I'm a mechatronics engineer who brings mechanics, sensors, pneumatics and software together and tests the result. At NTS I work on test equipment for modules in chip-making machines. For my PhD I invented an air-powered stepper motor for robots inside MRI scanners.
 
-== Selected Case Studies
+== Experience
 
-[cols="1,3",options="header"]
-|===
-| Case | Verified Contribution
-| ASML Qualification Tooling Suite | Led NXT E-pin QTool STS, QTool Refurbishment (CE/safety/PSEE-PSER/NI DAQ), M90 QTool (PRS/SPS/ICD), Universal Pressure Tooling proposal, and EXE:5000 E-pin QTool (Golden Sample calibration & HMI).
-| Safety PLC Emulator (HIL) | Led mockup architecture, weekly cross-team alignment, and the May 2025 refactoring milestone to validate safety-critical PLC motion-control logic without production hardware.
-| EXE:5200 SCFS & Cooling Plates | Performed system engineering for the High-NA SCFS (SMLM) sensor assembly from kickoff through 12NC/R1 release, and led EXE:5000 cooling-plate TCU water flow-resistance testing.
-| PneuAct 850 RPM MRI Robotics | Invented fully 3D-printed, non-magnetic MRI-compatible pneumatic stepper actuators with custom optical sensing, control loops, and benchtop validation (two patents, IEEE ICRA & RA-L).
-|===
+=== System Lead Engineer, NTS Development & Engineering, Hengelo
+_Supplier to ASML and other machine builders. Chair of the surface treatment competence._ | Mar 2022 to present
 
-== Professional Experience
+* Led work on the test equipment used to qualify modules, covering leak tests, particle tests, calibration and the operator interface.
+* Led the design of a mock-up for testing safety PLC software without the real machine (hardware-in-the-loop).
+* Did the system engineering for a sensor assembly, from kick-off to its first release, and tested the water flow through cooling plates.
+* Wrote Python and C#/.NET tools for engineering calculations and test data.
+* Found out why a set of leaf springs kept breaking too early: wire cutting (EDM) leaves a thin damaged layer on the surface. Polishing it off and hardening the surface doubled their life, and ASML's engineers credited me with the idea.
+* Co-founded the company's mechanical engineering, simulation and fluidics competences.
 
-=== System Lead Engineer, NTS D&E, Hengelo
-_Tier-1 ASML supplier_ | Mar 2022--Present
+=== Lead Mechanical Engineer, VDL ETG Technology & Development, Hengelo
+_Supplier to ASML_ | Jul 2020 to Feb 2022
 
-* Led qualification-tooling workstreams (QTool Refurbishment, M90 QTool, NXT E-pin QTool, EXE:5000 E-pin QTool, Universal Pressure Tooling proposal) spanning PRS/SPS, STS, automated pressure decay, particle validation, NI DAQ, PSEE/PSER, HMI, and Golden Sample calibration.
-* Led mockup architecture and the May 2025 refactoring milestone in the Safety PLC Emulator HIL workstream.
-* Owned system engineering for the EXE:5200 SCFS sensor assembly (design kickoff, 12NC, R1 release) and led EXE:5000 cooling-plate TCU water flow-resistance testing.
-* Resolved EXE:5000 Inconel 718 flexure fatigue failures (2x life, ASML TC2024) and initiated the Fluidics/Pneumatics competence team.
+* Worked out leaf springs for mounting optical reference marks in a measuring machine, with MATLAB calculations and finite element analysis in Siemens NX.
+* Led a team of engineers designing the tooling for a cable and hose assembly in an EUV machine: fixtures, forming tools and molds, up to the first bent cables.
+* Compared bellows designs on stiffness and pressure drop, using ANSYS.
+* Automated repeated CAD work in Siemens NX with C# and Python, and started the NX user group.
 
-=== Lead Mechanical Engineer, VDL ETG T&D, Hengelo
-_Tier-1 ASML precision opto-mechatronics_ | Jul 2020--Feb 2022
+=== Researcher and PhD candidate, University of Twente, Enschede
+_Surgical robots. Deputy coordinator and interim project manager of MURAB (Horizon 2020)._ | 2014 to 2020
 
-* Developed YieldStar 500 compliant leaf-spring MATLAB and Siemens NX FEA calculation packages for optical fiducials.
-* Led multi-engineer EXE5000 cable-slab tooling workstreams and evaluated ATCM guiding and EXE:5000 VES force-decoupler bellows pressure drop and dynamic stiffness.
+* Invented PneuAct, a 3D-printed stepper motor that runs on air and works inside MRI scanners. Published at IEEE ICRA and in IEEE RA-L, and featured on Hackaday.
+* Built the optical position sensing, the control and the test benches for these motors.
+* Wrote parametric models of the motors in Python for FreeCAD, control loops in Simulink and tissue simulations in Elmer.
+* Worked on collision safety for the MURAB robot arm and on finite element models of soft tissue.
+* Helped win Pioneers in Healthcare funding for two projects with hospitals: PneuARMM, a robot arm for lung procedures (MST, Enschede), and PanoSurg, 3D views from bladder endoscopy (ZGT, Hengelo).
 
-=== PhD & Robotics Researcher, University of Twente & TU Eindhoven
-_MRI-compatible surgical robotics_ | 2012--2020
+=== Researcher, TU Eindhoven
+_Control Systems Technology group_ | 2012 to 2014
 
-* Invented PneuAct 850 RPM MRI-compatible pneumatic stepper actuators with custom optical encoders and control loops (two patents, IEEE ICRA & RA-L); contributed to EU H2020 MURAB (EUR 4.34M), PneuARMM (EUR 70K), and PanoSurg (EUR 50K).
+* Developed McRobot further, a needle robot that sits on the patient, and designed an MRI-compatible force sensor.
 
-== Technical Capabilities
+=== Research assistant, Amirkabir University of Technology, Tehran
+_Biomedical engineering_ | 2006 to 2009
 
-[cols="1,4",frame=none,grid=none]
-|===
-|*Test & Validation:* |Qualification tooling (QTools), pressure decay, particle validation, Golden Sample calibration, Safety PLC HIL, NI DAQ, HMI
-|*Systems & Mechatronics:* |ASML PGP (PRS/SPS/TPS/TAR), MBSE, pneumatic actuation, compliant mechanisms, sensors, fluidics, control validation
-|*Software & CAD/CAE:* |Python, C#/.NET/WPF, MATLAB/Simulink, NXOpen, Git, Siemens NX, SolidWorks, ANSYS/APDL, Elmer FEM
-|*Spoken:* |English (professional), Dutch (A2), Persian (native)
-|===
+* Co-invented McRobot, a needle robot for use in MRI and CT scanners, which led to a patent.
+
+=== Team lead, Deble Co., Tehran
+_Alongside my bachelor's_ | 2004 to 2005
+
+* Led a small team building a machine that 3D-printed with plaster.
 
 == Education
 
-* PhD, Surgical Robotics, University of Twente, Enschede, Netherlands (2016--2020)
-* MSc, Biomedical Engineering, Amirkabir University of Technology, Tehran, Iran (2006--2009)
-* BSc, Mechanical Engineering, Sharif University of Technology, Tehran, Iran (2000--2006)
+*PhD, Surgical Robotics*, University of Twente, Enschede | 2025 +
+*MSc, Biomedical Engineering*, Amirkabir University of Technology, Tehran | 2009 +
+*BSc, Mechanical Engineering*, Sharif University of Technology, Tehran | 2006
 
-== Selected Patents, Grants & Publications
+== Publications
 
-* Patent: "MRI-Compatible Surgery Assistant Robot" (IR 66064)
-* Patent: "Drugs Injection Smart Robot" (IR 100300872)
-* Grants & Consortia: EU Horizon 2020 MURAB (EUR 4.34M), PneuARMM Pioneers in Healthcare (EUR 70K, UT/MST), PanoSurg Pioneers in Healthcare (EUR 50K, UT/ZGT).
-* Publications: Peer-reviewed articles in IEEE RA-L, IEEE ICRA, and Rapid Prototyping Journal on PneuAct MRI-compatible pneumatic actuation and additive-manufacturing surface friction.
+* _Magnetic Resonance Compatible Pneumatic Actuators for Surgical Robotics_. PhD thesis, University of Twente, 2025. https://doi.org/10.3990/1.9789036565547[doi:10.3990/1.9789036565547]
+* _PneuAct-II: Hybrid Manufactured Electromagnetically Stealth Pneumatic Stepper Actuator_. IEEE Robotics and Automation Letters, 2020. https://doi.org/10.1109/lra.2020.2974652[doi:10.1109/lra.2020.2974652]
+* _Frictional characteristics of Fusion Deposition Modeling (FDM) manufactured surfaces_. Rapid Prototyping Journal, 2020. https://doi.org/10.1108/rpj-06-2019-0171[doi:10.1108/rpj-06-2019-0171]
+* _Introducing PneuAct: Parametrically-Designed MRI-Compatible Pneumatic Stepper Actuator_. IEEE ICRA, 2018. https://doi.org/10.1109/icra.2018.8462697[doi:10.1109/icra.2018.8462697]
+* _Primary design of MRI compatible needle for the purpose of soft tissue insertion_. ICBME, 2010. https://doi.org/10.1109/icbme.2010.5705002[doi:10.1109/icbme.2010.5705002]
+
+== Patents
+
+* _MRI Compatible Surgery Assistant Robot_. Iran, 2009. With M. Rostami, S. Hajizadeh Farkoush and A. Salimi.
+* _Radio Drug Injection Robot_. Iran, 2011. Co-inventor, with M. H. Salimi.
+
+== Skills
+
+[cols="1,4",frame=none,grid=none]
+|===
+|*Testing* |Test equipment, leak and particle tests, calibration, hardware-in-the-loop, safety PLCs, NI data acquisition
+|*Mechatronics* |Pneumatics, sensors, flexures, fluidics, control, requirements and interfaces, MBSE
+|*Software* |Python, C#/.NET, MATLAB/Simulink, Siemens NX, SolidWorks, ANSYS, Elmer, Git
+|*Languages* |English (professional), Dutch (A2), Persian (native)
+|===

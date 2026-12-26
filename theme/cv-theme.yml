@@ -11,13 +11,18 @@ page:
   background-color: FDFDFB
   margin: [0.48in, 0.55in, 0.52in, 0.55in]
 base:
+  text-align: left
   font-family: Latin Modern Roman
   font-color: 263238
-  font-size: 9.1
+  font-size: 9.8
   line-height: 1.18
   border-color: C8D8DD
   border-width: 0.5
+prose:
+  margin-bottom: 5
 heading:
+  min-height-after: 45
+  h1-text-align: left
   font-color: 153E52
   font-style: bold
   h1-font-size: 21
@@ -33,16 +38,17 @@ list:
   item-spacing: 2
   marker-font-color: B86B35
 table:
-  font-size: 8.5
+  font-size: 9.6
   border-color: D6E1E5
   grid-color: E3EAED
-  cell-padding: [4, 5, 4, 5]
+  cell-padding: [2, 3, 2, 3]
   head:
     background-color: EAF3F5
     font-color: 153E52
     font-style: bold
   body:
-    stripe-background-color: F6FAFA
+    background-color: FDFDFB
+    stripe-background-color: FDFDFB
 description-list:
   term-font-style: bold
   term-font-color: 153E52

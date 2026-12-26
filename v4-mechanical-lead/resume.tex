@@ -1,77 +1,73 @@
+% Generated from resume.adoc by tools/adoc_to_tex.py. Edit the .adoc file instead.
 \documentclass[10pt,a4paper]{article}
-\usepackage[margin=0.50in]{geometry}
+\usepackage[margin=0.7in]{geometry}
 \usepackage{enumitem}
 \usepackage{titlesec}
-\usepackage{hyperref}
 \usepackage{xcolor}
 \usepackage[T1]{fontenc}
 \usepackage{lmodern}
+\usepackage{microtype}
 \usepackage{tabularx}
+\usepackage{fancyhdr}
+\usepackage{hyperref}
 
 \definecolor{accent}{HTML}{123A63}
-\definecolor{muted}{HTML}{4A5D70}
-\hypersetup{colorlinks=true,urlcolor=accent,linkcolor=accent}
+\hypersetup{colorlinks=true,urlcolor=accent,linkcolor=accent,pdftitle={Foad S. Farimani, PhD},pdfauthor={Foad S. Farimani}}
 \titleformat{\section}{\large\bfseries\color{accent}}{}{0em}{}[\titlerule]
-\titlespacing*{\section}{0pt}{5pt}{3pt}
-\setlist[itemize]{nosep,left=0pt,label=\textbullet,topsep=1.5pt}
+\titlespacing*{\section}{0pt}{12pt}{5pt}
+\setlist[itemize]{nosep,itemsep=2pt,left=0pt,label=\textbullet,topsep=3pt}
 \pagestyle{empty}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\fancyfoot[C]{\footnotesize Foad S. Farimani, page \thepage}
 \setlength{\parindent}{0pt}
+\raggedbottom
+% Start a new page when fewer than #1 lines are left, so a job stays with its text.
+\newcommand{\keeplines}[1]{\par\ifdim\dimexpr\pagegoal-\pagetotal<#1\baselineskip\newpage\fi}
 
 \begin{document}
+
 \begin{center}
- {\LARGE\bfseries Foad S. Farimani, PhD} \\[2pt]
- {\small Lead Mechanical Engineer\enspace$\mid$\enspace Precision Mechanics, Tooling \& Semiconductor Equipment} \\[2pt]
- {\footnotesize Apeldoorn, Netherlands\enspace$\mid$\enspace Dutch citizen\enspace$\mid$\enspace +31\,614685010\enspace$\mid$\enspace \href{mailto:f.s.farimani@gmail.com}{f.s.farimani@gmail.com}\enspace$\mid$\enspace \href{https://linkedin.com/in/fsfarimani}{LinkedIn}\enspace$\mid$\enspace \href{https://github.com/Foadsf}{GitHub}}
+ {\LARGE\bfseries Foad S. Farimani, PhD} \\[4pt]
+ {\small \textit{Lead mechanical engineer: precision mechanics and tooling}} \\[3pt]
+ {\footnotesize Apeldoorn, Netherlands~$\mid$ Dutch citizen~$\mid$ +31 614685010~$\mid$ \href{mailto:f.s.farimani@gmail.com}{f.s.farimani@gmail.com}~$\mid$ \href{https://linkedin.com/in/fsfarimani}{LinkedIn}~$\mid$ \href{https://github.com/Foadsf}{GitHub}}
 \end{center}
-
-\section{Professional Summary}
-Lead Mechanical Engineer who turns ambiguous hardware problems into released, production-qualified designs for ASML lithography and metrology modules. Track record across precision cleanroom tooling, micron-scale compliant leaf springs, thermal shielding, and fatigue root-cause resolution from concept through supplier DFM and TPD/PMI release.
-
-\section{Selected Highlights}
+\section{Profile}
+I'm a mechanical engineer working on precision parts and tooling for chip-making machines, first at VDL ETG and now at NTS. I lead the work from concept and calculations to suppliers and release, and I'm good at finding out why parts fail.
+\section{Experience}
+\textbf{System Lead Engineer}, NTS Development \& Engineering, Hengelo \hfill Mar 2022 to present \\
+{\small \textit{Supplier to ASML and other machine builders. Chair of the surface treatment competence.}}
 \begin{itemize}
- \item Led multi-engineer EXE5000 cable-slab tooling workstreams (E0127, E0086, E0079, E0273) from CAD interfaces through supplier DFM, machined molds, and first formed bends.
- \item Resolved recurring EXE:5000 Inconel 718 folded leaf-spring fatigue failures by tracing cracks to EDM recast layer, validating 2x life with Plasmatec plasma polishing and Kolsterising/K33 (ASML TC2024).
- \item Engineered YieldStar 500 compliant leaf springs (MATLAB stiffness sweeps \& Siemens NX FEA) and matured NXE:3800 heat shields through PDR/CDR/PIR and TPD/PMI release.
+ \item Found out why a set of leaf springs kept breaking too early: wire cutting (EDM) leaves a thin damaged layer on the surface. Polishing it off and hardening the surface doubled their life, and ASML's engineers credited me with the idea.
+ \item Led work on the test equipment used to qualify modules, covering leak tests, particle tests, calibration and the operator interface.
+ \item Did the system engineering for a sensor assembly, from kick-off to its first release, and tested the water flow through cooling plates.
+ \item Chaired the surface treatment competence: compared European suppliers, set up a shared supplier database and advised project teams on polishing, plating and coatings.
 \end{itemize}
-
-\section{Professional Experience}
-\textbf{System Lead Engineer \& Surface Treatment Competence Chair} \hfill NTS D\&E, Hengelo \\
-{\small\textit{Tier-1 supplier to ASML \& KLA}} \hfill {\small Mar 2022--Present}
+\keeplines{5}\vspace{6pt}
+\textbf{Lead Mechanical Engineer}, VDL ETG Technology \& Development, Hengelo \hfill Jul 2020 to Feb 2022 \\
+{\small \textit{Supplier to ASML}}
 \begin{itemize}
- \item Delivered ASML module tooling and hardware covering M90 glue tooling (FlexCap/EPX DP490), EXE:5000 cooling plates (TCU flow tests), qualification tooling, and EXE:5200 SCFS sensor assembly release.
- \item Chaired the Surface Treatment team, screened 14+ European suppliers, and authored a 12-strip controlled acid-etch EDM recast removal validation plan (10 um, AMS2700 embrittlement controls) for YieldStar 500 Stavax flexures.
- \item Triaged Tribobond 55 PVD coating defects on EXE:5000 titanium lift pins and specified KLA Super Invar 32-5 high-P electroless nickel plating pretreatment.
+ \item Led a team of engineers designing the tooling for a cable and hose assembly in an EUV machine: fixtures, forming tools and molds, up to the first bent cables.
+ \item Worked out leaf springs for mounting optical reference marks in a measuring machine, with MATLAB calculations and finite element analysis in Siemens NX.
+ \item Took heat shields for an EUV wafer stage through thermal, flow and bolt calculations, design reviews and release for manufacturing.
 \end{itemize}
-
-\vspace{3pt}
-\textbf{Lead Mechanical Engineer} \hfill VDL ETG T\&D, Hengelo \\
-{\small\textit{Precision mechanics, tooling \& ASML EUV development}} \hfill {\small Jul 2020--Feb 2022}
+\keeplines{5}\vspace{6pt}
+\textbf{Researcher}, University of Twente and TU Eindhoven \hfill 2012 to 2020 \\
+{\small \textit{Surgical robots. Deputy coordinator and interim project manager of MURAB (Horizon 2020).}}
 \begin{itemize}
- \item Led multi-engineer EXE5000 cable-slab tooling workstreams across E0127, E0086, E0079, and E0273 through supplier DFM, machined hardware, and physical trial bends.
- \item Matured NXE:3800 heat shields and defectivity shields via wxMaxima thermal calculations, RCW/LCW flow, bolt checks, ANSYS reviews, and PDR/CDR/PIR/TPD/PMI release.
- \item Delivered YieldStar 500 compliant leaf-spring MATLAB/NX FEA packages, ATCM guiding concepts, EXE:5000 VES 3-vs-4 bellow trade-offs, and NXOpen (C\#/Python) CAD automation.
+ \item Invented PneuAct, a 3D-printed stepper motor that runs on air and works inside MRI scanners. Published at IEEE ICRA and in IEEE RA-L, and featured on Hackaday.
+ \item Set up and ran the rapid prototyping lab (3D printing, CNC milling, laser cutting) and supervised around twenty BSc and MSc students.
 \end{itemize}
-
-\vspace{3pt}
-\textbf{PhD Researcher} \hfill University of Twente \& TU Eindhoven \\
-{\small\textit{MRI-compatible surgical robotics}} \hfill {\small 2012--2020}
-\begin{itemize}
- \item Invented PneuAct, a 3D-printed 850 RPM MRI-compatible pneumatic stepper actuator (two patents, IEEE ICRA/RA-L); commissioned and led the SRL Rapid Prototyping Lab (CNC, Stratasys, laser).
-\end{itemize}
-
 \section{Education}
-\textbf{PhD, Surgical Robotics}, University of Twente, Enschede \hfill 2016--2020 \\
-\textbf{MSc, Biomedical Engineering}, Amirkabir University of Technology, Tehran \hfill 2006--2009 \\
-\textbf{BSc, Mechanical Engineering}, Sharif University of Technology, Tehran \hfill 2000--2006
-
-\section{Technical Skills}
-{\small
-\begin{tabularx}{\textwidth}{@{}lX@{}}
- \textbf{Precision Mechanics:} & Compliant leaf springs, cleanroom fixtures \& molds, cable/hose routing, tolerance stacks, fatigue \& surface integrity \\
- \textbf{Semiconductor:} & ASML NXT/NXE:3800/EXE:5000/EXE:5200, YieldStar 500, KLA, QTools, PDR/CDR/PIR, TPD/PMI, 12NC/BOM \\
- \textbf{Analysis \& CAD:} & Siemens NX, Teamcenter TC11, NXOpen (C\#/Python), SolidWorks, CATIA, FreeCAD, ANSYS/APDL, MATLAB, wxMaxima \\
- \textbf{Languages:} & English (professional), Dutch (A2), Persian (native) \\
+\textbf{PhD, Surgical Robotics}, University of Twente, Enschede \hfill 2025 \\
+\textbf{MSc, Biomedical Engineering}, Amirkabir University of Technology, Tehran \hfill 2009 \\
+\textbf{BSc, Mechanical Engineering}, Sharif University of Technology, Tehran \hfill 2006
+\section{Skills}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}p{0.2\textwidth}>{\raggedright\arraybackslash}X@{}}
+ \textbf{Mechanics} & Leaf springs and flexures, fixtures and molds, cable and hose routing, tolerances, fatigue, thermal design \\[2pt]
+ \textbf{Manufacturing} & Design for manufacturing, wire EDM, CNC, surface treatment, cleanroom parts, technical product documentation \\[2pt]
+ \textbf{Software} & Siemens NX, Teamcenter, SolidWorks, CATIA, FreeCAD, ANSYS, MATLAB, Maxima, Python, C\# \\[2pt]
+ \textbf{Languages} & English (professional), Dutch (A2), Persian (native) \\[2pt]
 \end{tabularx}
-}
 
 \end{document}

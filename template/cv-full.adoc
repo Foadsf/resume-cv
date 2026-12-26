@@ -1,177 +1,88 @@
-// =============================================================================
-// FULL CURRICULUM VITAE TEMPLATE, Foad S. Farimani
-// =============================================================================
-// VARIANTS: Reorder sections and swap tagged blocks per target role:
-//  [V1] Systems/R&D Lead   → Experience → Research → Publications → Skills
-//  [V2] Software Engineer   → Skills → Experience → OSS → Education → Pubs
-//  [V3] Program Manager    → Experience (mgmt) → Grants → Education → Skills
-//
-// Render: asciidoctor-pdf cv-full.adoc
-//     asciidoctor cv-full.adoc (for HTML)
-// =============================================================================
-= Curriculum Vitae, Foad S. Farimani, PhD
+// Starting point for a new variant: copy to vN-short-target/cv.adoc, then change the
+// tagline, profile, choice of bullets and skills to fit the job. Keep the sentences plain.
+= Foad S. Farimani, PhD
 :doctype: article
 :icons: font
-:toc: left
-:toclevels: 2
-:sectnums!:
-// :pdf-theme: cv-theme.yml
+:nofooter:
 
-// --- VARIANT TAGLINE ---------------------------------------------------------
-// [V1]:
-_Lead Systems Engineer, Surgical Robotics & Semiconductor Systems_
-// [V2]:
-// _Software Engineer / Architect, C#/.NET, Python, Open Source_
-// [V3]:
-// _Technical Program Manager, R&D Leadership & Systems Delivery_
-// -----------------------------------------------------------------------------
+_Systems engineer for precision machines_
 
-[.small]
-Apeldoorn, Netherlands | mailto:f.s.farimani@gmail.com[] |
-https://linkedin.com/in/fsfarimani[linkedin.com/in/fsfarimani] |
-https://github.com/Foadsf[github.com/Foadsf] |
-https://stackoverflow.com/users/4999991[Stack Overflow]
+Apeldoorn, Netherlands | Dutch citizen | +31 614685010 | mailto:f.s.farimani@gmail.com[] | https://linkedin.com/in/fsfarimani[LinkedIn] | https://github.com/Foadsf[GitHub]
 
-'''
+== Profile
 
-== Professional Summary
+I'm a mechanical engineer working on whole systems. Since 2020 I've worked on parts and tools for chip-making machines, first at VDL ETG and now at NTS. Before that I built small robots that work inside MRI scanners. I'm at my best on hard problems that cross disciplines, from the first requirements to tested, released hardware.
 
-// --- VARIANT: Expand to 4-5 lines. Include quantifiable achievements. --------
-// [V1]:
-Systems engineer with 8+ years spanning high-precision semiconductor manufacturing
-and academic R&D in surgical robotics. At NTS, delivered complex mechatronic modules
-for ASML lithography systems with sub-micron tolerances. PhD research at University
-of Twente produced patented MRI-compatible robotic architectures, published in top
-IEEE venues. Experienced in EU Horizon 2020 grant acquisition and multi-institution
-research coordination. Passionate about bridging fundamental research and
-industrial-grade system delivery.
+== Experience
 
-// [V2]:
-// <<< Insert V2 expanded summary here >>>
+=== System Lead Engineer, NTS Development & Engineering, Hengelo
+_Supplier to ASML and other machine builders. Chair of the surface treatment competence._ | Mar 2022 to present
 
-// [V3]:
-// <<< Insert V3 expanded summary here >>>
+* Led work on the test equipment used to qualify modules, covering leak tests, particle tests, calibration and the operator interface.
+* Did the system engineering for a sensor assembly, from kick-off to its first release, and tested the water flow through cooling plates.
+* Led the design of a mock-up for testing safety PLC software without the real machine (hardware-in-the-loop).
+* Found out why a set of leaf springs kept breaking too early: wire cutting (EDM) leaves a thin damaged layer on the surface. Polishing it off and hardening the surface doubled their life, and ASML's engineers credited me with the idea.
+* Chaired the surface treatment competence: compared European suppliers, set up a shared supplier database and advised project teams on polishing, plating and coatings.
+* Started NTS's research funding programme: screened about 40 Dutch and European calls and developed project ideas with universities and companies.
+* Co-founded the company's mechanical engineering, simulation and fluidics competences.
 
-'''
+=== Lead Mechanical Engineer, VDL ETG Technology & Development, Hengelo
+_Supplier to ASML_ | Jul 2020 to Feb 2022
 
-// =============================================================================
-// NOTE: REORDER sections below per variant.
-// =============================================================================
+* Led a team of engineers designing the tooling for a cable and hose assembly in an EUV machine: fixtures, forming tools and molds, up to the first bent cables.
+* Worked out leaf springs for mounting optical reference marks in a measuring machine, with MATLAB calculations and finite element analysis in Siemens NX.
+* Took heat shields for an EUV wafer stage through thermal, flow and bolt calculations, design reviews and release for manufacturing.
+* Compared bellows designs on stiffness and pressure drop, using ANSYS.
+* Automated repeated CAD work in Siemens NX with C# and Python, and started the NX user group.
 
-== Professional Experience
+=== Researcher and PhD candidate, University of Twente, Enschede
+_Surgical robots. Deputy coordinator and interim project manager of MURAB (Horizon 2020)._ | 2014 to 2020
 
-=== System Lead Engineer, NTS D&E, Hengelo
-_ASML supplier, high-precision manufacturing systems_ | 20XX–Present
+* Invented PneuAct, a 3D-printed stepper motor that runs on air and works inside MRI scanners. Published at IEEE ICRA and in IEEE RA-L, and featured on Hackaday.
+* Co-wrote the winning proposal for MURAB, a Horizon 2020 project on robot-assisted breast biopsy, and served as its deputy coordinator and interim project manager.
+* Helped win Pioneers in Healthcare funding for two projects with hospitals: PneuARMM, a robot arm for lung procedures (MST, Enschede), and PanoSurg, 3D views from bladder endoscopy (ZGT, Hengelo).
+* Set up and ran the rapid prototyping lab (3D printing, CNC milling, laser cutting) and supervised around twenty BSc and MSc students.
 
-* Led system-level design and integration of precision modules for ASML lithography equipment.
-* Managed requirements across mechanical, electrical, and software domains for multi-disciplinary teams.
-* Drove V&V processes for high-precision assemblies with sub-micron tolerances.
-* Developed C#/.NET tooling and automation software for production test systems.
-* Authored technical specifications; coordinated with ASML system architects on interfaces.
-* Implemented Python-based data analysis pipelines for quality monitoring and yield improvement.
-* Contributed to continuous improvement and lean manufacturing initiatives.
-// [V2] add: * Architected software interfaces between Siemens NX CAD and manufacturing execution systems.
-// [V3] add: * Owned project schedules, risk registers, and stakeholder communication for customer deliverables.
+=== Researcher, TU Eindhoven
+_Control Systems Technology group_ | 2012 to 2014
 
-=== PhD Researcher, University of Twente, Netherlands
-_Robotics and Mechatronics Lab, MRI-Compatible Surgical Robotics_ | 20XX–20XX
+* Developed McRobot further, a needle robot that sits on the patient, and designed an MRI-compatible force sensor.
 
-* Designed and prototyped MRI-compatible surgical robots using novel pneumatic actuation systems (PneuAct series).
-* Developed real-time control software in C#/.NET and Python for pneumatic actuation.
-* Built simulation, data acquisition, and sensor integration systems with custom control loops.
-* Published 5+ peer-reviewed papers in IEEE ICRA, RA-L, and related venues.
-* Filed patent on MRI-compatible surgical robotic architecture.
-* Secured EU Horizon 2020 funding as part of multi-institution consortium.
-* Supervised MSc students and coordinated with clinical partners at Radboudumc.
-* Investigated additive manufacturing tribology for medical device components.
+=== Research assistant, Amirkabir University of Technology, Tehran
+_Biomedical engineering_ | 2006 to 2009
 
-=== MSc Research, Amirkabir University of Technology, Tehran
-20XX–20XX
+* Co-invented McRobot, a needle robot for use in MRI and CT scanners, which led to a patent.
 
-* <<< Brief description of MSc research/thesis >>>
+=== Team lead, Deble Co., Tehran
+_Alongside my bachelor's_ | 2004 to 2005
 
-'''
+* Led a small team building a machine that 3D-printed with plaster.
 
 == Education
 
-*PhD, Surgical Robotics*, University of Twente, Netherlands, 20XX +
-Thesis: _<<< Title >>>_ +
-Supervisors: <<< Names >>>
-
-*MSc, Mechanical Engineering*, Amirkabir University of Technology, Tehran, 20XX +
-Thesis: _<<< Title >>>_
-
-*BSc, Mechanical Engineering*, Amirkabir University of Technology, Tehran, 20XX
-
-'''
+*PhD, Surgical Robotics*, University of Twente, Enschede | 2025 +
+*MSc, Biomedical Engineering*, Amirkabir University of Technology, Tehran | 2009 +
+*BSc, Mechanical Engineering*, Sharif University of Technology, Tehran | 2006
 
 == Publications
 
-=== Journal Articles
-
-[V1]. <<< Author list, "Title," _Journal_, vol. X, no. Y, pp. Z, Year. >>>
-
-[V2]. <<< ... >>>
-
-=== Conference Papers
-
-[C1]. <<< Author list, "Title," in _Proc. IEEE ICRA_, Year. >>>
-
-[C2]. <<< ... >>>
-
-'''
+* _Magnetic Resonance Compatible Pneumatic Actuators for Surgical Robotics_. PhD thesis, University of Twente, 2025. https://doi.org/10.3990/1.9789036565547[doi:10.3990/1.9789036565547]
+* _PneuAct-II: Hybrid Manufactured Electromagnetically Stealth Pneumatic Stepper Actuator_. IEEE Robotics and Automation Letters, 2020. https://doi.org/10.1109/lra.2020.2974652[doi:10.1109/lra.2020.2974652]
+* _Frictional characteristics of Fusion Deposition Modeling (FDM) manufactured surfaces_. Rapid Prototyping Journal, 2020. https://doi.org/10.1108/rpj-06-2019-0171[doi:10.1108/rpj-06-2019-0171]
+* _Introducing PneuAct: Parametrically-Designed MRI-Compatible Pneumatic Stepper Actuator_. IEEE ICRA, 2018. https://doi.org/10.1109/icra.2018.8462697[doi:10.1109/icra.2018.8462697]
+* _Primary design of MRI compatible needle for the purpose of soft tissue insertion_. ICBME, 2010. https://doi.org/10.1109/icbme.2010.5705002[doi:10.1109/icbme.2010.5705002]
 
 == Patents
 
-[P1]. <<< Inventors, "Title," Patent No. XXXXX, Filed: YYYY. >>>
+* _MRI Compatible Surgery Assistant Robot_. Iran, 2009. With M. Rostami, S. Hajizadeh Farkoush and A. Salimi.
+* _Radio Drug Injection Robot_. Iran, 2011. Co-inventor, with M. H. Salimi.
 
-'''
-
-== Grants & Funded Research
-
-* *EU Horizon 2020*, <<< Project name, consortium, your role, funding amount, years >>>
-* *WBSO*, <<< Description if applicable >>>
-
-'''
-
-== Technical Skills
+== Skills
 
 [cols="1,4",frame=none,grid=none]
 |===
-|*Programming:*  |C#/.NET, Python, Fortran, MATLAB, Bash
-|*CAD/CAE:*    |Siemens NX (advanced), SolidWorks, ANSYS, OpenFOAM
-|*Platforms:*   |Git, Linux, Windows, Docker, CI/CD
-|*Data/Scientific:*|NumPy, Pandas, PyAudio, Matplotlib, Jupyter
-|*Documentation:* |LaTeX, AsciiDoc, Markdown, Technical Writing
-|*Methodologies:* |Systems Engineering (V-model), Agile/Scrum, Lean Manufacturing
+|*Systems* |Requirements, interfaces, design reviews (PDR, CDR), verification and validation, ASML product generation process (PGP), MBSE
+|*Mechanics* |Leaf springs and flexures, tooling, fatigue, surface treatment, thermal and flow calculations
+|*Software* |Siemens NX, SolidWorks, CATIA, FreeCAD, ANSYS, Elmer, MATLAB, Python, C#
+|*Languages* |English (professional), Dutch (A2), Persian (native)
 |===
-
-'''
-
-== Open Source & Community
-
-[cols="1,4",frame=none,grid=none]
-|===
-|*GitHub:*     |166 repositories, 490+ stars, 474 contributions (2025). Notable: https://github.com/Foadsf/Cmathtuts[Cmathtuts] (438★), https://github.com/Foadsf/NXOpen_Python_tutorials[NXOpen_Python] (75★), https://github.com/Foadsf/awsomeEngSci[awsomeEngSci] (41★)
-|*Stack Overflow:* |14,467 reputation, 19 gold / 100 silver / 261 bronze badges. Top tags: Python, Windows, PyAudio, NumPy
-|*FLOSS Advocacy:* |Maintainer of Awesome-FLOSS-CAS; contributor to ModelicaPDE and others
-|===
-
-'''
-
-== Languages
-
-English (fluent) · Persian/Farsi (native) · Dutch (basic / A2) · Arabic (basic reading)
-
-'''
-
-== Professional Affiliations
-
-* IEEE Member, Robotics and Automation Society
-* <<< Other affiliations >>>
-
-'''
-
-== References
-
-Available upon request.

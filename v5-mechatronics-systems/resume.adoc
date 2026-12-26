@@ -3,47 +3,49 @@
 :icons: font
 :nofooter:
 
-_Mechatronics System Engineer | Qualification Tooling, HIL & Sensor Integration_
+_Mechatronics engineer: integration, testing and validation_
 
-Apeldoorn, Netherlands | Dutch citizen | +31 614685010 | mailto:f.s.farimani@gmail.com[] | https://linkedin.com/in/fsfarimani[LinkedIn] | https://github.com/Foadsf[GitHub] | https://stackoverflow.com/users/4999991[Stack Overflow]
+Apeldoorn, Netherlands | Dutch citizen | +31 614685010 | mailto:f.s.farimani@gmail.com[] | https://linkedin.com/in/fsfarimani[LinkedIn] | https://github.com/Foadsf[GitHub]
 
-== Professional Summary
+== Profile
 
-Mechatronics systems engineer connecting precision mechanics, sensors, pneumatics, DAQ electronics, and software into validated qualification tooling and HIL rigs for ASML lithography modules. PhD in MRI-compatible surgical robotics with patented 850 RPM pneumatic stepper actuators and hands-on control validation.
+I'm a mechatronics engineer who brings mechanics, sensors, pneumatics and software together and tests the result. At NTS I work on test equipment for modules in chip-making machines. For my PhD I invented an air-powered stepper motor for robots inside MRI scanners.
 
-== Professional Experience
+== Experience
 
-=== System Lead Engineer, NTS D&E, Hengelo
-_Tier-1 ASML supplier_ | Mar 2022--Present
+=== System Lead Engineer, NTS Development & Engineering, Hengelo
+_Supplier to ASML and other machine builders. Chair of the surface treatment competence._ | Mar 2022 to present
 
-* Led qualification-tooling workstreams (QTool Refurbishment, M90, NXT & EXE:5000 E-pin QTools) connecting automated pressure decay, particle validation, electrical/mechanical checks, NI DAQ, HMI behavior, and Golden Sample calibration.
-* Led mockup architecture and the May 2025 refactoring milestone in the Safety PLC Emulator hardware-in-the-loop workstream to validate safety-critical logic without production hardware.
-* Performed system engineering for the EXE:5200 SCFS sensor assembly (kickoff, 12NC governance, R1 release) and led EXE:5000 cooling-plate TCU water flow-resistance validation.
-* Resolved EXE:5000 Inconel 718 flexure fatigue failures (2x life, ASML TC2024) and co-initiated the FEA/CAE and Fluidics/Pneumatics competence teams.
+* Led work on the test equipment used to qualify modules, covering leak tests, particle tests, calibration and the operator interface.
+* Led the design of a mock-up for testing safety PLC software without the real machine (hardware-in-the-loop).
+* Did the system engineering for a sensor assembly, from kick-off to its first release, and tested the water flow through cooling plates.
+* Found out why a set of leaf springs kept breaking too early: wire cutting (EDM) leaves a thin damaged layer on the surface. Polishing it off and hardening the surface doubled their life, and ASML's engineers credited me with the idea.
 
-=== Lead Mechanical Engineer, VDL ETG T&D, Hengelo
-_Tier-1 ASML precision opto-mechatronics_ | Jul 2020--Feb 2022
+=== Lead Mechanical Engineer, VDL ETG Technology & Development, Hengelo
+_Supplier to ASML_ | Jul 2020 to Feb 2022
 
-* Developed YieldStar 500 compliant leaf-spring concepts and parametric MATLAB and Siemens NX FEA packages for tolerance-sensitive optical fiducial interfaces.
-* Led multi-engineer EXE5000 cable-slab tooling workstreams (E0127, E0086, E0079, E0273) and evaluated EXE:5000 VES force-decoupler bellows stiffness and pressure-drop behavior.
+* Worked out leaf springs for mounting optical reference marks in a measuring machine, with MATLAB calculations and finite element analysis in Siemens NX.
+* Led a team of engineers designing the tooling for a cable and hose assembly in an EUV machine: fixtures, forming tools and molds, up to the first bent cables.
+* Compared bellows designs on stiffness and pressure drop, using ANSYS.
 
-=== PhD & Robotics Researcher, University of Twente & TU Eindhoven
-_MRI-compatible surgical robotics_ | 2012--2020
+=== Researcher, University of Twente and TU Eindhoven
+_Surgical robots. Deputy coordinator and interim project manager of MURAB (Horizon 2020)._ | 2012 to 2020
 
-* Invented PneuAct, a 3D-printed, non-magnetic 850 RPM MRI-compatible pneumatic stepper actuator with optical encoding and closed-loop test benches (two patents, IEEE ICRA & RA-L, EU H2020 MURAB EUR 4.34M).
+* Invented PneuAct, a 3D-printed stepper motor that runs on air and works inside MRI scanners. Published at IEEE ICRA and in IEEE RA-L, and featured on Hackaday.
+* Built the optical position sensing, the control and the test benches for these motors.
 
 == Education
 
-*PhD, Surgical Robotics*, University of Twente, Enschede | 2016--2020 +
-*MSc, Biomedical Engineering*, Amirkabir University of Technology, Tehran | 2006--2009 +
-*BSc, Mechanical Engineering*, Sharif University of Technology, Tehran | 2000--2006
+*PhD, Surgical Robotics*, University of Twente, Enschede | 2025 +
+*MSc, Biomedical Engineering*, Amirkabir University of Technology, Tehran | 2009 +
+*BSc, Mechanical Engineering*, Sharif University of Technology, Tehran | 2006
 
-== Technical Skills
+== Skills
 
 [cols="1,4",frame=none,grid=none]
 |===
-|*Test & Validation:* |Qualification tooling (QTools), pressure decay, particle validation, Golden Sample calibration, Safety PLC HIL, NI DAQ, HMI
-|*Systems & Mechatronics:* |ASML PGP (PRS/SPS/TPS/TAR), MBSE, pneumatic actuation, compliant mechanisms, sensors, fluidics, control validation
-|*Software & CAD/CAE:* |Python, C#/.NET/WPF, MATLAB/Simulink, NXOpen, Git, Siemens NX, SolidWorks, ANSYS/APDL, Elmer FEM
-|*Spoken:* |English (professional), Dutch (A2), Persian (native)
+|*Testing* |Test equipment, leak and particle tests, calibration, hardware-in-the-loop, safety PLCs, NI data acquisition
+|*Mechatronics* |Pneumatics, sensors, flexures, fluidics, control, requirements and interfaces, MBSE
+|*Software* |Python, C#/.NET, MATLAB/Simulink, Siemens NX, SolidWorks, ANSYS, Elmer, Git
+|*Languages* |English (professional), Dutch (A2), Persian (native)
 |===

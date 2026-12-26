@@ -1,87 +1,111 @@
-\documentclass[10.5pt,a4paper]{article}
-\usepackage[margin=0.68in]{geometry}
+% Generated from cv.adoc by tools/adoc_to_tex.py. Edit the .adoc file instead.
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=0.75in]{geometry}
 \usepackage{enumitem}
 \usepackage{titlesec}
-\usepackage{hyperref}
 \usepackage{xcolor}
 \usepackage[T1]{fontenc}
 \usepackage{lmodern}
+\usepackage{microtype}
 \usepackage{tabularx}
 \usepackage{fancyhdr}
+\usepackage{hyperref}
 
 \definecolor{accent}{HTML}{123A63}
-\hypersetup{colorlinks=true,urlcolor=accent,linkcolor=accent}
-\titleformat{\section}{\Large\bfseries\color{accent}}{}{0em}{}[\titlerule]
-\titlespacing*{\section}{0pt}{9pt}{5pt}
-\titleformat{\subsection}{\large\bfseries}{}{0em}{}
-\titlespacing*{\subsection}{0pt}{6pt}{2pt}
-\setlist[itemize]{nosep,left=0pt,label=\textbullet,topsep=2pt}
+\hypersetup{colorlinks=true,urlcolor=accent,linkcolor=accent,pdftitle={Foad S. Farimani, PhD},pdfauthor={Foad S. Farimani}}
+\titleformat{\section}{\large\bfseries\color{accent}}{}{0em}{}[\titlerule]
+\titlespacing*{\section}{0pt}{12pt}{5pt}
+\setlist[itemize]{nosep,itemsep=2pt,left=0pt,label=\textbullet,topsep=3pt}
 \pagestyle{fancy}
 \fancyhf{}
 \renewcommand{\headrulewidth}{0pt}
-\fancyfoot[C]{\footnotesize Foad S. Farimani, Semiconductor Equipment \& Supplier Technical Lead CV, Page \thepage}
+\fancyfoot[C]{\footnotesize Foad S. Farimani, page \thepage}
 \setlength{\parindent}{0pt}
+\raggedbottom
+% Start a new page when fewer than #1 lines are left, so a job stays with its text.
+\newcommand{\keeplines}[1]{\par\ifdim\dimexpr\pagegoal-\pagetotal<#1\baselineskip\newpage\fi}
 
 \begin{document}
+
 \begin{center}
- {\LARGE\bfseries Foad S. Farimani, PhD} \\[3pt]
- {\small Semiconductor Equipment Lead\enspace$\mid$\enspace ASML DUV, EUV \& High-NA Platforms · KLA · Full PGP} \\[4pt]
- {\small Apeldoorn, Netherlands\enspace$\mid$\enspace Dutch citizen\enspace$\mid$\enspace +31\,614685010\enspace$\mid$\enspace \href{mailto:f.s.farimani@gmail.com}{f.s.farimani@gmail.com}\enspace$\mid$\enspace \href{https://linkedin.com/in/fsfarimani}{linkedin.com/in/fsfarimani}\enspace$\mid$\enspace \href{https://github.com/Foadsf}{github.com/Foadsf}}
+ {\LARGE\bfseries Foad S. Farimani, PhD} \\[4pt]
+ {\small \textit{Semiconductor equipment engineer}} \\[3pt]
+ {\footnotesize Apeldoorn, Netherlands~$\mid$ Dutch citizen~$\mid$ +31 614685010~$\mid$ \href{mailto:f.s.farimani@gmail.com}{f.s.farimani@gmail.com}~$\mid$ \href{https://linkedin.com/in/fsfarimani}{LinkedIn}~$\mid$ \href{https://github.com/Foadsf}{GitHub}}
 \end{center}
-
-\section{Professional Profile}
-Senior semiconductor equipment engineer combining dual Tier-1 supply-chain execution (VDL ETG T\&D and NTS D\&E) with direct embedded ASML collaboration (Technology Angels). Proven across DUV, EUV, High-NA EUV, and optical metrology: from mechanical tooling, compliant flexures, and thermal shielding to automated qualification tooling, HIL emulation, and surface-integrity breakthroughs.
-
-\section{Selected Case Studies}
-\begin{tabularx}{\textwidth}{@{}p{0.26\textwidth}X@{}}
-\textbf{ASML EXE:5000 High-NA Flagships} & Doubled Inconel 718 E-pin flexure fatigue life (ASML TC2024), led multi-engineer Cable Slab tooling (E0127/E0086/E0079/E0273) to physical bends, triaged Tribobond 55 PVD lift-pin PER, built E-pin QTool criteria, and evaluated VES bellows \& Cooling Plates. \\[4pt]
-\textbf{ASML EXE:5200 \& TWINSCAN NXT} & Owned EXE:5200 SCFS (SMLM) sensor assembly system engineering (kickoff, 12NC, R1 release); led NXT E-pin QTool STS (pressure decay, particle validation, DAQ/HMI) and QTool Refurbishment. \\[4pt]
-\textbf{ASML NXE:3800 \& YieldStar 500} & Matured NXE:3800 source heat \& defectivity shields (wxMaxima, RCW/LCW, bolts, PDR/CDR/PIR, TPD/PMI); delivered YieldStar 500 compliant fiducial leaf springs (VDL) and Stavax EDM recast validation plan (NTS). \\[4pt]
-\textbf{KLA \& ASML Technology Angels} & Delivered KLA Super Invar 32-5 high-P ENP pretreatment spec \& 15-plater shortlist; embedded inside ASML Technology Angels mapping ReMa deliverables across NXT, NXE, and EXE for RFQ positioning. \\[4pt]
-\end{tabularx}
-
-\section{Professional Experience}
-\subsection{System Lead Engineer \& Surface Treatment Competence Chair, NTS D\&E, Hengelo}
-{\small\textit{Tier-1 supplier to ASML \& KLA}} \hfill {\small Mar 2022--Present}
+\section{Profile}
+I've worked on DUV, EUV and High-NA EUV lithography and metrology equipment since 2020, at two ASML suppliers: VDL ETG and NTS. I've led tooling, test equipment and mechanical design from requirements to release, and I know the product generation process from the inside.
+\section{Experience}
+\textbf{System Lead Engineer}, NTS Development \& Engineering, Hengelo \hfill Mar 2022 to present \\
+{\small \textit{Supplier to ASML and other machine builders. Chair of the surface treatment competence.}}
 \begin{itemize}
- \item Resolved EXE:5000 Inconel 718 folded leaf-spring fatigue failures (280 MPa crack initiation vs. 438 MPa peak FEA) via ~6 um EDM recast diagnosis, Plasmatec plasma polishing, and Bodycote K33, validating 2x life (ASML Technology Conference 2024).
- \item Chaired the Surface Treatment competence: screened 14+ European suppliers, delivered KLA Super Invar 32-5 high-P ENP pretreatment advice (MIL-C-26074E), triaged EXE:5000 Tribobond 55 PVD defects, and authored the YieldStar 500 Stavax 10 um recast validation plan.
- \item Led qualification-tooling delivery (QTool Refurbishment, M90, NXT E-pin, EXE:5000 E-pin QTool) and hardware release across M90 Glue Tool, EXE:5000 Cooling Plates, EXE:5200 SCFS sensor assembly, and Safety PLC Emulator HIL.
- \item Embedded inside ASML Technology Angels (Oct-Nov 2024) mapping ReMa deliverables across NXT, NXE, and EXE platforms; architected NTS's RFI funding strategy and STL business case.
+ \item Found out why a set of leaf springs kept breaking too early: wire cutting (EDM) leaves a thin damaged layer on the surface. Polishing it off and hardening the surface doubled their life, and ASML's engineers credited me with the idea.
+ \item Led work on the test equipment used to qualify modules, covering leak tests, particle tests, calibration and the operator interface.
+ \item Did the system engineering for a sensor assembly, from kick-off to its first release, and tested the water flow through cooling plates.
+ \item Chaired the surface treatment competence: compared European suppliers, set up a shared supplier database and advised project teams on polishing, plating and coatings.
+ \item Advised on nickel plating of a low-expansion alloy, including the cleaning and activation steps before plating, and looked into defects in hard PVD coatings.
+ \item Led the design of a mock-up for testing safety PLC software without the real machine (hardware-in-the-loop).
+ \item Represented NTS in a technology programme at ASML.
 \end{itemize}
-
-\subsection{Lead Mechanical Engineer, VDL ETG T\&D, Hengelo}
-{\small\textit{Tier-1 ASML EUV \& metrology supplier}} \hfill {\small Jul 2020--Feb 2022}
+\keeplines{5}\vspace{6pt}
+\textbf{Lead Mechanical Engineer}, VDL ETG Technology \& Development, Hengelo \hfill Jul 2020 to Feb 2022 \\
+{\small \textit{Supplier to ASML}}
 \begin{itemize}
- \item Led multi-engineer EXE5000 cable-slab integration tooling workstreams (E0127, E0086, E0079, E0273) from CAD decomposition through supplier DFM, machined molds, and validated first formed cable bends.
- \item Engineered YieldStar 500 Z-direction compliant leaf springs (MATLAB, Maxima, Siemens NX FEA, Concept 4 CAD) and early ATCM/VES force-decoupler concepts (COMVAT data, ANSYS/APDL).
- \item Matured NXE:3800 source heat shields and defectivity shields through wxMaxima thermal analysis, RCW/LCW flow, bolt calculations, PDR/CDR/PIR, 12NC/BOM cleanup, and TPD/PMI release.
+ \item Led a team of engineers designing the tooling for a cable and hose assembly in an EUV machine: fixtures, forming tools and molds, up to the first bent cables.
+ \item Took heat shields for an EUV wafer stage through thermal, flow and bolt calculations, design reviews and release for manufacturing.
+ \item Worked out leaf springs for mounting optical reference marks in a measuring machine, with MATLAB calculations and finite element analysis in Siemens NX.
+ \item Compared bellows designs on stiffness and pressure drop, using ANSYS.
+ \item Automated repeated CAD work in Siemens NX with C\# and Python, and started the NX user group.
 \end{itemize}
-
-\subsection{PhD Researcher, University of Twente \& TU Eindhoven}
-{\small\textit{Precision MRI-compatible robotics}} \hfill {\small 2012--2020}
+\keeplines{5}\vspace{6pt}
+\textbf{Researcher and PhD candidate}, University of Twente, Enschede \hfill 2014 to 2020 \\
+{\small \textit{Surgical robots. Deputy coordinator and interim project manager of MURAB (Horizon 2020).}}
 \begin{itemize}
- \item Invented PneuAct 850 RPM non-magnetic pneumatic stepper actuators (two patents, IEEE ICRA \& RA-L) and contributed to EU Horizon 2020 MURAB (EUR 4.34M).
+ \item Invented PneuAct, a 3D-printed stepper motor that runs on air and works inside MRI scanners. Published at IEEE ICRA and in IEEE RA-L, and featured on Hackaday.
+ \item Co-wrote the winning proposal for MURAB, a Horizon 2020 project on robot-assisted breast biopsy, and served as its deputy coordinator and interim project manager.
+ \item Set up and ran the rapid prototyping lab (3D printing, CNC milling, laser cutting) and supervised around twenty BSc and MSc students.
 \end{itemize}
-
-\section{Technical Capabilities}
-\begin{tabularx}{\textwidth}{@{}lX@{}}
-\textbf{Semiconductor OEM} & ASML TWINSCAN NXT, NXE:3800, EXE:5000, EXE:5200, YieldStar 500, KLA; ReMa, SCFS, WSHS, E-pin, Cable Slab \\
-\textbf{ASML PGP \& Release} & PRS, SPS, STS, TPS, TAR, PDR, CDR, PIR, ADR, PER, TPD/PMI, 12NC/BOM, Teamcenter TC11, Golden Sample, QTools \\
-\textbf{Engineering Depth} & Compliant flexures, surface integrity (EP/plasma/K33/ENP/PVD), thermal/RCW/LCW, HIL Safety PLC, cleanroom tooling \\
-\textbf{Tools \& Spoken} & Siemens NX, NXOpen (C\#/Python), ANSYS/APDL, MATLAB, wxMaxima, Python, Git | English (pro), Dutch (A2), Persian (native) \\
-\end{tabularx}
-
+\keeplines{5}\vspace{6pt}
+\textbf{Researcher}, TU Eindhoven \hfill 2012 to 2014 \\
+{\small \textit{Control Systems Technology group}}
+\begin{itemize}
+ \item Developed McRobot further, a needle robot that sits on the patient, and designed an MRI-compatible force sensor.
+\end{itemize}
+\keeplines{5}\vspace{6pt}
+\textbf{Research assistant}, Amirkabir University of Technology, Tehran \hfill 2006 to 2009 \\
+{\small \textit{Biomedical engineering}}
+\begin{itemize}
+ \item Co-invented McRobot, a needle robot for use in MRI and CT scanners, which led to a patent.
+\end{itemize}
+\keeplines{5}\vspace{6pt}
+\textbf{Team lead}, Deble Co., Tehran \hfill 2004 to 2005 \\
+{\small \textit{Alongside my bachelor's}}
+\begin{itemize}
+ \item Led a small team building a machine that 3D-printed with plaster.
+\end{itemize}
 \section{Education}
-\textbf{PhD, Surgical Robotics}, University of Twente, Enschede, Netherlands \hfill 2016--2020 \\
-\textbf{MSc, Biomedical Engineering}, Amirkabir University of Technology, Tehran, Iran \hfill 2006--2009 \\
-\textbf{BSc, Mechanical Engineering}, Sharif University of Technology, Tehran, Iran \hfill 2000--2006
-
-\section{Selected Patents, Grants \& Publications}
+\textbf{PhD, Surgical Robotics}, University of Twente, Enschede \hfill 2025 \\
+\textbf{MSc, Biomedical Engineering}, Amirkabir University of Technology, Tehran \hfill 2009 \\
+\textbf{BSc, Mechanical Engineering}, Sharif University of Technology, Tehran \hfill 2006
+\section{Publications}
 \begin{itemize}
- \item Patent: ``MRI-Compatible Surgery Assistant Robot'' (IR 66064)
- \item Patent: ``Drugs Injection Smart Robot'' (IR 100300872)
- \item Grants \& Consortia: EU Horizon 2020 MURAB (EUR 4.34M), PneuARMM Pioneers in Healthcare (EUR 70K, UT/MST), PanoSurg Pioneers in Healthcare (EUR 50K, UT/ZGT).
- \item Publications: Peer-reviewed articles in IEEE RA-L, IEEE ICRA, and Rapid Prototyping Journal on PneuAct MRI-compatible pneumatic actuation and additive-manufacturing surface friction.
+ \item \textit{Magnetic Resonance Compatible Pneumatic Actuators for Surgical Robotics}. PhD thesis, University of Twente, 2025. \href{https://doi.org/10.3990/1.9789036565547}{doi:10.3990/1.9789036565547}
+ \item \textit{PneuAct-II: Hybrid Manufactured Electromagnetically Stealth Pneumatic Stepper Actuator}. IEEE Robotics and Automation Letters, 2020. \href{https://doi.org/10.1109/lra.2020.2974652}{doi:10.1109/lra.2020.2974652}
+ \item \textit{Frictional characteristics of Fusion Deposition Modeling (FDM) manufactured surfaces}. Rapid Prototyping Journal, 2020. \href{https://doi.org/10.1108/rpj-06-2019-0171}{doi:10.1108/rpj-06-2019-0171}
+ \item \textit{Introducing PneuAct: Parametrically-Designed MRI-Compatible Pneumatic Stepper Actuator}. IEEE ICRA, 2018. \href{https://doi.org/10.1109/icra.2018.8462697}{doi:10.1109/icra.2018.8462697}
+ \item \textit{Primary design of MRI compatible needle for the purpose of soft tissue insertion}. ICBME, 2010. \href{https://doi.org/10.1109/icbme.2010.5705002}{doi:10.1109/icbme.2010.5705002}
 \end{itemize}
+\section{Patents}
+\begin{itemize}
+ \item \textit{MRI Compatible Surgery Assistant Robot}. Iran, 2009. With M. Rostami, S. Hajizadeh Farkoush and A. Salimi.
+ \item \textit{Radio Drug Injection Robot}. Iran, 2011. Co-inventor, with M. H. Salimi.
+\end{itemize}
+\section{Skills}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}p{0.2\textwidth}>{\raggedright\arraybackslash}X@{}}
+ \textbf{Equipment} & DUV, EUV and High-NA EUV lithography, optical metrology, wafer stage parts, cleanroom tooling \\[2pt]
+ \textbf{Process} & ASML product generation process (PGP), requirements, design reviews (PDR, CDR), technical product documentation, supplier qualification \\[2pt]
+ \textbf{Engineering} & Flexures, fatigue, surface treatment, thermal and flow calculations, leak and particle tests, hardware-in-the-loop \\[2pt]
+ \textbf{Software} & Siemens NX, NXOpen, Teamcenter, ANSYS, MATLAB, Python, C\# \\[2pt]
+ \textbf{Languages} & English (professional), Dutch (A2), Persian (native) \\[2pt]
+\end{tabularx}
+
 \end{document}

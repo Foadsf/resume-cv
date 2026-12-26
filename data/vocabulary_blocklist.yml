@@ -22,11 +22,18 @@
     "contribution scope should remain",
     "keeping adoption claims",
     "conservative and transparent",
-    "habits around"
+    "habits around",
+    "breakthrough",
+    "proven track record",
+    "game-changing",
+    "paradox",
+    "championed",
+    "championing",
+    "verified contribution",
+    "signature achievements",
+    "punch above its weight"
   ],
   "weak_verbs": [
-    "helped",
-    "worked on",
     "involved in",
     "participated in",
     "responsible for"
@@ -38,5 +45,14 @@
     "founded",
     "invented",
     "pioneered"
-  ]
+  ],
+  "retired_patterns": {
+    "motor speed, sources disagree": "\\b\\d{3}\\s*rpm\\b",
+    "grant amount": "\\b(eur|€)\\s*\\d|\\\\texteuro",
+    "internal part number": "\\be0\\d{3}\\b",
+    "customer machine type": "\\b(exe|nxe|nxt):?\\s?\\d{4}\\b",
+    "customer failure data": "\\b\\d+\\s*mpa\\b",
+    "multiplier as headline": "\\b\\d+(\\.\\d+)?x\\b",
+    "patent number, sources disagree": "\\bir[ -]?\\d{5,}\\b"
+  }
 }

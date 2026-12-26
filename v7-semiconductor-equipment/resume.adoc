@@ -3,53 +3,49 @@
 :icons: font
 :nofooter:
 
-_Semiconductor Equipment Lead | ASML DUV, EUV & High-NA Platforms · KLA · Full PGP_
+_Semiconductor equipment engineer_
 
 Apeldoorn, Netherlands | Dutch citizen | +31 614685010 | mailto:f.s.farimani@gmail.com[] | https://linkedin.com/in/fsfarimani[LinkedIn] | https://github.com/Foadsf[GitHub]
 
-== Professional Summary
+== Profile
 
-Dual Tier-1 semiconductor equipment engineer (VDL ETG T&D and NTS D&E) with hands-on ownership across five ASML platforms (TWINSCAN NXT, NXE:3800, EXE:5000, EXE:5200, YieldStar 500), KLA optical hardware, and an embedded ASML Technology Angels assignment. Delivers across the entire PGP V-model from PRS/SPS and PDR/CDR/PIR to QTools, TPD/PMI release, and 2x flexure fatigue life.
+I've worked on DUV, EUV and High-NA EUV lithography and metrology equipment since 2020, at two ASML suppliers: VDL ETG and NTS. I've led tooling, test equipment and mechanical design from requirements to release, and I know the product generation process from the inside.
 
-== Selected Highlights
+== Experience
 
-* Delivered across five ASML platforms (NXT, NXE:3800, EXE:5000, EXE:5200, YieldStar 500) plus KLA Super Invar optical metrology hardware across VDL ETG T&D and NTS D&E.
-* Doubled High-NA EXE:5000 Inconel 718 flexure fatigue life (ASML TC2024), led EXE:5000 Cable Slab tooling from CAD to built hardware, and owned NXT/EXE:5000 qualification tooling and EXE:5200 SCFS release.
+=== System Lead Engineer, NTS Development & Engineering, Hengelo
+_Supplier to ASML and other machine builders. Chair of the surface treatment competence._ | Mar 2022 to present
 
-== Professional Experience
+* Found out why a set of leaf springs kept breaking too early: wire cutting (EDM) leaves a thin damaged layer on the surface. Polishing it off and hardening the surface doubled their life, and ASML's engineers credited me with the idea.
+* Led work on the test equipment used to qualify modules, covering leak tests, particle tests, calibration and the operator interface.
+* Did the system engineering for a sensor assembly, from kick-off to its first release, and tested the water flow through cooling plates.
+* Chaired the surface treatment competence: compared European suppliers, set up a shared supplier database and advised project teams on polishing, plating and coatings.
 
-=== System Lead Engineer & Surface Treatment Competence Chair, NTS D&E, Hengelo
-_Tier-1 supplier to ASML & KLA_ | Mar 2022--Present
+=== Lead Mechanical Engineer, VDL ETG Technology & Development, Hengelo
+_Supplier to ASML_ | Jul 2020 to Feb 2022
 
-* Resolved EXE:5000 Inconel 718 E-pin fatigue failures (2x life, ASML TC2024), triaged EXE:5000 Tribobond 55 PVD lift-pin PER, authored YieldStar 500 Stavax recast plan, and specified KLA Super Invar 32-5 ENP pretreatment.
-* Led NXT and EXE:5000 E-pin QTool workstreams (pressure decay, particle validation, Golden Sample calibration, HMI) alongside QTool Refurbishment, M90 QTool/Glue Tool, and EXE:5000 Cooling Plates.
-* Owned system engineering for EXE:5200 SCFS sensor assembly (kickoff, 12NC governance, R1 release) and led Safety PLC Emulator HIL mockup architecture.
-* Embedded inside ASML Technology Angels mapping ReMa deliverables across NXT, NXE, and EXE; architected NTS's RFI funding strategy (~40 EU/NL leads) and STL business case.
+* Led a team of engineers designing the tooling for a cable and hose assembly in an EUV machine: fixtures, forming tools and molds, up to the first bent cables.
+* Took heat shields for an EUV wafer stage through thermal, flow and bolt calculations, design reviews and release for manufacturing.
+* Worked out leaf springs for mounting optical reference marks in a measuring machine, with MATLAB calculations and finite element analysis in Siemens NX.
 
-=== Lead Mechanical Engineer, VDL ETG T&D, Hengelo
-_Tier-1 ASML EUV & metrology supplier_ | Jul 2020--Feb 2022
+=== Researcher, University of Twente and TU Eindhoven
+_Surgical robots. Deputy coordinator and interim project manager of MURAB (Horizon 2020)._ | 2012 to 2020
 
-* Led multi-engineer EXE5000 cable-slab tooling workstreams (E0127, E0086, E0079, E0273) through daily scrums, supplier DFM, machined hardware, and physical trial bends.
-* Engineered YieldStar 500 compliant fiducial leaf springs (MATLAB stiffness sweeps, Siemens NX FEA) and evaluated ATCM guiding and EXE:5000 VES 3-vs-4 bellow force decouplers.
-* Matured NXE:3800 source heat shields and defectivity shields across thermal/RCW/LCW/bolt checks, PDR/CDR/PIR reviews, 12NC/BOM cleanup, and full TPD/PMI release.
-
-=== PhD Researcher, University of Twente & TU Eindhoven
-_Precision MRI-compatible robotics_ | 2012--2020
-
-* Invented PneuAct, a 3D-printed, non-magnetic 850 RPM pneumatic stepper actuator (two patents, IEEE ICRA/RA-L); delivered precision mechatronics in EU H2020 MURAB (EUR 4.34M).
+* Invented PneuAct, a 3D-printed stepper motor that runs on air and works inside MRI scanners. Published at IEEE ICRA and in IEEE RA-L, and featured on Hackaday.
 
 == Education
 
-*PhD, Surgical Robotics*, University of Twente, Enschede | 2016--2020 +
-*MSc, Biomedical Engineering*, Amirkabir University of Technology, Tehran | 2006--2009 +
-*BSc, Mechanical Engineering*, Sharif University of Technology, Tehran | 2000--2006
+*PhD, Surgical Robotics*, University of Twente, Enschede | 2025 +
+*MSc, Biomedical Engineering*, Amirkabir University of Technology, Tehran | 2009 +
+*BSc, Mechanical Engineering*, Sharif University of Technology, Tehran | 2006
 
-== Technical Skills
+== Skills
 
 [cols="1,4",frame=none,grid=none]
 |===
-|*Semiconductor OEM:* |ASML TWINSCAN NXT, NXE:3800, EXE:5000, EXE:5200, YieldStar 500, KLA; ReMa, SCFS, WSHS, E-pin, Cable Slab
-|*ASML PGP & Release:* |PRS, SPS, STS, TPS, TAR, PDR, CDR, PIR, ADR, PER, TPD/PMI, 12NC/BOM, Teamcenter TC11, Golden Sample, QTools
-|*Engineering Depth:* |Compliant flexures, surface integrity (EP/plasma/K33/ENP/PVD), thermal/RCW/LCW, HIL Safety PLC, cleanroom tooling
-|*Tools & Spoken:* |Siemens NX, NXOpen (C#/Python), ANSYS/APDL, MATLAB, wxMaxima, Python, Git; English (pro), Dutch (A2), Persian (native)
+|*Equipment* |DUV, EUV and High-NA EUV lithography, optical metrology, wafer stage parts, cleanroom tooling
+|*Process* |ASML product generation process (PGP), requirements, design reviews (PDR, CDR), technical product documentation, supplier qualification
+|*Engineering* |Flexures, fatigue, surface treatment, thermal and flow calculations, leak and particle tests, hardware-in-the-loop
+|*Software* |Siemens NX, NXOpen, Teamcenter, ANSYS, MATLAB, Python, C#
+|*Languages* |English (professional), Dutch (A2), Persian (native)
 |===

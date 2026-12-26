@@ -1,76 +1,74 @@
+% Generated from resume.adoc by tools/adoc_to_tex.py. Edit the .adoc file instead.
 \documentclass[10pt,a4paper]{article}
-\usepackage[margin=0.50in]{geometry}
+\usepackage[margin=0.7in]{geometry}
 \usepackage{enumitem}
 \usepackage{titlesec}
-\usepackage{hyperref}
 \usepackage{xcolor}
 \usepackage[T1]{fontenc}
 \usepackage{lmodern}
+\usepackage{microtype}
 \usepackage{tabularx}
+\usepackage{fancyhdr}
+\usepackage{hyperref}
 
 \definecolor{accent}{HTML}{123A63}
-\definecolor{muted}{HTML}{4A5D70}
-\hypersetup{colorlinks=true,urlcolor=accent,linkcolor=accent}
+\hypersetup{colorlinks=true,urlcolor=accent,linkcolor=accent,pdftitle={Foad S. Farimani, PhD},pdfauthor={Foad S. Farimani}}
 \titleformat{\section}{\large\bfseries\color{accent}}{}{0em}{}[\titlerule]
-\titlespacing*{\section}{0pt}{5pt}{3pt}
-\setlist[itemize]{nosep,left=0pt,label=\textbullet,topsep=1.5pt}
+\titlespacing*{\section}{0pt}{12pt}{5pt}
+\setlist[itemize]{nosep,itemsep=2pt,left=0pt,label=\textbullet,topsep=3pt}
 \pagestyle{empty}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\fancyfoot[C]{\footnotesize Foad S. Farimani, page \thepage}
 \setlength{\parindent}{0pt}
+\raggedbottom
+% Start a new page when fewer than #1 lines are left, so a job stays with its text.
+\newcommand{\keeplines}[1]{\par\ifdim\dimexpr\pagegoal-\pagetotal<#1\baselineskip\newpage\fi}
 
 \begin{document}
+
 \begin{center}
- {\LARGE\bfseries Foad S. Farimani, PhD} \\[2pt]
- {\small R\&D Strategy \& Innovation Lead (PhD)\enspace$\mid$\enspace EU/Dutch Grants, Competence Building \& Deep-Tech} \\[2pt]
- {\footnotesize Apeldoorn, Netherlands\enspace$\mid$\enspace Dutch citizen\enspace$\mid$\enspace +31\,614685010\enspace$\mid$\enspace \href{mailto:f.s.farimani@gmail.com}{f.s.farimani@gmail.com}\enspace$\mid$\enspace \href{https://linkedin.com/in/fsfarimani}{LinkedIn}\enspace$\mid$\enspace \href{https://github.com/Foadsf}{GitHub}}
+ {\LARGE\bfseries Foad S. Farimani, PhD} \\[4pt]
+ {\small \textit{R\&D and innovation manager}} \\[3pt]
+ {\footnotesize Apeldoorn, Netherlands~$\mid$ Dutch citizen~$\mid$ +31 614685010~$\mid$ \href{mailto:f.s.farimani@gmail.com}{f.s.farimani@gmail.com}~$\mid$ \href{https://linkedin.com/in/fsfarimani}{LinkedIn}~$\mid$ \href{https://github.com/Foadsf}{GitHub}}
 \end{center}
-
-\section{Professional Summary}
-PhD R\&D strategist and technical builder who translates shop-floor physics into funded consortia, corporate competences, and executable investment cases. Architected NTS's Research Funding Initiative (~40 EU/Dutch calls, 634-triple RDF/OWL 2 KG, 4 consortium pilots), chaired the Surface Treatment competence, authored the STL R\&D business case, and delivered EUR 4.46M+ in prior academic grants.
-
-\section{Selected Highlights}
+\section{Profile}
+I'm an engineer with a PhD who gets new things started. At NTS I started the research funding programme, chaired the surface treatment competence and co-founded three more. At the University of Twente I co-wrote a Horizon 2020 project on medical robots and was its deputy coordinator and interim project manager.
+\section{Experience}
+\textbf{System Lead Engineer}, NTS Development \& Engineering, Hengelo \hfill Mar 2022 to present \\
+{\small \textit{Supplier to ASML and other machine builders. Chair of the surface treatment competence.}}
 \begin{itemize}
- \item Architected NTS's Research Funding Initiative (RFI): built a ranking framework and 634-triple RDF/OWL 2 knowledge graph screening ~40 EU/NL leads into four pilots (Hummink, RUG Cryo-Stage, NXTGEN SI06, Fraunhofer FIP).
- \item Co-initiated three technical competence teams plus the Mechanical Engineering cluster, chaired Surface Treatment, authored the STL R\&D business case, and contributed to EUR 4.34M H2020 MURAB, PneuARMM (EUR 70K), and PanoSurg (EUR 50K).
+ \item Started NTS's research funding programme: screened about 40 Dutch and European calls and developed project ideas with universities and companies.
+ \item Chaired the surface treatment competence: compared European suppliers, set up a shared supplier database and advised project teams on polishing, plating and coatings.
+ \item Wrote the business case and equipment plan for an in-house surface treatment lab.
+ \item Co-founded the company's mechanical engineering, simulation and fluidics competences.
 \end{itemize}
-
-\section{Professional Experience}
-\textbf{RFI Architect, Competence Chair \& System Lead Engineer} \hfill NTS D\&E, Hengelo \\
-{\small\textit{Tier-1 high-tech manufacturing \& R\&D}} \hfill {\small Mar 2022--Present}
+\keeplines{5}\vspace{6pt}
+\textbf{Lead Mechanical Engineer}, VDL ETG Technology \& Development, Hengelo \hfill Jul 2020 to Feb 2022 \\
+{\small \textit{Supplier to ASML}}
 \begin{itemize}
- \item Architected the NTS Research Funding Initiative (RFI), building a multi-criteria ranking framework and 634-triple RDF/OWL 2 semantic knowledge graph to screen ~40 EU/Dutch R\&D opportunities into four consortium pilots (Hummink, RUG Cryo-Stage, NXTGEN SI06, Fraunhofer FIP).
- \item Chaired the Surface Treatment competence, authored the in-house Surface Treatment Laboratory (STL) R\&D business case and 6-week profit-pull roadmap, and enforced technical proof gates on vendor CapEx proposals.
- \item Resolved EXE:5000 Inconel 718 flexure fatigue failures (2x life, credited at ASML Technology Conference 2024) and represented NTS inside ASML Technology Angels mapping cross-platform ReMa opportunities.
- \item Co-initiated the Mechanical Engineering competence cluster, co-founded FEA/CAE, initiated Fluidics, contributed to INCOSE Sig-MBSE, and served as elected deputy secretary of the NTS D\&E Works Council.
+ \item Led a team of engineers designing the tooling for a cable and hose assembly in an EUV machine: fixtures, forming tools and molds, up to the first bent cables.
+ \item Automated repeated CAD work in Siemens NX with C\# and Python, and started the NX user group.
 \end{itemize}
-
-\vspace{3pt}
-\textbf{Lead Mechanical Engineer} \hfill VDL ETG T\&D, Hengelo \\
-{\small\textit{Tier-1 ASML EUV \& precision engineering}} \hfill {\small Jul 2020--Feb 2022}
+\keeplines{5}\vspace{6pt}
+\textbf{Researcher}, University of Twente and TU Eindhoven \hfill 2012 to 2020 \\
+{\small \textit{Surgical robots. Deputy coordinator and interim project manager of MURAB (Horizon 2020).}}
 \begin{itemize}
- \item Led multi-engineer EXE5000 cable-slab tooling execution across internal designers, external partners, suppliers, and ASML reviewers; matured YieldStar 500 flexures and NXE:3800 heat shields.
- \item Initiated the VDL ETG Siemens NX engineering community and automated CAD workflows via NXOpen (C\#/Python).
+ \item Co-wrote the winning proposal for MURAB, a Horizon 2020 project on robot-assisted breast biopsy, and served as its deputy coordinator and interim project manager.
+ \item Helped win Pioneers in Healthcare funding for two projects with hospitals: PneuARMM, a robot arm for lung procedures (MST, Enschede), and PanoSurg, 3D views from bladder endoscopy (ZGT, Hengelo).
+ \item Invented PneuAct, a 3D-printed stepper motor that runs on air and works inside MRI scanners. Published at IEEE ICRA and in IEEE RA-L, and featured on Hackaday.
 \end{itemize}
-
-\vspace{3pt}
-\textbf{PhD \& Robotics Researcher} \hfill University of Twente \& TU Eindhoven \\
-{\small\textit{EU \& clinical surgical robotics R\&D}} \hfill {\small 2012--2020}
-\begin{itemize}
- \item Contributed to EU Horizon 2020 MURAB (EUR 4.34M), co-authored PneuARMM (EUR 70K, UT/MST), contributed to PanoSurg (EUR 50K, UT/ZGT), invented PneuAct (two patents, IEEE ICRA/RA-L), and supervised 20+ students.
-\end{itemize}
-
 \section{Education}
-\textbf{PhD, Surgical Robotics}, University of Twente, Enschede \hfill 2016--2020 \\
-\textbf{MSc, Biomedical Engineering}, Amirkabir University of Technology, Tehran \hfill 2006--2009 \\
-\textbf{BSc, Mechanical Engineering}, Sharif University of Technology, Tehran \hfill 2000--2006
-
-\section{Technical Skills}
-{\small
-\begin{tabularx}{\textwidth}{@{}lX@{}}
- \textbf{R\&D Funding:} & Horizon Europe, Chips JU, Eurostars, NXTGEN Hightech, WBSO, EFRO/Oost NL, French CIR, Pioneers in Healthcare \\
- \textbf{Strategy \& Org:} & Consortium building, CapEx/OpEx business cases, technology roadmapping, competence clustering, Works Council governance \\
- \textbf{Semantic \& MBSE:} & RDF/OWL 2, SKOS, SPARQL, INCOSE MBSE, STEP AP242/QIF digital thread, Python, C\#/.NET, Git \\
- \textbf{Domain \& Spoken:} & Semiconductor lithography, surface engineering, medical robotics | English (pro), Dutch (A2), Persian (native) \\
+\textbf{PhD, Surgical Robotics}, University of Twente, Enschede \hfill 2025 \\
+\textbf{MSc, Biomedical Engineering}, Amirkabir University of Technology, Tehran \hfill 2009 \\
+\textbf{BSc, Mechanical Engineering}, Sharif University of Technology, Tehran \hfill 2006
+\section{Skills}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}p{0.2\textwidth}>{\raggedright\arraybackslash}X@{}}
+ \textbf{Funding} & Horizon Europe, Chips JU, Eurostars, NXTGEN Hightech, WBSO, regional funds, Pioneers in Healthcare \\[2pt]
+ \textbf{R\&D} & Project proposals, consortium building, roadmaps, business cases, starting and chairing competences \\[2pt]
+ \textbf{Fields} & Chip-making machines, surface treatment, medical robotics, additive manufacturing \\[2pt]
+ \textbf{Software} & Python, C\#, RDF/OWL, Siemens NX, Git \\[2pt]
+ \textbf{Languages} & English (professional), Dutch (A2), Persian (native) \\[2pt]
 \end{tabularx}
-}
 
 \end{document}

@@ -1,24 +1,71 @@
 {
   "claims": [
     {
-      "id": "vdl_cable_slab_tooling",
-      "public_claim": "Led multi-engineer EXE5000 cable-slab integration tooling workstreams across E0127 assembly fixtures, E0086 hose preforming, E0079 shape molds, and E0273 jacket tooling from CAD interfaces through supplier DFM, machined hardware, and first formed bends.",
+      "id": "spring",
+      "public_claim": "Found out why a set of leaf springs kept breaking too early: wire cutting (EDM) leaves a thin damaged layer on the surface. Polishing it off and hardening the surface doubled their life, and ASML's engineers credited me with the idea.",
       "allowed_variants": [
         "v1-systems-rd",
-        "v3-program-mgr",
         "v4-mechanical-lead",
         "v5-mechatronics-systems",
         "v7-semiconductor-equipment",
+        "v8-rd-innovation-manager",
+        "v9-medical-robotics-research",
         "v10-robotics-hardware",
         "v11-independent-consultant"
       ]
     },
     {
-      "id": "vdl_ys500_fiducial_mechanics",
-      "public_claim": "Developed micron-scale compliant leaf-spring concepts and parametric MATLAB, Maxima, and Siemens NX FEA calculation packages for YieldStar 500 optical fiducial interfaces.",
+      "id": "spring_mat",
+      "public_claim": "Traced early fatigue failures in nickel-alloy leaf springs to the recast layer that wire EDM leaves behind, using electron microscopy and metallography. I proposed plasma polishing and surface hardening, which doubled their life, and ASML's engineers credited me with the idea.",
+      "allowed_variants": [
+        "v6-surface-treatment-materials"
+      ]
+    },
+    {
+      "id": "chair",
+      "public_claim": "Chaired the surface treatment competence: compared European suppliers, set up a shared supplier database and advised project teams on polishing, plating and coatings.",
+      "allowed_variants": [
+        "v1-systems-rd",
+        "v3-program-mgr",
+        "v4-mechanical-lead",
+        "v6-surface-treatment-materials",
+        "v7-semiconductor-equipment",
+        "v8-rd-innovation-manager",
+        "v10-robotics-hardware",
+        "v11-independent-consultant"
+      ]
+    },
+    {
+      "id": "bench",
+      "public_claim": "Compared suppliers of electropolishing, plasma polishing, surface hardening and electrochemical machining by having them treat the same test pieces.",
+      "allowed_variants": [
+        "v3-program-mgr",
+        "v6-surface-treatment-materials"
+      ]
+    },
+    {
+      "id": "etch",
+      "public_claim": "Wrote the test plan for removing the damaged layer from stainless steel springs by acid etching, including checks for hydrogen embrittlement.",
+      "allowed_variants": [
+        "v4-mechanical-lead",
+        "v6-surface-treatment-materials"
+      ]
+    },
+    {
+      "id": "plating",
+      "public_claim": "Advised on nickel plating of a low-expansion alloy, including the cleaning and activation steps before plating, and looked into defects in hard PVD coatings.",
+      "allowed_variants": [
+        "v6-surface-treatment-materials",
+        "v7-semiconductor-equipment"
+      ]
+    },
+    {
+      "id": "qtool",
+      "public_claim": "Led work on the test equipment used to qualify modules, covering leak tests, particle tests, calibration and the operator interface.",
       "allowed_variants": [
         "v1-systems-rd",
         "v2-software",
+        "v3-program-mgr",
         "v4-mechanical-lead",
         "v5-mechatronics-systems",
         "v7-semiconductor-equipment",
@@ -28,19 +75,158 @@
       ]
     },
     {
-      "id": "vdl_nxe3800_heat_shields",
-      "public_claim": "Matured NXE:3800 wafer-stage source heat shields and defectivity shields through wxMaxima thermal analysis, RCW/LCW flow, bolt calculations, ANSYS reviews, PDR/CDR/PIR, and TPD/PMI release.",
+      "id": "hil",
+      "public_claim": "Led the design of a mock-up for testing safety PLC software without the real machine (hardware-in-the-loop).",
       "allowed_variants": [
-        "v3-program-mgr",
-        "v4-mechanical-lead",
+        "v1-systems-rd",
+        "v2-software",
+        "v5-mechatronics-systems",
         "v7-semiconductor-equipment",
+        "v9-medical-robotics-research",
+        "v10-robotics-hardware",
         "v11-independent-consultant"
       ]
     },
     {
-      "id": "vdl_atcm_ves",
-      "public_claim": "Delivered early-stage ATCM installation-guiding concepts and EXE:5000 VES 3-bellow versus 4-bellow force-decoupler trade-offs covering stiffness, pressure drop, COMVAT supplier data, and ANSYS/APDL models.",
+      "id": "sensor",
+      "public_claim": "Did the system engineering for a sensor assembly, from kick-off to its first release, and tested the water flow through cooling plates.",
       "allowed_variants": [
+        "v1-systems-rd",
+        "v4-mechanical-lead",
+        "v5-mechatronics-systems",
+        "v7-semiconductor-equipment",
+        "v10-robotics-hardware",
+        "v11-independent-consultant"
+      ]
+    },
+    {
+      "id": "rfi",
+      "public_claim": "Started NTS's research funding programme: screened about 40 Dutch and European calls and developed project ideas with universities and companies.",
+      "allowed_variants": [
+        "v1-systems-rd",
+        "v3-program-mgr",
+        "v8-rd-innovation-manager",
+        "v9-medical-robotics-research",
+        "v11-independent-consultant"
+      ]
+    },
+    {
+      "id": "lab",
+      "public_claim": "Wrote the business case and equipment plan for an in-house surface treatment lab.",
+      "allowed_variants": [
+        "v3-program-mgr",
+        "v6-surface-treatment-materials",
+        "v8-rd-innovation-manager"
+      ]
+    },
+    {
+      "id": "groups",
+      "public_claim": "Co-founded the company's mechanical engineering, simulation and fluidics competences.",
+      "allowed_variants": [
+        "v1-systems-rd",
+        "v3-program-mgr",
+        "v4-mechanical-lead",
+        "v5-mechatronics-systems",
+        "v8-rd-innovation-manager"
+      ]
+    },
+    {
+      "id": "council",
+      "public_claim": "Served as elected deputy secretary of the works council.",
+      "allowed_variants": [
+        "v3-program-mgr",
+        "v8-rd-innovation-manager"
+      ]
+    },
+    {
+      "id": "git",
+      "public_claim": "Made the case for moving from SVN to Git. NTS moved to Git on Azure DevOps.",
+      "allowed_variants": [
+        "v2-software",
+        "v8-rd-innovation-manager"
+      ]
+    },
+    {
+      "id": "kg",
+      "public_claim": "Built a small knowledge graph in Python and RDF/OWL to sort and compare research funding calls.",
+      "allowed_variants": [
+        "v2-software"
+      ]
+    },
+    {
+      "id": "db",
+      "public_claim": "Built the supplier database for the surface treatment competence in MS Access and SharePoint.",
+      "allowed_variants": [
+        "v2-software",
+        "v6-surface-treatment-materials"
+      ]
+    },
+    {
+      "id": "code",
+      "public_claim": "Wrote Python and C#/.NET tools for engineering calculations and test data.",
+      "allowed_variants": [
+        "v2-software",
+        "v5-mechatronics-systems"
+      ]
+    },
+    {
+      "id": "asml",
+      "public_claim": "Represented NTS in a technology programme at ASML.",
+      "allowed_variants": [
+        "v7-semiconductor-equipment"
+      ]
+    },
+    {
+      "id": "cable",
+      "public_claim": "Led a team of engineers designing the tooling for a cable and hose assembly in an EUV machine: fixtures, forming tools and molds, up to the first bent cables.",
+      "allowed_variants": [
+        "v1-systems-rd",
+        "v2-software",
+        "v3-program-mgr",
+        "v4-mechanical-lead",
+        "v5-mechatronics-systems",
+        "v6-surface-treatment-materials",
+        "v7-semiconductor-equipment",
+        "v8-rd-innovation-manager",
+        "v9-medical-robotics-research",
+        "v10-robotics-hardware",
+        "v11-independent-consultant"
+      ]
+    },
+    {
+      "id": "optic",
+      "public_claim": "Worked out leaf springs for mounting optical reference marks in a measuring machine, with MATLAB calculations and finite element analysis in Siemens NX.",
+      "allowed_variants": [
+        "v1-systems-rd",
+        "v2-software",
+        "v4-mechanical-lead",
+        "v5-mechatronics-systems",
+        "v6-surface-treatment-materials",
+        "v7-semiconductor-equipment",
+        "v8-rd-innovation-manager",
+        "v9-medical-robotics-research",
+        "v10-robotics-hardware",
+        "v11-independent-consultant"
+      ]
+    },
+    {
+      "id": "shield",
+      "public_claim": "Took heat shields for an EUV wafer stage through thermal, flow and bolt calculations, design reviews and release for manufacturing.",
+      "allowed_variants": [
+        "v1-systems-rd",
+        "v3-program-mgr",
+        "v4-mechanical-lead",
+        "v6-surface-treatment-materials",
+        "v7-semiconductor-equipment",
+        "v9-medical-robotics-research",
+        "v11-independent-consultant"
+      ]
+    },
+    {
+      "id": "bellows",
+      "public_claim": "Compared bellows designs on stiffness and pressure drop, using ANSYS.",
+      "allowed_variants": [
+        "v1-systems-rd",
         "v4-mechanical-lead",
         "v5-mechatronics-systems",
         "v7-semiconductor-equipment",
@@ -48,23 +234,14 @@
       ]
     },
     {
-      "id": "vdl_nxopen_automation",
-      "public_claim": "Built Siemens NXOpen (C# and Python) CAD automation, engineering calculation pipelines, and initiated the VDL ETG Siemens NX engineering community.",
-      "allowed_variants": [
-        "v2-software",
-        "v4-mechanical-lead",
-        "v5-mechatronics-systems",
-        "v7-semiconductor-equipment",
-        "v11-independent-consultant"
-      ]
-    },
-    {
-      "id": "nts_epin_fatigue_2x",
-      "public_claim": "Resolved recurring fatigue failures in EXE:5000 Inconel 718 E-pin folded leaf springs (280 MPa crack initiation vs. 438 MPa peak FEA) by tracing failures to a ~6 um wire-EDM recast layer, championing Plasmatec plasma polishing and Bodycote Kolsterising/K33, and validating 2x fatigue life (~20%/~50% on strips); credited at ASML Technology Conference 2024.",
+      "id": "nx",
+      "public_claim": "Automated repeated CAD work in Siemens NX with C# and Python, and started the NX user group.",
       "allowed_variants": [
         "v1-systems-rd",
+        "v2-software",
+        "v3-program-mgr",
         "v4-mechanical-lead",
-        "v6-surface-treatment-materials",
+        "v5-mechatronics-systems",
         "v7-semiconductor-equipment",
         "v8-rd-innovation-manager",
         "v10-robotics-hardware",
@@ -72,185 +249,19 @@
       ]
     },
     {
-      "id": "nts_surface_treatment_team",
-      "public_claim": "Chaired the NTS Surface Treatment competence team, built a relational MS Access and SharePoint/PowerApps supplier database, and led multi-OEM process consulting across plasma polishing, Kolsterising, electropolishing, passivation, acid etching, ENP, and PVD.",
+      "id": "calc",
+      "public_claim": "Wrote the calculation scripts for leaf springs, heat shields and bellows in MATLAB, Maxima and ANSYS APDL.",
+      "allowed_variants": [
+        "v2-software"
+      ]
+    },
+    {
+      "id": "pneuact",
+      "public_claim": "Invented PneuAct, a 3D-printed stepper motor that runs on air and works inside MRI scanners. Published at IEEE ICRA and in IEEE RA-L, and featured on Hackaday.",
       "allowed_variants": [
         "v1-systems-rd",
         "v2-software",
         "v3-program-mgr",
-        "v4-mechanical-lead",
-        "v6-surface-treatment-materials",
-        "v7-semiconductor-equipment",
-        "v8-rd-innovation-manager"
-      ]
-    },
-    {
-      "id": "nts_supplier_benchmark",
-      "public_claim": "Screened 14+ European surface-treatment suppliers in two structured waves across voltage-controlled electropolishing, plasma polishing, Kolsterising, and PECM using a 6-coupon Inconel 718 benchmark to eliminate single-vendor dependency.",
-      "allowed_variants": [
-        "v3-program-mgr",
-        "v4-mechanical-lead",
-        "v6-surface-treatment-materials",
-        "v7-semiconductor-equipment"
-      ]
-    },
-    {
-      "id": "nts_kla_nickel_plating",
-      "public_claim": "Advised on high-phosphorus electroless nickel plating (MIL-C-26074E Class 4 Grade B, 12-15 um) for KLA Super Invar 32-5 optical components, specifying the 5-step pretreatment chain and a 15-plater European shortlist.",
-      "allowed_variants": [
-        "v1-systems-rd",
-        "v4-mechanical-lead",
-        "v6-surface-treatment-materials",
-        "v7-semiconductor-equipment",
-        "v11-independent-consultant"
-      ]
-    },
-    {
-      "id": "nts_tribobond_pvd",
-      "public_claim": "Triaged arcing and delamination defects on Ionbond Tribobond 55 PVD-coated EXE:5000 titanium lift pins, separating defect modes at fixture contacts, evaluating adhesion tests, and supporting ultrasonic Grade-2 cleaning and fixture mitigations.",
-      "allowed_variants": [
-        "v4-mechanical-lead",
-        "v6-surface-treatment-materials",
-        "v7-semiconductor-equipment"
-      ]
-    },
-    {
-      "id": "nts_ys500_recast",
-      "public_claim": "Authored a 12-strip controlled acid-etch EDM recast removal validation plan (10 um target, SEM/EDX, CMM, roughness, AMS2700 hydrogen-embrittlement controls) for YieldStar 500 Stavax (AISI 420) Z-stage flexures.",
-      "allowed_variants": [
-        "v4-mechanical-lead",
-        "v6-surface-treatment-materials",
-        "v7-semiconductor-equipment"
-      ]
-    },
-    {
-      "id": "nts_stl_business_case",
-      "public_claim": "Authored the in-house Surface Treatment Laboratory (STL) R&D business case, equipment architecture, and 6-week profit-pull roadmap for precision electrochemical and plasma surface finishing.",
-      "allowed_variants": [
-        "v1-systems-rd",
-        "v3-program-mgr",
-        "v6-surface-treatment-materials",
-        "v8-rd-innovation-manager"
-      ]
-    },
-    {
-      "id": "nts_qtool_family",
-      "public_claim": "Led and owned qualification-tooling workstreams (QTool Refurbishment, M90, NXT E-pin, EXE:5000 E-pin QTool, Universal Pressure Tooling proposal), connecting pressure decay, particle validation, electrical and mechanical checks, Golden Sample calibration, HMI behavior, and acceptance criteria.",
-      "allowed_variants": [
-        "v1-systems-rd",
-        "v2-software",
-        "v3-program-mgr",
-        "v4-mechanical-lead",
-        "v5-mechatronics-systems",
-        "v7-semiconductor-equipment",
-        "v10-robotics-hardware",
-        "v11-independent-consultant"
-      ]
-    },
-    {
-      "id": "nts_euv_modules",
-      "public_claim": "Delivered CAD, fluidics, and system release across ASML modules covering M90 glue tooling (FlexCap/EPX DP490), EXE:5000 cooling plates (TCU water flow testing), and EXE:5200 SCFS sensor assembly (design kickoff, 12NC governance, R1 release).",
-      "allowed_variants": [
-        "v1-systems-rd",
-        "v4-mechanical-lead",
-        "v5-mechatronics-systems",
-        "v7-semiconductor-equipment",
-        "v10-robotics-hardware",
-        "v11-independent-consultant"
-      ]
-    },
-    {
-      "id": "nts_safety_plc_emulator",
-      "public_claim": "Led mockup architecture and cross-team alignment for the Safety PLC Emulator hardware-in-the-loop workstream, including the May 2025 refactoring milestone to validate safety-critical motion-control logic without production hardware.",
-      "allowed_variants": [
-        "v1-systems-rd",
-        "v2-software",
-        "v5-mechatronics-systems",
-        "v7-semiconductor-equipment",
-        "v10-robotics-hardware",
-        "v11-independent-consultant"
-      ]
-    },
-    {
-      "id": "nts_rfi",
-      "public_claim": "Architected the NTS Research Funding Initiative (RFI), building a multi-criteria ranking framework and 634-triple RDF/OWL 2 semantic knowledge graph to screen ~40 EU and Dutch R&D opportunities (Chips JU, Horizon Europe, Eurostars, NXTGEN) and develop four consortium pilots (Hummink, RUG Cryo-Stage, NXTGEN MBD/PMI viewer, Fraunhofer FIP).",
-      "allowed_variants": [
-        "v1-systems-rd",
-        "v2-software",
-        "v3-program-mgr",
-        "v8-rd-innovation-manager",
-        "v11-independent-consultant"
-      ]
-    },
-    {
-      "id": "nts_tech_angels",
-      "public_claim": "Represented NTS inside ASML's Technology Angels program to map Reticle Management (ReMa) deliverables across NXT, NXE, and EXE platforms for cross-platform RFQ positioning.",
-      "allowed_variants": [
-        "v1-systems-rd",
-        "v3-program-mgr",
-        "v7-semiconductor-equipment",
-        "v8-rd-innovation-manager"
-      ]
-    },
-    {
-      "id": "nts_competence_building",
-      "public_claim": "Co-initiated the Mechanical Engineering competence cluster, co-founded the FEA/CAE team, initiated the Fluidics/Pneumatics team, chaired Surface Treatment, and served as elected deputy secretary of the NTS D&E Works Council.",
-      "allowed_variants": [
-        "v1-systems-rd",
-        "v3-program-mgr",
-        "v6-surface-treatment-materials",
-        "v8-rd-innovation-manager"
-      ]
-    },
-    {
-      "id": "nts_software_toolchain",
-      "public_claim": "Built Python, C#/.NET, MATLAB, and NXOpen engineering workflows, authored the VisualSVN-to-Git CI/CD migration business case (NTS adopted Azure DevOps Git), and contributed to INCOSE Sig-MBSE.",
-      "allowed_variants": [
-        "v2-software",
-        "v5-mechatronics-systems",
-        "v8-rd-innovation-manager",
-        "v11-independent-consultant"
-      ]
-    },
-    {
-      "id": "murab_consortium",
-      "public_claim": "Contributed to the EU Horizon 2020 MURAB consortium on MRI and ultrasound robotic assisted biopsy (EUR 4.34M budget), including KUKA collision safety and Elmer FEM tissue modeling.",
-      "allowed_variants": [
-        "v1-systems-rd",
-        "v3-program-mgr",
-        "v5-mechatronics-systems",
-        "v8-rd-innovation-manager",
-        "v9-medical-robotics-research",
-        "v10-robotics-hardware",
-        "v11-independent-consultant"
-      ]
-    },
-    {
-      "id": "pneuarmm_grant",
-      "public_claim": "Co-authored and delivered PneuARMM, a EUR 70K Pioneers in Healthcare innovation grant with University of Twente and MST Enschede for a patient-mounted pneumatic chest biopsy robot.",
-      "allowed_variants": [
-        "v1-systems-rd",
-        "v3-program-mgr",
-        "v8-rd-innovation-manager",
-        "v9-medical-robotics-research"
-      ]
-    },
-    {
-      "id": "panosurg_award",
-      "public_claim": "Contributed to PanoSurg, a EUR 50K Pioneers in Healthcare award with University of Twente and ZGT Hengelo on structure-from-motion surgical imaging.",
-      "allowed_variants": [
-        "v1-systems-rd",
-        "v3-program-mgr",
-        "v8-rd-innovation-manager",
-        "v9-medical-robotics-research"
-      ]
-    },
-    {
-      "id": "publications_patents",
-      "public_claim": "Invented PneuAct, a fully 3D-printed, non-magnetic 850 RPM MRI-compatible pneumatic stepper actuator (no metal, electronics, or lubrication); holds two robotics patents, published at IEEE ICRA and RA-L, featured on Hackaday, and led the UT Rapid Prototyping Lab while supervising 20+ students.",
-      "allowed_variants": [
-        "v1-systems-rd",
-        "v2-software",
         "v4-mechanical-lead",
         "v5-mechatronics-systems",
         "v6-surface-treatment-materials",
@@ -262,16 +273,138 @@
       ]
     },
     {
-      "id": "open_source_community",
-      "public_claim": "Top-3% Stack Overflow contributor (14k+ reputation) maintaining 170+ public GitHub repositories (490+ stars) spanning CAD/CAE automation, Python, C#/.NET, and open-source engineering tools.",
+      "id": "sense",
+      "public_claim": "Built the optical position sensing, the control and the test benches for these motors.",
       "allowed_variants": [
         "v2-software",
         "v5-mechatronics-systems",
+        "v9-medical-robotics-research",
+        "v10-robotics-hardware"
+      ]
+    },
+    {
+      "id": "murab",
+      "public_claim": "Co-wrote the winning proposal for MURAB, a Horizon 2020 project on robot-assisted breast biopsy, and served as its deputy coordinator and interim project manager.",
+      "allowed_variants": [
+        "v1-systems-rd",
+        "v3-program-mgr",
+        "v7-semiconductor-equipment",
+        "v8-rd-innovation-manager",
+        "v9-medical-robotics-research",
+        "v11-independent-consultant"
+      ]
+    },
+    {
+      "id": "murab_tech",
+      "public_claim": "Worked on collision safety for the MURAB robot arm and on finite element models of soft tissue.",
+      "allowed_variants": [
+        "v5-mechatronics-systems",
+        "v9-medical-robotics-research",
+        "v10-robotics-hardware"
+      ]
+    },
+    {
+      "id": "hospital",
+      "public_claim": "Helped win Pioneers in Healthcare funding for two projects with hospitals: PneuARMM, a robot arm for lung procedures (MST, Enschede), and PanoSurg, 3D views from bladder endoscopy (ZGT, Hengelo).",
+      "allowed_variants": [
+        "v1-systems-rd",
+        "v3-program-mgr",
+        "v5-mechatronics-systems",
+        "v8-rd-innovation-manager",
+        "v9-medical-robotics-research",
+        "v10-robotics-hardware",
+        "v11-independent-consultant"
+      ]
+    },
+    {
+      "id": "protolab",
+      "public_claim": "Set up and ran the rapid prototyping lab (3D printing, CNC milling, laser cutting) and supervised around twenty BSc and MSc students.",
+      "allowed_variants": [
+        "v1-systems-rd",
+        "v2-software",
+        "v3-program-mgr",
+        "v4-mechanical-lead",
+        "v6-surface-treatment-materials",
+        "v7-semiconductor-equipment",
+        "v8-rd-innovation-manager",
+        "v9-medical-robotics-research",
+        "v10-robotics-hardware",
+        "v11-independent-consultant"
+      ]
+    },
+    {
+      "id": "uni_code",
+      "public_claim": "Wrote parametric models of the motors in Python for FreeCAD, control loops in Simulink and tissue simulations in Elmer.",
+      "allowed_variants": [
+        "v2-software",
+        "v5-mechatronics-systems"
+      ]
+    },
+    {
+      "id": "friction",
+      "public_claim": "Studied the friction of 3D-printed surfaces, published in the Rapid Prototyping Journal.",
+      "allowed_variants": [
+        "v4-mechanical-lead",
+        "v6-surface-treatment-materials"
+      ]
+    },
+    {
+      "id": "tue",
+      "public_claim": "Developed McRobot further, a needle robot that sits on the patient, and designed an MRI-compatible force sensor.",
+      "allowed_variants": [
+        "v1-systems-rd",
+        "v2-software",
+        "v3-program-mgr",
+        "v4-mechanical-lead",
+        "v5-mechatronics-systems",
+        "v6-surface-treatment-materials",
+        "v7-semiconductor-equipment",
+        "v8-rd-innovation-manager",
+        "v9-medical-robotics-research",
+        "v10-robotics-hardware",
+        "v11-independent-consultant"
+      ]
+    },
+    {
+      "id": "msc",
+      "public_claim": "Co-invented McRobot, a needle robot for use in MRI and CT scanners, which led to a patent.",
+      "allowed_variants": [
+        "v1-systems-rd",
+        "v2-software",
+        "v3-program-mgr",
+        "v4-mechanical-lead",
+        "v5-mechatronics-systems",
+        "v6-surface-treatment-materials",
+        "v7-semiconductor-equipment",
+        "v8-rd-innovation-manager",
+        "v9-medical-robotics-research",
+        "v10-robotics-hardware",
+        "v11-independent-consultant"
+      ]
+    },
+    {
+      "id": "deble",
+      "public_claim": "Led a small team building a machine that 3D-printed with plaster.",
+      "allowed_variants": [
+        "v1-systems-rd",
+        "v2-software",
+        "v3-program-mgr",
+        "v4-mechanical-lead",
+        "v5-mechatronics-systems",
+        "v6-surface-treatment-materials",
+        "v7-semiconductor-equipment",
         "v8-rd-innovation-manager",
         "v9-medical-robotics-research",
         "v10-robotics-hardware",
         "v11-independent-consultant"
       ]
     }
+  ],
+  "publication_dois": [
+    "10.3990/1.9789036565547",
+    "10.1109/lra.2020.2974652",
+    "10.1108/rpj-06-2019-0171",
+    "10.1109/icra.2018.8462697",
+    "10.1109/icbme.2010.5705002"
   ]
 }

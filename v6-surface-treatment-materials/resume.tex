@@ -1,76 +1,74 @@
+% Generated from resume.adoc by tools/adoc_to_tex.py. Edit the .adoc file instead.
 \documentclass[10pt,a4paper]{article}
-\usepackage[margin=0.50in]{geometry}
+\usepackage[margin=0.7in]{geometry}
 \usepackage{enumitem}
 \usepackage{titlesec}
-\usepackage{hyperref}
 \usepackage{xcolor}
 \usepackage[T1]{fontenc}
 \usepackage{lmodern}
+\usepackage{microtype}
 \usepackage{tabularx}
+\usepackage{fancyhdr}
+\usepackage{hyperref}
 
 \definecolor{accent}{HTML}{123A63}
-\definecolor{muted}{HTML}{4A5D70}
-\hypersetup{colorlinks=true,urlcolor=accent,linkcolor=accent}
+\hypersetup{colorlinks=true,urlcolor=accent,linkcolor=accent,pdftitle={Foad S. Farimani, PhD},pdfauthor={Foad S. Farimani}}
 \titleformat{\section}{\large\bfseries\color{accent}}{}{0em}{}[\titlerule]
-\titlespacing*{\section}{0pt}{5pt}{3pt}
-\setlist[itemize]{nosep,left=0pt,label=\textbullet,topsep=1.5pt}
+\titlespacing*{\section}{0pt}{12pt}{5pt}
+\setlist[itemize]{nosep,itemsep=2pt,left=0pt,label=\textbullet,topsep=3pt}
 \pagestyle{empty}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\fancyfoot[C]{\footnotesize Foad S. Farimani, page \thepage}
 \setlength{\parindent}{0pt}
+\raggedbottom
+% Start a new page when fewer than #1 lines are left, so a job stays with its text.
+\newcommand{\keeplines}[1]{\par\ifdim\dimexpr\pagegoal-\pagetotal<#1\baselineskip\newpage\fi}
 
 \begin{document}
+
 \begin{center}
- {\LARGE\bfseries Foad S. Farimani, PhD} \\[2pt]
- {\small Surface Treatment Competence Chair\enspace$\mid$\enspace Fatigue Forensics, Coatings \& Precision Finishing} \\[2pt]
- {\footnotesize Apeldoorn, Netherlands\enspace$\mid$\enspace Dutch citizen\enspace$\mid$\enspace +31\,614685010\enspace$\mid$\enspace \href{mailto:f.s.farimani@gmail.com}{f.s.farimani@gmail.com}\enspace$\mid$\enspace \href{https://linkedin.com/in/fsfarimani}{LinkedIn}\enspace$\mid$\enspace \href{https://github.com/Foadsf}{GitHub}}
+ {\LARGE\bfseries Foad S. Farimani, PhD} \\[4pt]
+ {\small \textit{Surface treatment, materials and process engineer}} \\[3pt]
+ {\footnotesize Apeldoorn, Netherlands~$\mid$ Dutch citizen~$\mid$ +31 614685010~$\mid$ \href{mailto:f.s.farimani@gmail.com}{f.s.farimani@gmail.com}~$\mid$ \href{https://linkedin.com/in/fsfarimani}{LinkedIn}~$\mid$ \href{https://github.com/Foadsf}{GitHub}}
 \end{center}
-
-\section{Professional Summary}
-Surface engineering leader and PhD mechanical engineer who doubled High-NA EUV flexure fatigue life (ASML Technology Conference 2024), chaired the NTS Group Surface Treatment Competence, qualified 14+ European surface-finishing suppliers, resolved blocking ASML and KLA coating/plating escalations, and authored the in-house Surface Treatment Laboratory (STL) R\&D business case.
-
-\section{Selected Highlights}
+\section{Profile}
+I'm a mechanical engineer specialised in the surfaces of precision metal parts. At NTS I chaired the surface treatment competence and doubled the life of springs that kept breaking, by fixing what wire cutting does to the metal. I cover failure analysis, finishing processes and suppliers.
+\section{Experience}
+\textbf{System Lead Engineer}, NTS Development \& Engineering, Hengelo \hfill Mar 2022 to present \\
+{\small \textit{Supplier to ASML and other machine builders. Chair of the surface treatment competence.}}
 \begin{itemize}
- \item Doubled fatigue life (2x) on ASML EXE:5000 Inconel 718 folded leaf springs by tracing 280 MPa crack initiation to ~6 um wire-EDM recast and championing Plasmatec plasma polishing + Bodycote Kolsterising/K33 (ASML TC2024).
- \item Appointed Chair of NTS Surface Treatment Competence: screened 14+ European suppliers via controlled 6-coupon benchmarks, advised KLA (Super Invar 32-5 ENP) and ASML (Tribobond 55 PVD, YS500 Stavax recast), and authored the STL R\&D business case.
+ \item Traced early fatigue failures in nickel-alloy leaf springs to the recast layer that wire EDM leaves behind, using electron microscopy and metallography. I proposed plasma polishing and surface hardening, which doubled their life, and ASML's engineers credited me with the idea.
+ \item Chaired the surface treatment competence: compared European suppliers, set up a shared supplier database and advised project teams on polishing, plating and coatings.
+ \item Compared suppliers of electropolishing, plasma polishing, surface hardening and electrochemical machining by having them treat the same test pieces.
+ \item Advised on nickel plating of a low-expansion alloy, including the cleaning and activation steps before plating, and looked into defects in hard PVD coatings.
 \end{itemize}
-
-\section{Professional Experience}
-\textbf{Surface Treatment Competence Chair \& System Lead Engineer} \hfill NTS D\&E, Hengelo \\
-{\small\textit{Tier-1 supplier to ASML, KLA \& high-tech OEMs}} \hfill {\small Mar 2022--Present}
+\keeplines{5}\vspace{6pt}
+\textbf{Lead Mechanical Engineer}, VDL ETG Technology \& Development, Hengelo \hfill Jul 2020 to Feb 2022 \\
+{\small \textit{Supplier to ASML}}
 \begin{itemize}
- \item Resolved recurring fatigue failures in EXE:5000 Inconel 718 folded leaf springs (280 MPa crack initiation vs. 438 MPa peak FEA) by tracing failures to ~6 um EDM recast layer and validating 2x life via Plasmatec plasma polishing and Bodycote Kolsterising/K33; credited at ASML Technology Conference 2024.
- \item Chaired the NTS Surface Treatment competence, built a relational MS Access and SharePoint supplier database, and screened 14+ European shops across voltage-controlled EP, plasma polishing, Kolsterising, and PECM via 6-coupon benchmarks.
- \item Delivered multi-OEM process consulting: specified KLA Super Invar 32-5 high-P ENP pretreatment (MIL-C-26074E, 15-plater EU shortlist), triaged EXE:5000 Tribobond 55 PVD lift-pin defects, and authored a 12-strip 10 um acid-etch recast plan for YieldStar 500 Stavax flexures.
- \item Authored the in-house Surface Treatment Laboratory (STL) R\&D business case, equipment architecture, and 6-week profit-pull roadmap, and audited dry-EP vendor claims under technical proof gates.
+ \item Took heat shields for an EUV wafer stage through thermal, flow and bolt calculations, design reviews and release for manufacturing.
+ \item Worked out leaf springs for mounting optical reference marks in a measuring machine, with MATLAB calculations and finite element analysis in Siemens NX.
+ \item Led a team of engineers designing the tooling for a cable and hose assembly in an EUV machine: fixtures, forming tools and molds, up to the first bent cables.
 \end{itemize}
-
-\vspace{3pt}
-\textbf{Lead Mechanical Engineer} \hfill VDL ETG T\&D, Hengelo \\
-{\small\textit{Tier-1 ASML precision mechanics \& EUV tooling}} \hfill {\small Jul 2020--Feb 2022}
+\keeplines{5}\vspace{6pt}
+\textbf{Researcher}, University of Twente and TU Eindhoven \hfill 2012 to 2020 \\
+{\small \textit{Surgical robots. Deputy coordinator and interim project manager of MURAB (Horizon 2020).}}
 \begin{itemize}
- \item Developed micron-scale compliant leaf springs for YieldStar 500 optical fiducials (parametric MATLAB stiffness sweeps \& Siemens NX FEA) and matured NXE:3800 wafer-stage heat/defectivity shields through TPD/PMI release.
- \item Led multi-engineer EXE5000 cable-slab tooling workstreams across cleanroom fixtures, molds, and supplier DFM closure.
+ \item Invented PneuAct, a 3D-printed stepper motor that runs on air and works inside MRI scanners. Published at IEEE ICRA and in IEEE RA-L, and featured on Hackaday.
+ \item Studied the friction of 3D-printed surfaces, published in the Rapid Prototyping Journal.
 \end{itemize}
-
-\vspace{3pt}
-\textbf{PhD Researcher} \hfill University of Twente \\
-{\small\textit{Additive manufacturing tribology \& surgical robotics}} \hfill {\small 2016--2020}
-\begin{itemize}
- \item Published peer-reviewed research on frictional characteristics of FDM-manufactured surfaces (Rapid Prototyping Journal, 2020) and invented 3D-printed lubricant-free 850 RPM MRI pneumatic actuators (two patents, IEEE ICRA \& RA-L).
-\end{itemize}
-
 \section{Education}
-\textbf{PhD, Surgical Robotics}, University of Twente, Enschede \hfill 2016--2020 \\
-\textbf{MSc, Biomedical Engineering}, Amirkabir University of Technology, Tehran \hfill 2006--2009 \\
-\textbf{BSc, Mechanical Engineering}, Sharif University of Technology, Tehran \hfill 2000--2006
-
-\section{Technical Skills}
-{\small
-\begin{tabularx}{\textwidth}{@{}lX@{}}
- \textbf{Surface Processes:} & Plasma polishing, Kolsterising (K33), electropolishing, high-P ENP, PVD (Tribobond), acid etching, passivation, PECM, dry-EP \\
- \textbf{Metallurgy \& QA:} & Wire-EDM recast forensics, SEM/EDS, metallography, fatigue testing, hydrogen embrittlement, MIL-C-26074E, AMS2700, ASTM A380/A967 \\
- \textbf{Alloys \& Cleanroom:} & Inconel 718, Super Invar 32-5, Stavax (AISI 420), titanium alloys, stainless flexures, EUV cleanliness \& TPD/PMI \\
- \textbf{Tools \& Spoken:} & Siemens NX, ANSYS, Python, MATLAB, MS Access/PowerApps, \LaTeX{} | English (pro), Dutch (A2), Persian (native) \\
+\textbf{PhD, Surgical Robotics}, University of Twente, Enschede \hfill 2025 \\
+\textbf{MSc, Biomedical Engineering}, Amirkabir University of Technology, Tehran \hfill 2009 \\
+\textbf{BSc, Mechanical Engineering}, Sharif University of Technology, Tehran \hfill 2006
+\section{Skills}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}p{0.2\textwidth}>{\raggedright\arraybackslash}X@{}}
+ \textbf{Processes} & Plasma polishing, electropolishing, nickel plating, PVD coatings, acid etching, passivation, surface hardening, electrochemical machining \\[2pt]
+ \textbf{Materials} & Nickel alloys, low-expansion alloys, stainless and tool steels, titanium, fatigue, hydrogen embrittlement \\[2pt]
+ \textbf{Analysis} & SEM/EDS, metallography, roughness, fatigue tests, cleanliness, ASTM A380 and A967, AMS 2700 \\[2pt]
+ \textbf{Software} & Siemens NX, ANSYS, MATLAB, Python, MS Access \\[2pt]
+ \textbf{Languages} & English (professional), Dutch (A2), Persian (native) \\[2pt]
 \end{tabularx}
-}
 
 \end{document}

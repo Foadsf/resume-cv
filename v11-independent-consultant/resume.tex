@@ -1,77 +1,78 @@
+% Generated from resume.adoc by tools/adoc_to_tex.py. Edit the .adoc file instead.
 \documentclass[10pt,a4paper]{article}
-\usepackage[margin=0.50in]{geometry}
+\usepackage[margin=0.7in]{geometry}
 \usepackage{enumitem}
 \usepackage{titlesec}
-\usepackage{hyperref}
 \usepackage{xcolor}
 \usepackage[T1]{fontenc}
 \usepackage{lmodern}
+\usepackage{microtype}
 \usepackage{tabularx}
+\usepackage{fancyhdr}
+\usepackage{hyperref}
 
 \definecolor{accent}{HTML}{123A63}
-\definecolor{muted}{HTML}{4A5D70}
-\hypersetup{colorlinks=true,urlcolor=accent,linkcolor=accent}
+\hypersetup{colorlinks=true,urlcolor=accent,linkcolor=accent,pdftitle={Foad S. Farimani, PhD},pdfauthor={Foad S. Farimani}}
 \titleformat{\section}{\large\bfseries\color{accent}}{}{0em}{}[\titlerule]
-\titlespacing*{\section}{0pt}{5pt}{3pt}
-\setlist[itemize]{nosep,left=0pt,label=\textbullet,topsep=1.5pt}
+\titlespacing*{\section}{0pt}{12pt}{5pt}
+\setlist[itemize]{nosep,itemsep=2pt,left=0pt,label=\textbullet,topsep=3pt}
 \pagestyle{empty}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\fancyfoot[C]{\footnotesize Foad S. Farimani, page \thepage}
 \setlength{\parindent}{0pt}
+\raggedbottom
+% Start a new page when fewer than #1 lines are left, so a job stays with its text.
+\newcommand{\keeplines}[1]{\par\ifdim\dimexpr\pagegoal-\pagetotal<#1\baselineskip\newpage\fi}
 
 \begin{document}
+
 \begin{center}
- {\LARGE\bfseries Foad S. Farimani, PhD} \\[2pt]
- {\small Independent Systems \& Mechatronics Consultant (PhD)\enspace$\mid$\enspace Fixed-Scope Engineering \& EU R\&D} \\[2pt]
- {\footnotesize Apeldoorn, Netherlands\enspace$\mid$\enspace Dutch citizen\enspace$\mid$\enspace +31\,614685010\enspace$\mid$\enspace \href{mailto:f.s.farimani@gmail.com}{f.s.farimani@gmail.com}\enspace$\mid$\enspace \href{https://linkedin.com/in/fsfarimani}{LinkedIn}\enspace$\mid$\enspace \href{https://github.com/Foadsf}{GitHub}\enspace$\mid$\enspace\href{https://stackoverflow.com/users/4999991}{Stack Overflow}}
+ {\LARGE\bfseries Foad S. Farimani, PhD} \\[4pt]
+ {\small \textit{Independent mechanical and mechatronics engineer}} \\[3pt]
+ {\footnotesize Apeldoorn, Netherlands~$\mid$ Dutch citizen~$\mid$ +31 614685010~$\mid$ \href{mailto:f.s.farimani@gmail.com}{f.s.farimani@gmail.com}~$\mid$ \href{https://linkedin.com/in/fsfarimani}{LinkedIn}~$\mid$ \href{https://github.com/Foadsf}{GitHub}}
 \end{center}
-
-\section{Professional Summary}
-Independent PhD Systems \& Mechatronics Engineer delivering fixed-scope, milestone-driven engineering packages for semiconductor equipment, precision manufacturing, and medical-robotics organizations. Over 10 years of execution across ASML's Tier-1 supply chain (NTS D\&E, VDL ETG T\&D), KLA optical hardware, and University of Twente surgical robotics.
-
-\section{Fixed-Scope Engineering Packages}
+\section{Profile}
+I solve hard mechanical and mechatronic problems for companies that make precision machines or medical devices. I've worked on chip-making machines at VDL ETG and NTS since 2020, and on robots for MRI scanners before that. You get a fixed scope and a clear result, on site or remote, in the Netherlands and Europe.
+\section{What I can help with}
 \begin{itemize}
- \item Qualification Tooling (QTool) \& V\&V Architecture: translate TPS requirements into review-ready test-bench concepts, pressure-decay and particle-validation architectures, HMI/HIL interfaces, and Golden Sample acceptance bands.
- \item Precision Mechanics \& Root-Cause Failure Diagnostics: resolve fatigue, surface-integrity, stiffness, thermal, or flow risks in tolerance-sensitive hardware via calculation packages, FEA, and validated process fixes.
- \item Technical EU \& Dutch R\&D Grant Architecture: screen calls and build consortium work packages, technical narratives, and semantic roadmaps for Horizon Europe, Chips JU, Eurostars, NXTGEN, and MIT programs.
- \item Engineering Toolchain \& CAD/CAE Automation: deliver scripted Siemens NXOpen (C\#/Python) or FreeCAD workflows, Python/C\# validation tools, and open-source FEM pipelines.
+ \item Finding out why a part fails, and fixing it: fatigue, surface damage, stiffness, heat or flow.
+ \item Designing test equipment: requirements, concept, leak and particle tests, calibration and acceptance limits.
+ \item Automating engineering work in Siemens NX, FreeCAD, Python or C\#.
+ \item Finding research funding in the Netherlands and Europe, and writing the technical part of a proposal.
 \end{itemize}
-
-\section{Professional Experience}
-\textbf{System Lead Engineer \& Surface Treatment Competence Chair} \hfill NTS D\&E, Hengelo \\
-{\small\textit{Tier-1 supplier to ASML \& KLA}} \hfill {\small Mar 2022--Present}
+\section{Experience}
+\textbf{System Lead Engineer}, NTS Development \& Engineering, Hengelo \hfill Mar 2022 to present \\
+{\small \textit{Supplier to ASML and other machine builders. Chair of the surface treatment competence.}}
 \begin{itemize}
- \item Resolved EXE:5000 Inconel 718 flexure fatigue failures (2x life, ASML TC2024), screened 14+ European suppliers, and delivered KLA Super Invar 32-5 ENP and ASML Tribobond 55 PVD process consulting.
- \item Led qualification-tooling workstreams (NXT \& EXE:5000 QTools), EXE:5200 SCFS sensor assembly release coordination, and Safety PLC Emulator HIL mockup architecture.
- \item Architected NTS's Research Funding Initiative (~40 EU/Dutch calls, 634-triple RDF/OWL 2 KG, 4 consortium pilots) and authored the in-house STL R\&D business case.
+ \item Found out why a set of leaf springs kept breaking too early: wire cutting (EDM) leaves a thin damaged layer on the surface. Polishing it off and hardening the surface doubled their life, and ASML's engineers credited me with the idea.
+ \item Led work on the test equipment used to qualify modules, covering leak tests, particle tests, calibration and the operator interface.
+ \item Chaired the surface treatment competence: compared European suppliers, set up a shared supplier database and advised project teams on polishing, plating and coatings.
 \end{itemize}
-
-\vspace{3pt}
-\textbf{Lead Mechanical Engineer} \hfill VDL ETG T\&D, Hengelo \\
-{\small\textit{Tier-1 ASML precision opto-mechanics}} \hfill {\small Jul 2020--Feb 2022}
+\keeplines{5}\vspace{6pt}
+\textbf{Lead Mechanical Engineer}, VDL ETG Technology \& Development, Hengelo \hfill Jul 2020 to Feb 2022 \\
+{\small \textit{Supplier to ASML}}
 \begin{itemize}
- \item Led multi-engineer EXE5000 cable-slab tooling workstreams (E0127, E0086, E0079, E0273) through supplier DFM, machined hardware, and physical trial bends.
- \item Engineered YieldStar 500 compliant fiducial leaf springs (MATLAB, Siemens NX FEA), matured NXE:3800 heat shields through PDR/CDR/PIR/TPD release, and automated NX workflows via NXOpen.
+ \item Led a team of engineers designing the tooling for a cable and hose assembly in an EUV machine: fixtures, forming tools and molds, up to the first bent cables.
+ \item Automated repeated CAD work in Siemens NX with C\# and Python, and started the NX user group.
 \end{itemize}
-
-\vspace{3pt}
-\textbf{PhD Researcher} \hfill University of Twente \& TU Eindhoven \\
-{\small\textit{MRI-compatible surgical robotics}} \hfill {\small 2012--2020}
+\keeplines{5}\vspace{6pt}
+\textbf{Researcher}, University of Twente and TU Eindhoven \hfill 2012 to 2020 \\
+{\small \textit{Surgical robots. Deputy coordinator and interim project manager of MURAB (Horizon 2020).}}
 \begin{itemize}
- \item Invented PneuAct 850 RPM MRI-compatible pneumatic stepper actuators (two patents, IEEE ICRA/RA-L) and delivered in EU H2020 MURAB (EUR 4.34M), PneuARMM (EUR 70K), and PanoSurg (EUR 50K).
+ \item Invented PneuAct, a 3D-printed stepper motor that runs on air and works inside MRI scanners. Published at IEEE ICRA and in IEEE RA-L, and featured on Hackaday.
+ \item Co-wrote the winning proposal for MURAB, a Horizon 2020 project on robot-assisted breast biopsy, and served as its deputy coordinator and interim project manager.
 \end{itemize}
-
 \section{Education}
-\textbf{PhD, Surgical Robotics}, University of Twente, Enschede \hfill 2016--2020 \\
-\textbf{MSc, Biomedical Engineering}, Amirkabir University of Technology, Tehran \hfill 2006--2009 \\
-\textbf{BSc, Mechanical Engineering}, Sharif University of Technology, Tehran \hfill 2000--2006
-
-\section{Technical Skills}
-{\small
-\begin{tabularx}{\textwidth}{@{}lX@{}}
- \textbf{Systems \& V\&V:} & Requirements, TPS mapping, QTool architecture, PDR/CDR/PIR, TPD/PMI, HIL/Safety PLC validation, MBSE \\
- \textbf{Mechanics \& Surface:} & Siemens NX, SolidWorks, CATIA, FreeCAD, ANSYS, Elmer FEM, OpenFOAM, compliant flexures, surface integrity \\
- \textbf{Software \& Grants:} & Python, C\#/.NET, NXOpen, MATLAB, RDF/OWL/SPARQL, Git, \LaTeX{}, Horizon Europe / Chips JU / Eurostars / NXTGEN \\
- \textbf{Engagement \& Spoken:} & Fixed-scope milestone SOWs (Netherlands \& Europe, hybrid/remote) | English (pro), Dutch (A2), Persian (native) \\
+\textbf{PhD, Surgical Robotics}, University of Twente, Enschede \hfill 2025 \\
+\textbf{MSc, Biomedical Engineering}, Amirkabir University of Technology, Tehran \hfill 2009 \\
+\textbf{BSc, Mechanical Engineering}, Sharif University of Technology, Tehran \hfill 2006
+\section{Skills}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}p{0.2\textwidth}>{\raggedright\arraybackslash}X@{}}
+ \textbf{Systems} & Requirements, test equipment, design reviews (PDR, CDR), hardware-in-the-loop, MBSE \\[2pt]
+ \textbf{Mechanics} & Flexures, tooling, fatigue, surface treatment, thermal and flow calculations \\[2pt]
+ \textbf{Software} & Siemens NX, NXOpen, SolidWorks, FreeCAD, ANSYS, Elmer, OpenFOAM, MATLAB, Python, C\# \\[2pt]
+ \textbf{Languages} & English (professional), Dutch (A2), Persian (native) \\[2pt]
 \end{tabularx}
-}
 
 \end{document}

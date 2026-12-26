@@ -1,86 +1,75 @@
+% Generated from resume.adoc by tools/adoc_to_tex.py. Edit the .adoc file instead.
 \documentclass[10pt,a4paper]{article}
-
-\usepackage[margin=0.55in]{geometry}
+\usepackage[margin=0.7in]{geometry}
 \usepackage{enumitem}
 \usepackage{titlesec}
-\usepackage{hyperref}
 \usepackage{xcolor}
 \usepackage[T1]{fontenc}
 \usepackage{lmodern}
+\usepackage{microtype}
 \usepackage{tabularx}
+\usepackage{fancyhdr}
+\usepackage{hyperref}
 
-\definecolor{accent}{HTML}{1A5276}
-\hypersetup{colorlinks=true,urlcolor=accent,linkcolor=accent}
+\definecolor{accent}{HTML}{123A63}
+\hypersetup{colorlinks=true,urlcolor=accent,linkcolor=accent,pdftitle={Foad S. Farimani, PhD},pdfauthor={Foad S. Farimani}}
 \titleformat{\section}{\large\bfseries\color{accent}}{}{0em}{}[\titlerule]
-\titlespacing*{\section}{0pt}{6pt}{4pt}
-\setlist[itemize]{nosep,left=0pt,label=\textbullet,topsep=2pt}
+\titlespacing*{\section}{0pt}{12pt}{5pt}
+\setlist[itemize]{nosep,itemsep=2pt,left=0pt,label=\textbullet,topsep=3pt}
 \pagestyle{empty}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\fancyfoot[C]{\footnotesize Foad S. Farimani, page \thepage}
 \setlength{\parindent}{0pt}
+\raggedbottom
+% Start a new page when fewer than #1 lines are left, so a job stays with its text.
+\newcommand{\keeplines}[1]{\par\ifdim\dimexpr\pagegoal-\pagetotal<#1\baselineskip\newpage\fi}
 
 \begin{document}
 
 \begin{center}
-  {\LARGE\bfseries Foad S. Farimani, PhD} \\[3pt]
-  {\small Systems Engineer \& Architect\enspace$\cdot$\enspace Hardware Inventor\enspace$\cdot$\enspace Robotics \& Precision Manufacturing}
-  \\[3pt]
-  {\footnotesize
-    Apeldoorn, Netherlands\enspace$\mid$\enspace
-    Dutch citizen\enspace$\mid$\enspace
-    +31\,614685010\enspace$\mid$\enspace
-    \href{mailto:f.s.farimani@gmail.com}{f.s.farimani@gmail.com}\enspace$\mid$\enspace
-    \href{https://linkedin.com/in/fsfarimani}{LinkedIn}\enspace$\mid$\enspace
-    \href{https://github.com/Foadsf}{GitHub}\enspace$\mid$\enspace
-    \href{https://stackoverflow.com/users/4999991}{Stack Overflow}
-  }
+ {\LARGE\bfseries Foad S. Farimani, PhD} \\[4pt]
+ {\small \textit{Robotics hardware engineer}} \\[3pt]
+ {\footnotesize Apeldoorn, Netherlands~$\mid$ Dutch citizen~$\mid$ +31 614685010~$\mid$ \href{mailto:f.s.farimani@gmail.com}{f.s.farimani@gmail.com}~$\mid$ \href{https://linkedin.com/in/fsfarimani}{LinkedIn}~$\mid$ \href{https://github.com/Foadsf}{GitHub}}
 \end{center}
-
-\section{Summary}
-I'm a systems engineer and a lifelong inventor. I filed my first two robotics patents in Iran in my twenties, then designed a robot motor that runs on nothing but air, no metal, no electronics, fast enough to drive a surgical robot inside a live MRI scanner (IEEE ICRA, RA-L, picked up by Hackaday). I bring that blank-page-to-shipped instinct to the world's most demanding precision manufacturing: for ASML's machines I doubled the fatigue life of a critical flexure (credited at ASML's 2024 Technology Conference), chair the surface-treatment competence, and built a research-funding pipeline that opened EU and national R\&D programs for the company. I move fluently across CAD, CAE, CAM, and PLM, and I lead the teams that turn ideas into hardware.
-
+\section{Profile}
+I design and build robot hardware. For my PhD I invented a 3D-printed motor that runs on air, for robots inside MRI scanners. Since 2020 I've worked on precision parts, tooling and test equipment for chip-making machines, so I design hardware that can be made, tested and shipped.
 \section{Experience}
-
-\textbf{System Lead Engineer} \hfill NTS D\&E, Hengelo \\
-{\small\textit{Tier-1 ASML supplier, high-precision manufacturing systems}} \hfill {\small Mar 2022--Present}
+\textbf{System Lead Engineer}, NTS Development \& Engineering, Hengelo \hfill Mar 2022 to present \\
+{\small \textit{Supplier to ASML and other machine builders. Chair of the surface treatment competence.}}
 \begin{itemize}
-  \item Doubled the fatigue life of a critical Inconel 718 flexure by hunting a recurring failure down to its root cause in the metallurgy and killing it at the source; ASML credited the result at its 2024 Technology Conference.
-  \item Built NTS's Research Funding Initiative from nothing: a pipeline linking the company's engineering strengths to EU and Dutch R\&D money (Chips JU, Horizon Europe, ChipTech Twente), with ~40 opportunities screened.
-  \item Chair the Surface Treatment competence, standing up NTS's in-house precision-finishing capability and the supplier network behind it.
-  \item Run systems engineering and architecture on ASML module programs, from requirements and design reviews through release.
+ \item Led work on the test equipment used to qualify modules, covering leak tests, particle tests, calibration and the operator interface.
+ \item Led the design of a mock-up for testing safety PLC software without the real machine (hardware-in-the-loop).
+ \item Found out why a set of leaf springs kept breaking too early: wire cutting (EDM) leaves a thin damaged layer on the surface. Polishing it off and hardening the surface doubled their life, and ASML's engineers credited me with the idea.
+ \item Did the system engineering for a sensor assembly, from kick-off to its first release, and tested the water flow through cooling plates.
 \end{itemize}
-
-\vspace{4pt}
-\textbf{Lead Mechanical Engineer} \hfill VDL ETG T\&D \\
-{\small\textit{Precision mechanics, tooling, and ASML equipment development}} \hfill {\small Jul 2020--Feb 2022}
+\keeplines{5}\vspace{6pt}
+\textbf{Lead Mechanical Engineer}, VDL ETG Technology \& Development, Hengelo \hfill Jul 2020 to Feb 2022 \\
+{\small \textit{Supplier to ASML}}
 \begin{itemize}
-  \item Led a multi-engineer team that cracked the densest cable-and-hose routing problem in ASML's EXE5000, building the integration tooling end to end, from fixtures and molds to supplier and manufacturability sign-off.
-  \item Designed the precision leaf-spring mechanics behind YieldStar 500's optical fiducials, where microns of stiffness decide whether the metrology hits alignment.
-  \item Shaped the early VES force-decoupler bellows, the parts that keep a precision stage from shaking itself apart, balancing pressure, stiffness, and what suppliers could actually build.
+ \item Led a team of engineers designing the tooling for a cable and hose assembly in an EUV machine: fixtures, forming tools and molds, up to the first bent cables.
+ \item Worked out leaf springs for mounting optical reference marks in a measuring machine, with MATLAB calculations and finite element analysis in Siemens NX.
+ \item Compared bellows designs on stiffness and pressure drop, using ANSYS.
 \end{itemize}
-
-\vspace{4pt}
-\textbf{PhD Researcher, Surgical Robotics} \hfill University of Twente \\
-{\small\textit{MRI-compatible surgical robotics and pneumatic actuation}} \hfill {\small 2016--2020}
+\keeplines{5}\vspace{6pt}
+\textbf{Researcher}, University of Twente and TU Eindhoven \hfill 2012 to 2020 \\
+{\small \textit{Surgical robots. Deputy coordinator and interim project manager of MURAB (Horizon 2020).}}
 \begin{itemize}
-  \item Invented PneuAct: a 3D-printed pneumatic stepper motor with no metal and no electronics, running at 850 RPM safely inside an MRI scanner. Published at IEEE ICRA and RA-L; featured on Hackaday and U-Today.
-  \item Designed and prototyped patient-mounted surgical robots end to end: mechanism, actuation, sensing, and control.
-  \item Delivered research inside the EU's EUR 4.34M MURAB consortium (robotic MRI and ultrasound biopsy), plus the PneuARMM and PanoSurg grants.
+ \item Invented PneuAct, a 3D-printed stepper motor that runs on air and works inside MRI scanners. Published at IEEE ICRA and in IEEE RA-L, and featured on Hackaday.
+ \item Built the optical position sensing, the control and the test benches for these motors.
+ \item Helped win Pioneers in Healthcare funding for two projects with hospitals: PneuARMM, a robot arm for lung procedures (MST, Enschede), and PanoSurg, 3D views from bladder endoscopy (ZGT, Hengelo).
 \end{itemize}
-
 \section{Education}
-
-\textbf{PhD, Surgical Robotics}, University of Twente, Enschede \hfill 2016--2020 \\[2pt]
-\textbf{MSc, Biomedical Engineering}, Amirkabir University of Technology, Tehran \hfill 2006--2009 \\[2pt]
-\textbf{BSc, Mechanical Engineering}, Sharif University of Technology, Tehran \hfill 2000--2006
-
-\section{Technical Skills}
-{\small
-\begin{tabularx}{\textwidth}{@{}lX@{}}
-  \textbf{Systems engineering:} & Architecture, requirements, interfaces, MBSE, design reviews (PDR/CDR), V\&V, configuration and release \\
-  \textbf{Design \& PLM:} & CAD (Siemens NX, SolidWorks, CATIA), CAE/FEM (ANSYS/APDL), CAM, PLM/PDM \\
-  \textbf{Robotics \& hardware:} & Novel actuator and mechanism design, pneumatic actuation, compliant mechanisms, sensing, motion control, rapid prototyping, 3D printing \\
-  \textbf{Manufacturing:} & Design-for-manufacture, precision tooling, fixtures and molds, surface treatment, supplier and manufacturability closure \\
-  \textbf{Leadership:} & Team and competence leadership, R\&D funding strategy, stakeholder alignment \\
+\textbf{PhD, Surgical Robotics}, University of Twente, Enschede \hfill 2025 \\
+\textbf{MSc, Biomedical Engineering}, Amirkabir University of Technology, Tehran \hfill 2009 \\
+\textbf{BSc, Mechanical Engineering}, Sharif University of Technology, Tehran \hfill 2006
+\section{Skills}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}p{0.2\textwidth}>{\raggedright\arraybackslash}X@{}}
+ \textbf{Robots} & Motor and mechanism design, pneumatics, flexures, sensors, control \\[2pt]
+ \textbf{Making} & 3D printing, CNC milling, laser cutting, fixtures and molds, design for manufacturing, surface treatment \\[2pt]
+ \textbf{Testing} & Test benches, hardware-in-the-loop, leak and particle tests, calibration \\[2pt]
+ \textbf{Software} & Siemens NX, SolidWorks, CATIA, FreeCAD, ANSYS, MATLAB/Simulink, Python, C\# \\[2pt]
+ \textbf{Languages} & English (professional), Dutch (A2), Persian (native) \\[2pt]
 \end{tabularx}
-}
 
 \end{document}

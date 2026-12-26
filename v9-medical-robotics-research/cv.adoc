@@ -1,72 +1,84 @@
-= Foad S. Farimani, PhD - Surgical Robotics & Medical R&D CV
+= Foad S. Farimani, PhD
 :doctype: article
 :icons: font
 :nofooter:
 
-_Surgical Robotics & Medical Device R&D Lead (PhD) | Novel Actuators · Mechatronics · V&V_
+_Surgical robotics and medical device engineer_
 
-Apeldoorn, Netherlands | Dutch citizen | +31 614685010 | mailto:f.s.farimani@gmail.com[] | https://linkedin.com/in/fsfarimani[LinkedIn] | https://github.com/Foadsf[GitHub] | https://stackoverflow.com/users/4999991[Stack Overflow]
+Apeldoorn, Netherlands | Dutch citizen | +31 614685010 | mailto:f.s.farimani@gmail.com[] | https://linkedin.com/in/fsfarimani[LinkedIn] | https://github.com/Foadsf[GitHub]
 
-== Professional Profile
+== Profile
 
-Full-stack medical-robotics and precision-hardware engineer bridging academic invention (TU Eindhoven, University of Twente, Amirkabir University) with industrial Tier-1 design-for-manufacture, risk closure, and verification rigor from ASML's semiconductor supply chain. Proven across patient-mounted MRI robots, novel pneumatic actuation, clinical grants, and regulated safety-critical V&V.
+I build robots for use inside MRI scanners. I started with a needle robot in Tehran, continued at TU Eindhoven and invented the air-powered motors that drive them during my PhD at the University of Twente. Since 2020 I've worked on precision parts and test equipment for chip-making machines.
 
-== Selected Case Studies
+== Experience
 
-[cols="1,3",options="header"]
-|===
-| Case | Verified Contribution
-| PneuAct I-III & Optical MRI Sensing | Invented a new class of fully 3D-printed, electromagnetically stealth 850 RPM pneumatic stepper actuators (zero metal, electronics, or lubrication) plus MRI optical encoding; published at IEEE ICRA and RA-L and featured on Hackaday.
-| EU H2020 MURAB, PneuARMM & PanoSurg | Contributed KUKA collision safety and Elmer FEM tissue modeling to EU H2020 MURAB (EUR 4.34M); co-authored PneuARMM (EUR 70K with MST Enschede) patient-mounted chest biopsy robot and PanoSurg (EUR 50K with ZGT Hengelo).
-| TU/e & Amirkabir MRI Mechanisms | Designed biomimetic patient-mounted MRI/CT thorax robots and compliant force cells at TU Eindhoven; built tendon-actuated RCM needle-insertion robots at Amirkabir University (4 publications, 2 patents, 6+ students).
-| Industrial V&V & Precision Transfer | Scaled academic hardware skills into ASML Tier-1 production: Safety PLC HIL emulation, automated qualification tooling, micron-scale compliant leaf springs, and 2x flexure fatigue resolution (ASML TC2024).
-|===
+=== System Lead Engineer, NTS Development & Engineering, Hengelo
+_Supplier to ASML and other machine builders. Chair of the surface treatment competence._ | Mar 2022 to present
 
-== Professional Experience
+* Led work on the test equipment used to qualify modules, covering leak tests, particle tests, calibration and the operator interface.
+* Led the design of a mock-up for testing safety PLC software without the real machine (hardware-in-the-loop).
+* Found out why a set of leaf springs kept breaking too early: wire cutting (EDM) leaves a thin damaged layer on the surface. Polishing it off and hardening the surface doubled their life, and ASML's engineers credited me with the idea.
+* Started NTS's research funding programme: screened about 40 Dutch and European calls and developed project ideas with universities and companies.
 
-=== System Lead Engineer, NTS D&E, Hengelo
-_High-precision systems, V&V & HIL validation_ | Mar 2022--Present
+=== Lead Mechanical Engineer, VDL ETG Technology & Development, Hengelo
+_Supplier to ASML_ | Jul 2020 to Feb 2022
 
-* Led automated qualification-tooling workstreams (pressure decay, particle validation, Golden Sample calibration, HMI) and Safety PLC Emulator HIL mockup architecture.
-* Resolved Inconel 718 flexure fatigue failures (2x life, ASML TC2024), chaired the Surface Treatment competence, and architected NTS's EU/Dutch R&D funding engine (~40 opportunities, 4 consortium pilots).
+* Worked out leaf springs for mounting optical reference marks in a measuring machine, with MATLAB calculations and finite element analysis in Siemens NX.
+* Led a team of engineers designing the tooling for a cable and hose assembly in an EUV machine: fixtures, forming tools and molds, up to the first bent cables.
+* Took heat shields for an EUV wafer stage through thermal, flow and bolt calculations, design reviews and release for manufacturing.
 
-=== Lead Mechanical Engineer, VDL ETG T&D, Hengelo
-_Precision opto-mechanics & cleanroom tooling_ | Jul 2020--Feb 2022
+=== Researcher and PhD candidate, University of Twente, Enschede
+_Surgical robots. Deputy coordinator and interim project manager of MURAB (Horizon 2020)._ | 2014 to 2020
 
-* Engineered micron-scale compliant leaf springs (MATLAB, Siemens NX FEA), led multi-engineer EXE5000 cleanroom tooling through supplier DFM, and closed formal PDR/CDR/PIR and TPD/PMI releases.
+* Invented PneuAct, a 3D-printed stepper motor that runs on air and works inside MRI scanners. Published at IEEE ICRA and in IEEE RA-L, and featured on Hackaday.
+* Built the optical position sensing, the control and the test benches for these motors.
+* Co-wrote the winning proposal for MURAB, a Horizon 2020 project on robot-assisted breast biopsy, and served as its deputy coordinator and interim project manager.
+* Worked on collision safety for the MURAB robot arm and on finite element models of soft tissue.
+* Helped win Pioneers in Healthcare funding for two projects with hospitals: PneuARMM, a robot arm for lung procedures (MST, Enschede), and PanoSurg, 3D views from bladder endoscopy (ZGT, Hengelo).
+* Set up and ran the rapid prototyping lab (3D printing, CNC milling, laser cutting) and supervised around twenty BSc and MSc students.
 
-=== PhD Researcher, Surgical Robotics, University of Twente (SRL & RAM), Enschede
-_MRI-compatible robotics, clinical grants & prototyping lab_ | 2014--2020
+=== Researcher, TU Eindhoven
+_Control Systems Technology group_ | 2012 to 2014
 
-* Invented PneuAct I-III, fully 3D-printed, non-magnetic, lubricant-free 850 RPM MRI-compatible pneumatic stepper actuators with optical encoders (IEEE ICRA & RA-L, Hackaday); built FreeCAD Python parametric generators (MotoP) and disposable MIS designs (McRobot 4.1).
-* Contributed to EU Horizon 2020 MURAB (EUR 4.34M; KUKA preemptive collision safety & Elmer FEM mechanical tissue imaging), PneuARMM (EUR 70K, UT/MST), and PanoSurg (EUR 50K, UT/ZGT).
-* Purchased, commissioned, and taught the Rapid Prototyping Lab (Stratasys Fortus 250mc, StepCraft CNC, Fusion 360 CAM/Python G-code, Trotec laser) while supervising 15+ students.
+* Developed McRobot further, a needle robot that sits on the patient, and designed an MRI-compatible force sensor.
 
-=== Junior Researcher & MSc Research Assistant, TU Eindhoven (CST) & Amirkabir University
-_MRI/CT surgical mechanisms & biomechanics_ | 2006--2014
+=== Research assistant, Amirkabir University of Technology, Tehran
+_Biomedical engineering_ | 2006 to 2009
 
-* Designed biomimetic patient-mounted MRI/CT thorax robots, Simulink control loops, and MRI-compatible compliant force cells under Prof. Maarten Steinbuch at TU Eindhoven (2012--2014).
-* Designed, simulated, and prototyped tendon-actuated MRI/CT needle-insertion robots with RCM kinematics at Amirkabir University (2006--2009; 6+ students, 4 publications, 2 patents).
+* Co-invented McRobot, a needle robot for use in MRI and CT scanners, which led to a patent.
 
-== Technical Capabilities
+=== Team lead, Deble Co., Tehran
+_Alongside my bachelor's_ | 2004 to 2005
 
-[cols="1,4",frame=none,grid=none]
-|===
-|*Medical Robotics:* |MRI-compatible actuation (PneuAct 850 RPM), patient-mounted mechanisms, RCM kinematics, tendon drives, tissue force rigs
-|*Clinical & V&V:* |Safety-critical HIL emulation, qualification tooling, dFMEA, design reviews (PDR/CDR/PIR), clinical hospital co-development
-|*Prototyping & CAE:* |Stratasys FDM, CNC/CAM/G-code, Siemens NX, SolidWorks, CATIA, FreeCAD, ANSYS, Elmer FEM, MATLAB/Simulink
-|*Code & Spoken:* |Python, C#/.NET, C/C++, Git, LaTeX, EU/NL clinical grants; English (pro), Dutch (A2), Persian (native)
-|===
+* Led a small team building a machine that 3D-printed with plaster.
 
 == Education
 
-* PhD, Surgical Robotics, University of Twente, Enschede, Netherlands (2016--2020)
-* MSc, Biomedical Engineering, Amirkabir University of Technology, Tehran, Iran (2006--2009)
-* BSc, Mechanical Engineering, Sharif University of Technology, Tehran, Iran (2000--2006)
+*PhD, Surgical Robotics*, University of Twente, Enschede | 2025 +
+*MSc, Biomedical Engineering*, Amirkabir University of Technology, Tehran | 2009 +
+*BSc, Mechanical Engineering*, Sharif University of Technology, Tehran | 2006
 
-== Selected Patents, Grants & Publications
+== Publications
 
-* Patent: "MRI-Compatible Surgery Assistant Robot" (IR 66064)
-* Patent: "Drugs Injection Smart Robot" (IR 100300872)
-* Grants & Consortia: EU Horizon 2020 MURAB (EUR 4.34M), PneuARMM Pioneers in Healthcare (EUR 70K, UT/MST), PanoSurg Pioneers in Healthcare (EUR 50K, UT/ZGT).
-* Publications: Peer-reviewed articles in IEEE RA-L, IEEE ICRA, and Rapid Prototyping Journal on PneuAct MRI-compatible pneumatic actuation and additive-manufacturing surface friction.
+* _Magnetic Resonance Compatible Pneumatic Actuators for Surgical Robotics_. PhD thesis, University of Twente, 2025. https://doi.org/10.3990/1.9789036565547[doi:10.3990/1.9789036565547]
+* _PneuAct-II: Hybrid Manufactured Electromagnetically Stealth Pneumatic Stepper Actuator_. IEEE Robotics and Automation Letters, 2020. https://doi.org/10.1109/lra.2020.2974652[doi:10.1109/lra.2020.2974652]
+* _Frictional characteristics of Fusion Deposition Modeling (FDM) manufactured surfaces_. Rapid Prototyping Journal, 2020. https://doi.org/10.1108/rpj-06-2019-0171[doi:10.1108/rpj-06-2019-0171]
+* _Introducing PneuAct: Parametrically-Designed MRI-Compatible Pneumatic Stepper Actuator_. IEEE ICRA, 2018. https://doi.org/10.1109/icra.2018.8462697[doi:10.1109/icra.2018.8462697]
+* _Primary design of MRI compatible needle for the purpose of soft tissue insertion_. ICBME, 2010. https://doi.org/10.1109/icbme.2010.5705002[doi:10.1109/icbme.2010.5705002]
+
+== Patents
+
+* _MRI Compatible Surgery Assistant Robot_. Iran, 2009. With M. Rostami, S. Hajizadeh Farkoush and A. Salimi.
+* _Radio Drug Injection Robot_. Iran, 2011. Co-inventor, with M. H. Salimi.
+
+== Skills
+
+[cols="1,4",frame=none,grid=none]
+|===
+|*Medical robots* |MRI-compatible motors and sensors, patient-mounted robots, needle placement, tendon drives, work with hospitals
+|*Prototyping* |3D printing (FDM), CNC milling, laser cutting, test benches
+|*Validation* |Test equipment, hardware-in-the-loop, safety PLCs, risk analysis (FMEA), design reviews
+|*Software* |SolidWorks, Siemens NX, FreeCAD, ANSYS, Elmer, MATLAB/Simulink, Python, C#
+|*Languages* |English (professional), Dutch (A2), Persian (native)
+|===

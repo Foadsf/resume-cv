@@ -1,67 +1,85 @@
-= Foad S. Farimani, PhD - R&D & Innovation Strategy Lead CV
+= Foad S. Farimani, PhD
 :doctype: article
 :icons: font
 :nofooter:
 
-_R&D Strategy & Innovation Lead (PhD) | EU/Dutch Grants, Competence Building & Deep-Tech_
+_R&D and innovation manager_
 
 Apeldoorn, Netherlands | Dutch citizen | +31 614685010 | mailto:f.s.farimani@gmail.com[] | https://linkedin.com/in/fsfarimani[LinkedIn] | https://github.com/Foadsf[GitHub]
 
-== Professional Profile
+== Profile
 
-Deep-tech R&D leader who operates with equal fluency in engineering labs, EU/Dutch funding ecosystems, and executive boardrooms. Built new technical competences from scratch, turned recurring production failures into strategic R&D roadmaps, and architected semantic intelligence systems to screen and capture non-dilutive innovation funding.
+I'm an engineer with a PhD who gets new things started. At NTS I started the research funding programme, chaired the surface treatment competence and co-founded three more. At the University of Twente I co-wrote a Horizon 2020 project on medical robots and was its deputy coordinator and interim project manager.
 
-== Selected Case Studies
+== Experience
 
-[cols="1,3",options="header"]
-|===
-| Case | Verified Contribution
-| NTS Research Funding Initiative (RFI) | Authored the founding Nov 2024 business case shifting from reactive build-to-print to proactive R&D partner; built v1-v5 ranking framework and 634-triple RDF/OWL KG filtering ~40 leads across Chips JU, Horizon Europe, Eurostars, and NXTGEN into 4 pilots.
-| Four Flagship Consortium Pilots | Structured industrialization and consortium routes with Hummink (French CIR + EU), University of Groningen (CryoLeap e-beam cryo-stage), NXTGEN SI06 (open-source STEP AP242/QIF MBD/PMI viewer), and Fraunhofer FIP (UT).
-| Surface Treatment Competence & STL | Turned the ASML TC2024 2x flexure fatigue breakthrough into an NTS-wide competence (supplier DB, 14+ EU shops, KLA & ASML consulting) and authored the in-house STL R&D lab business case and 6-week profit-pull roadmap.
-| Academic Grant & IP Track Record | Contributed to EU Horizon 2020 MURAB (EUR 4.34M), co-authored PneuARMM (EUR 70K, UT/MST), contributed to PanoSurg (EUR 50K, UT/ZGT), earned two robotics patents, and supervised 20+ students.
-|===
+=== System Lead Engineer, NTS Development & Engineering, Hengelo
+_Supplier to ASML and other machine builders. Chair of the surface treatment competence._ | Mar 2022 to present
 
-== Professional Experience
+* Started NTS's research funding programme: screened about 40 Dutch and European calls and developed project ideas with universities and companies.
+* Chaired the surface treatment competence: compared European suppliers, set up a shared supplier database and advised project teams on polishing, plating and coatings.
+* Wrote the business case and equipment plan for an in-house surface treatment lab.
+* Co-founded the company's mechanical engineering, simulation and fluidics competences.
+* Found out why a set of leaf springs kept breaking too early: wire cutting (EDM) leaves a thin damaged layer on the surface. Polishing it off and hardening the surface doubled their life, and ASML's engineers credited me with the idea.
+* Made the case for moving from SVN to Git. NTS moved to Git on Azure DevOps.
+* Served as elected deputy secretary of the works council.
 
-=== RFI Architect, Competence Chair & System Lead Engineer, NTS D&E, Hengelo
-_Tier-1 high-tech manufacturing & R&D_ | Mar 2022--Present
+=== Lead Mechanical Engineer, VDL ETG Technology & Development, Hengelo
+_Supplier to ASML_ | Jul 2020 to Feb 2022
 
-* Authored the founding RFI business case and built a multi-criteria ranking framework plus 634-triple RDF/OWL 2 semantic knowledge graph screening ~40 EU/NL R&D leads (Chips JU, Horizon Europe, Eurostars, ChipTech Twente, Brainport Industries).
-* Developed four flagship consortium pilots: Hummink HPCaP (French CIR + EU), RUG CryoLeap cryo-vacuum stage, NXTGEN SI06 open-source STEP AP242/QIF MBD/PMI viewer, and Fraunhofer FIP (UT) R&D themes.
-* Appointed Chair of Surface Treatment Competence; authored the STL R&D business case, CapEx/OpEx model, and 6-week profit-pull roadmap; delivered ASML TC2024 2x flexure fatigue breakthrough and KLA/ASML consulting.
-* Represented NTS in ASML Technology Angels; co-initiated Mechanical Cluster, FEA/CAE, and Fluidics teams; active in INCOSE Sig-MBSE; elected deputy secretary of NTS D&E Works Council.
+* Led a team of engineers designing the tooling for a cable and hose assembly in an EUV machine: fixtures, forming tools and molds, up to the first bent cables.
+* Worked out leaf springs for mounting optical reference marks in a measuring machine, with MATLAB calculations and finite element analysis in Siemens NX.
+* Automated repeated CAD work in Siemens NX with C# and Python, and started the NX user group.
 
-=== Lead Mechanical Engineer, VDL ETG T&D, Hengelo
-_Tier-1 ASML EUV & precision engineering_ | Jul 2020--Feb 2022
+=== Researcher and PhD candidate, University of Twente, Enschede
+_Surgical robots. Deputy coordinator and interim project manager of MURAB (Horizon 2020)._ | 2014 to 2020
 
-* Led multi-engineer EXE5000 cable-slab tooling workstreams and delivered YieldStar 500 compliant flexures and NXE:3800 thermal/TPD release; initiated the VDL ETG Siemens NX engineering community.
+* Co-wrote the winning proposal for MURAB, a Horizon 2020 project on robot-assisted breast biopsy, and served as its deputy coordinator and interim project manager.
+* Helped win Pioneers in Healthcare funding for two projects with hospitals: PneuARMM, a robot arm for lung procedures (MST, Enschede), and PanoSurg, 3D views from bladder endoscopy (ZGT, Hengelo).
+* Invented PneuAct, a 3D-printed stepper motor that runs on air and works inside MRI scanners. Published at IEEE ICRA and in IEEE RA-L, and featured on Hackaday.
+* Set up and ran the rapid prototyping lab (3D printing, CNC milling, laser cutting) and supervised around twenty BSc and MSc students.
 
-=== PhD & Robotics Researcher, University of Twente & TU Eindhoven
-_EU & clinical surgical robotics R&D_ | 2012--2020
+=== Researcher, TU Eindhoven
+_Control Systems Technology group_ | 2012 to 2014
 
-* Delivered technical work packages in EU Horizon 2020 MURAB (EUR 4.34M), PneuARMM (EUR 70K with MST Enschede), and PanoSurg (EUR 50K with ZGT Hengelo).
-* Invented PneuAct 850 RPM MRI-compatible actuators (two patents, IEEE ICRA/RA-L), commissioned the SRL Rapid Prototyping Lab, and supervised 20+ students.
+* Developed McRobot further, a needle robot that sits on the patient, and designed an MRI-compatible force sensor.
 
-== Technical Capabilities
+=== Research assistant, Amirkabir University of Technology, Tehran
+_Biomedical engineering_ | 2006 to 2009
 
-[cols="1,4",frame=none,grid=none]
-|===
-|*R&D Funding:* |Horizon Europe, Chips JU, Eurostars, NXTGEN Hightech, WBSO, EFRO/Oost NL, French CIR, Pioneers in Healthcare
-|*Strategy & Org:* |Consortium building, CapEx/OpEx business cases, technology roadmapping, competence clustering, Works Council governance
-|*Semantic & MBSE:* |RDF/OWL 2, SKOS, SPARQL, INCOSE MBSE, STEP AP242/QIF digital thread, Python, C#/.NET, Git
-|*Domain & Spoken:* |Semiconductor lithography, surface engineering, medical robotics; English (pro), Dutch (A2), Persian (native)
-|===
+* Co-invented McRobot, a needle robot for use in MRI and CT scanners, which led to a patent.
+
+=== Team lead, Deble Co., Tehran
+_Alongside my bachelor's_ | 2004 to 2005
+
+* Led a small team building a machine that 3D-printed with plaster.
 
 == Education
 
-* PhD, Surgical Robotics, University of Twente, Enschede, Netherlands (2016--2020)
-* MSc, Biomedical Engineering, Amirkabir University of Technology, Tehran, Iran (2006--2009)
-* BSc, Mechanical Engineering, Sharif University of Technology, Tehran, Iran (2000--2006)
+*PhD, Surgical Robotics*, University of Twente, Enschede | 2025 +
+*MSc, Biomedical Engineering*, Amirkabir University of Technology, Tehran | 2009 +
+*BSc, Mechanical Engineering*, Sharif University of Technology, Tehran | 2006
 
-== Selected Patents, Grants & Publications
+== Publications
 
-* Patent: "MRI-Compatible Surgery Assistant Robot" (IR 66064)
-* Patent: "Drugs Injection Smart Robot" (IR 100300872)
-* Grants & Consortia: EU Horizon 2020 MURAB (EUR 4.34M), PneuARMM Pioneers in Healthcare (EUR 70K, UT/MST), PanoSurg Pioneers in Healthcare (EUR 50K, UT/ZGT).
-* Publications: Peer-reviewed articles in IEEE RA-L, IEEE ICRA, and Rapid Prototyping Journal on PneuAct MRI-compatible pneumatic actuation and additive-manufacturing surface friction.
+* _Magnetic Resonance Compatible Pneumatic Actuators for Surgical Robotics_. PhD thesis, University of Twente, 2025. https://doi.org/10.3990/1.9789036565547[doi:10.3990/1.9789036565547]
+* _PneuAct-II: Hybrid Manufactured Electromagnetically Stealth Pneumatic Stepper Actuator_. IEEE Robotics and Automation Letters, 2020. https://doi.org/10.1109/lra.2020.2974652[doi:10.1109/lra.2020.2974652]
+* _Frictional characteristics of Fusion Deposition Modeling (FDM) manufactured surfaces_. Rapid Prototyping Journal, 2020. https://doi.org/10.1108/rpj-06-2019-0171[doi:10.1108/rpj-06-2019-0171]
+* _Introducing PneuAct: Parametrically-Designed MRI-Compatible Pneumatic Stepper Actuator_. IEEE ICRA, 2018. https://doi.org/10.1109/icra.2018.8462697[doi:10.1109/icra.2018.8462697]
+* _Primary design of MRI compatible needle for the purpose of soft tissue insertion_. ICBME, 2010. https://doi.org/10.1109/icbme.2010.5705002[doi:10.1109/icbme.2010.5705002]
+
+== Patents
+
+* _MRI Compatible Surgery Assistant Robot_. Iran, 2009. With M. Rostami, S. Hajizadeh Farkoush and A. Salimi.
+* _Radio Drug Injection Robot_. Iran, 2011. Co-inventor, with M. H. Salimi.
+
+== Skills
+
+[cols="1,4",frame=none,grid=none]
+|===
+|*Funding* |Horizon Europe, Chips JU, Eurostars, NXTGEN Hightech, WBSO, regional funds, Pioneers in Healthcare
+|*R&D* |Project proposals, consortium building, roadmaps, business cases, starting and chairing competences
+|*Fields* |Chip-making machines, surface treatment, medical robotics, additive manufacturing
+|*Software* |Python, C#, RDF/OWL, Siemens NX, Git
+|*Languages* |English (professional), Dutch (A2), Persian (native)
+|===

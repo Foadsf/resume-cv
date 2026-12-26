@@ -1,68 +1,86 @@
-= Foad S. Farimani, PhD - Semiconductor Equipment & Supplier Technical Lead CV
+= Foad S. Farimani, PhD
 :doctype: article
 :icons: font
 :nofooter:
 
-_Semiconductor Equipment Lead | ASML DUV, EUV & High-NA Platforms · KLA · Full PGP_
+_Semiconductor equipment engineer_
 
 Apeldoorn, Netherlands | Dutch citizen | +31 614685010 | mailto:f.s.farimani@gmail.com[] | https://linkedin.com/in/fsfarimani[LinkedIn] | https://github.com/Foadsf[GitHub]
 
-== Professional Profile
+== Profile
 
-Senior semiconductor equipment engineer combining dual Tier-1 supply-chain execution (VDL ETG T&D and NTS D&E) with direct embedded ASML collaboration (Technology Angels). Proven across DUV, EUV, High-NA EUV, and optical metrology: from mechanical tooling, compliant flexures, and thermal shielding to automated qualification tooling, HIL emulation, and surface-integrity breakthroughs.
+I've worked on DUV, EUV and High-NA EUV lithography and metrology equipment since 2020, at two ASML suppliers: VDL ETG and NTS. I've led tooling, test equipment and mechanical design from requirements to release, and I know the product generation process from the inside.
 
-== Selected Case Studies
+== Experience
 
-[cols="1,3",options="header"]
-|===
-| Case | Verified Contribution
-| ASML EXE:5000 High-NA Flagships | Doubled Inconel 718 E-pin flexure fatigue life (ASML TC2024), led multi-engineer Cable Slab tooling (E0127/E0086/E0079/E0273) to physical bends, triaged Tribobond 55 PVD lift-pin PER, built E-pin QTool criteria, and evaluated VES bellows & Cooling Plates.
-| ASML EXE:5200 & TWINSCAN NXT | Owned EXE:5200 SCFS (SMLM) sensor assembly system engineering (kickoff, 12NC, R1 release); led NXT E-pin QTool STS (pressure decay, particle validation, DAQ/HMI) and QTool Refurbishment.
-| ASML NXE:3800 & YieldStar 500 | Matured NXE:3800 source heat & defectivity shields (wxMaxima, RCW/LCW, bolts, PDR/CDR/PIR, TPD/PMI); delivered YieldStar 500 compliant fiducial leaf springs (VDL) and Stavax EDM recast validation plan (NTS).
-| KLA & ASML Technology Angels | Delivered KLA Super Invar 32-5 high-P ENP pretreatment spec & 15-plater shortlist; embedded inside ASML Technology Angels mapping ReMa deliverables across NXT, NXE, and EXE for RFQ positioning.
-|===
+=== System Lead Engineer, NTS Development & Engineering, Hengelo
+_Supplier to ASML and other machine builders. Chair of the surface treatment competence._ | Mar 2022 to present
 
-== Professional Experience
+* Found out why a set of leaf springs kept breaking too early: wire cutting (EDM) leaves a thin damaged layer on the surface. Polishing it off and hardening the surface doubled their life, and ASML's engineers credited me with the idea.
+* Led work on the test equipment used to qualify modules, covering leak tests, particle tests, calibration and the operator interface.
+* Did the system engineering for a sensor assembly, from kick-off to its first release, and tested the water flow through cooling plates.
+* Chaired the surface treatment competence: compared European suppliers, set up a shared supplier database and advised project teams on polishing, plating and coatings.
+* Advised on nickel plating of a low-expansion alloy, including the cleaning and activation steps before plating, and looked into defects in hard PVD coatings.
+* Led the design of a mock-up for testing safety PLC software without the real machine (hardware-in-the-loop).
+* Represented NTS in a technology programme at ASML.
 
-=== System Lead Engineer & Surface Treatment Competence Chair, NTS D&E, Hengelo
-_Tier-1 supplier to ASML & KLA_ | Mar 2022--Present
+=== Lead Mechanical Engineer, VDL ETG Technology & Development, Hengelo
+_Supplier to ASML_ | Jul 2020 to Feb 2022
 
-* Resolved EXE:5000 Inconel 718 folded leaf-spring fatigue failures (280 MPa crack initiation vs. 438 MPa peak FEA) via ~6 um EDM recast diagnosis, Plasmatec plasma polishing, and Bodycote K33, validating 2x life (ASML Technology Conference 2024).
-* Chaired the Surface Treatment competence: screened 14+ European suppliers, delivered KLA Super Invar 32-5 high-P ENP pretreatment advice (MIL-C-26074E), triaged EXE:5000 Tribobond 55 PVD defects, and authored the YieldStar 500 Stavax 10 um recast validation plan.
-* Led qualification-tooling delivery (QTool Refurbishment, M90, NXT E-pin, EXE:5000 E-pin QTool) and hardware release across M90 Glue Tool, EXE:5000 Cooling Plates, EXE:5200 SCFS sensor assembly, and Safety PLC Emulator HIL.
-* Embedded inside ASML Technology Angels (Oct-Nov 2024) mapping ReMa deliverables across NXT, NXE, and EXE platforms; architected NTS's RFI funding strategy and STL business case.
+* Led a team of engineers designing the tooling for a cable and hose assembly in an EUV machine: fixtures, forming tools and molds, up to the first bent cables.
+* Took heat shields for an EUV wafer stage through thermal, flow and bolt calculations, design reviews and release for manufacturing.
+* Worked out leaf springs for mounting optical reference marks in a measuring machine, with MATLAB calculations and finite element analysis in Siemens NX.
+* Compared bellows designs on stiffness and pressure drop, using ANSYS.
+* Automated repeated CAD work in Siemens NX with C# and Python, and started the NX user group.
 
-=== Lead Mechanical Engineer, VDL ETG T&D, Hengelo
-_Tier-1 ASML EUV & metrology supplier_ | Jul 2020--Feb 2022
+=== Researcher and PhD candidate, University of Twente, Enschede
+_Surgical robots. Deputy coordinator and interim project manager of MURAB (Horizon 2020)._ | 2014 to 2020
 
-* Led multi-engineer EXE5000 cable-slab integration tooling workstreams (E0127, E0086, E0079, E0273) from CAD decomposition through supplier DFM, machined molds, and validated first formed cable bends.
-* Engineered YieldStar 500 Z-direction compliant leaf springs (MATLAB, Maxima, Siemens NX FEA, Concept 4 CAD) and early ATCM/VES force-decoupler concepts (COMVAT data, ANSYS/APDL).
-* Matured NXE:3800 source heat shields and defectivity shields through wxMaxima thermal analysis, RCW/LCW flow, bolt calculations, PDR/CDR/PIR, 12NC/BOM cleanup, and TPD/PMI release.
+* Invented PneuAct, a 3D-printed stepper motor that runs on air and works inside MRI scanners. Published at IEEE ICRA and in IEEE RA-L, and featured on Hackaday.
+* Co-wrote the winning proposal for MURAB, a Horizon 2020 project on robot-assisted breast biopsy, and served as its deputy coordinator and interim project manager.
+* Set up and ran the rapid prototyping lab (3D printing, CNC milling, laser cutting) and supervised around twenty BSc and MSc students.
 
-=== PhD Researcher, University of Twente & TU Eindhoven
-_Precision MRI-compatible robotics_ | 2012--2020
+=== Researcher, TU Eindhoven
+_Control Systems Technology group_ | 2012 to 2014
 
-* Invented PneuAct 850 RPM non-magnetic pneumatic stepper actuators (two patents, IEEE ICRA & RA-L) and contributed to EU Horizon 2020 MURAB (EUR 4.34M).
+* Developed McRobot further, a needle robot that sits on the patient, and designed an MRI-compatible force sensor.
 
-== Technical Capabilities
+=== Research assistant, Amirkabir University of Technology, Tehran
+_Biomedical engineering_ | 2006 to 2009
 
-[cols="1,4",frame=none,grid=none]
-|===
-|*Semiconductor OEM:* |ASML TWINSCAN NXT, NXE:3800, EXE:5000, EXE:5200, YieldStar 500, KLA; ReMa, SCFS, WSHS, E-pin, Cable Slab
-|*ASML PGP & Release:* |PRS, SPS, STS, TPS, TAR, PDR, CDR, PIR, ADR, PER, TPD/PMI, 12NC/BOM, Teamcenter TC11, Golden Sample, QTools
-|*Engineering Depth:* |Compliant flexures, surface integrity (EP/plasma/K33/ENP/PVD), thermal/RCW/LCW, HIL Safety PLC, cleanroom tooling
-|*Tools & Spoken:* |Siemens NX, NXOpen (C#/Python), ANSYS/APDL, MATLAB, wxMaxima, Python, Git; English (pro), Dutch (A2), Persian (native)
-|===
+* Co-invented McRobot, a needle robot for use in MRI and CT scanners, which led to a patent.
+
+=== Team lead, Deble Co., Tehran
+_Alongside my bachelor's_ | 2004 to 2005
+
+* Led a small team building a machine that 3D-printed with plaster.
 
 == Education
 
-* PhD, Surgical Robotics, University of Twente, Enschede, Netherlands (2016--2020)
-* MSc, Biomedical Engineering, Amirkabir University of Technology, Tehran, Iran (2006--2009)
-* BSc, Mechanical Engineering, Sharif University of Technology, Tehran, Iran (2000--2006)
+*PhD, Surgical Robotics*, University of Twente, Enschede | 2025 +
+*MSc, Biomedical Engineering*, Amirkabir University of Technology, Tehran | 2009 +
+*BSc, Mechanical Engineering*, Sharif University of Technology, Tehran | 2006
 
-== Selected Patents, Grants & Publications
+== Publications
 
-* Patent: "MRI-Compatible Surgery Assistant Robot" (IR 66064)
-* Patent: "Drugs Injection Smart Robot" (IR 100300872)
-* Grants & Consortia: EU Horizon 2020 MURAB (EUR 4.34M), PneuARMM Pioneers in Healthcare (EUR 70K, UT/MST), PanoSurg Pioneers in Healthcare (EUR 50K, UT/ZGT).
-* Publications: Peer-reviewed articles in IEEE RA-L, IEEE ICRA, and Rapid Prototyping Journal on PneuAct MRI-compatible pneumatic actuation and additive-manufacturing surface friction.
+* _Magnetic Resonance Compatible Pneumatic Actuators for Surgical Robotics_. PhD thesis, University of Twente, 2025. https://doi.org/10.3990/1.9789036565547[doi:10.3990/1.9789036565547]
+* _PneuAct-II: Hybrid Manufactured Electromagnetically Stealth Pneumatic Stepper Actuator_. IEEE Robotics and Automation Letters, 2020. https://doi.org/10.1109/lra.2020.2974652[doi:10.1109/lra.2020.2974652]
+* _Frictional characteristics of Fusion Deposition Modeling (FDM) manufactured surfaces_. Rapid Prototyping Journal, 2020. https://doi.org/10.1108/rpj-06-2019-0171[doi:10.1108/rpj-06-2019-0171]
+* _Introducing PneuAct: Parametrically-Designed MRI-Compatible Pneumatic Stepper Actuator_. IEEE ICRA, 2018. https://doi.org/10.1109/icra.2018.8462697[doi:10.1109/icra.2018.8462697]
+* _Primary design of MRI compatible needle for the purpose of soft tissue insertion_. ICBME, 2010. https://doi.org/10.1109/icbme.2010.5705002[doi:10.1109/icbme.2010.5705002]
+
+== Patents
+
+* _MRI Compatible Surgery Assistant Robot_. Iran, 2009. With M. Rostami, S. Hajizadeh Farkoush and A. Salimi.
+* _Radio Drug Injection Robot_. Iran, 2011. Co-inventor, with M. H. Salimi.
+
+== Skills
+
+[cols="1,4",frame=none,grid=none]
+|===
+|*Equipment* |DUV, EUV and High-NA EUV lithography, optical metrology, wafer stage parts, cleanroom tooling
+|*Process* |ASML product generation process (PGP), requirements, design reviews (PDR, CDR), technical product documentation, supplier qualification
+|*Engineering* |Flexures, fatigue, surface treatment, thermal and flow calculations, leak and particle tests, hardware-in-the-loop
+|*Software* |Siemens NX, NXOpen, Teamcenter, ANSYS, MATLAB, Python, C#
+|*Languages* |English (professional), Dutch (A2), Persian (native)
+|===

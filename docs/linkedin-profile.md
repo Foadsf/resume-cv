@@ -1,121 +1,99 @@
-# LinkedIn Profile & Executive Positioning Kit - Foad S. Farimani, PhD
+# LinkedIn text - Foad S. Farimani, PhD
 
-Ready-to-paste, public-safe LinkedIn copy synchronized with the 11 role-targeted resumes and CVs in this repository. Written in a direct, senior engineering voice with zero hype and zero confidential disclosures.
+Text to paste into LinkedIn, in the same tone and with the same facts as the resumes and CVs.
 
----
+## 1. Headline
 
-## 1. Headline Options (Pick Based on Primary Search Lane)
+Pick one:
 
-1. **Broad Senior Systems, Venture & Semiconductor Lead (Active Live Headline)**
-   `Co-founder (NovoSurface B.V., PneuRobotics) & System Lead Engineer (PhD) | ASML DUV/EUV/High-NA, Surface Integrity & Precision Mechatronics`
+1. `Co-founder at NovoSurface | System Lead Engineer at NTS | PhD in surgical robotics`
+2. `Surface treatment and precision mechanics | Co-founder at NovoSurface | System Lead Engineer at NTS`
+3. `Robotics hardware and mechatronics | Inventor of the PneuAct air motor | System Lead Engineer at NTS`
+4. `Research funding, R&D and precision machines | Co-founder at NovoSurface | PhD`
 
-2. **Surface Treatment & Precision Manufacturing Specialist**
-   `Surface Treatment Competence Chair & System Lead Engineer (PhD) | Fatigue Forensics, EUV Flexures & Precision Finishing (ASML / KLA)`
+## 2. About
 
-3. **Robotics Hardware & Mechatronics Builder**
-   `Robotics Hardware & Mechatronics Lead (PhD) | Patented 850 RPM MRI Actuators · ASML High-NA Tooling & HIL Validation`
+I'm a mechanical engineer in the Netherlands. I co-founded NovoSurface, where we finish precision metal parts, and I work as a system lead engineer at NTS.
 
-4. **R&D Strategy, Grants & Independent Consulting**
-   `PhD Systems Engineer & R&D Strategist | EU/Dutch Grant Architecture (Horizon, Chips JU, NXTGEN) · Precision Hardware & V&V`
+Since 2020 I've worked on parts, tooling and test equipment for chip-making machines, first at VDL ETG and then at NTS. One problem I enjoyed was a set of leaf springs that kept breaking too early. The cause was the thin damaged layer that wire cutting leaves behind. Polishing it off and hardening the surface doubled their life, and got me hooked on surfaces. At NTS I chaired the surface treatment competence and started the research funding programme.
 
----
+Before that I built robots that work inside MRI scanners. For my PhD at the University of Twente I invented PneuAct, a 3D-printed motor that runs on air. It was published at IEEE ICRA and in IEEE RA-L, Hackaday wrote about it, and I co-founded PneuRobotics to take it further. I also co-wrote the winning proposal for MURAB, a Horizon 2020 project on robot-assisted breast biopsy, and was its deputy coordinator and interim project manager.
 
-## 2. About Section (Ready to Paste)
+I publish my own engineering software on GitHub, where my projects have more than 1,500 stars.
 
-I turn hard physical constraints into qualified hardware, repeatable engineering systems, and funded R&D programs.
+Website: https://foadsf.github.io/ | Email: f.s.farimani@gmail.com
 
-Over the past 10+ years across ASML's Tier-1 semiconductor supply chain (NTS Development & Engineering, VDL ETG Technology & Development) and Dutch academic surgical robotics (University of Twente, TU Eindhoven), my work has sat where first-principles mechanics meets system integration, surface engineering, and deep-tech ventures.
+## 3. Featured
 
-Selected highlights:
-- Co-founder of NovoSurface B.V. (novosurface.nl), focused on precision electrochemical surface treatment and finishing for high-tech metal components, and co-founder of PneuRobotics, commercializing MRI-compatible pneumatic surgical robotics.
-- Doubled fatigue life (2x) on High-NA EUV (EXE:5000) Inconel 718 folded leaf springs by tracing cracks to wire-EDM recast damage and championing plasma polishing + Kolsterising (K33), credited at the ASML Technology Conference 2024.
-- Chaired the NTS Surface Treatment Competence across ASML and KLA (14+ European suppliers screened, Super Invar 32-5 electroless nickel plating, Tribobond 55 PVD triage, YieldStar 500 Stavax recast plan, Surface Treatment Lab business case).
-- Delivered qualification tooling, cleanroom hardware, and HIL validation across five ASML platforms (TWINSCAN NXT, NXE:3800, EXE:5000, EXE:5200, YieldStar 500), including leading a multi-engineer EXE:5000 Cable Slab tooling team and mockup architecture for a Safety PLC Emulator.
-- Architected NTS's Research Funding Initiative (~40 EU/Dutch R&D calls, 634-triple RDF/OWL 2 knowledge graph, 4 consortium pilots), co-initiated the Mechanical Engineering competence cluster (FEA/CAE, Fluidics/Pneumatics), and helped guide the software department's SVN-to-Git migration.
-- Invented PneuAct (PhD, University of Twente): a fully 3D-printed, non-magnetic, lubricant-free 850 RPM MRI-safe pneumatic stepper actuator (IEEE ICRA & RA-L, Hackaday, 2 robotics patents). Co-authored EU H2020 MURAB (EUR 4.34M; Deputy Coordinator & Interim PM), PIHC PneuARMM (EUR 70K), and PanoSurg (EUR 50K), and supervised 32 academic collaborators across UT, TU/e, and Amirkabir.
-- Open-source engineering builder (168 original GitHub repos): freecad-nxstyle, Katydid, freecad-strata, CanonCAD, octalab/octc, pyvsm, pdae-asymp, microtopos, holoscope, c99gui, and barellm.
+1. Website: https://foadsf.github.io/
+2. NovoSurface: https://novosurface.nl/
+3. PneuAct on Hackaday: https://hackaday.com/2018/07/26/an-mri-safe-3d-printed-pneumatic-stepper-motor/
+4. GitHub: https://github.com/Foadsf
 
-Website & full portfolio: https://foadsf.github.io/ | Academic collaborations: https://foadsf.github.io/collaborations/ | GitHub: https://github.com/Foadsf | Contact: f.s.farimani@gmail.com
+## 4. Experience
 
----
+### Co-founder | NovoSurface B.V.
 
-## 3. Featured Section Blueprint (Pin Top 3-4 Items)
-
-1. **Personal Website & Portfolio (`foadsf.github.io`)** - Canonical overview of semiconductor systems, NovoSurface B.V., PneuAct / PneuRobotics, engineering foundations, and role-targeted CVs.
-2. **GitHub Engineering & Resume Portfolio (`github.com/Foadsf`)** - Highlights 240 public repositories (1,590+ stars) spanning CAD/CAE automation, Python/C# tooling, and FreeCAD/NX workflows.
-2. **PneuAct MRI-Compatible Actuator (IEEE RA-L / ICRA + Hackaday Feature)** - Instant visual proof of original hardware invention.
-3. **ASML Technology Conference 2024 Summary Card (Public-Safe One-Pager)** - High-level story of solving the 280 MPa flexure fatigue paradox and achieving 2x lifetime without disclosing confidential details.
-4. **Role-Targeted CV PDF** - Link or upload the PDF matching your active job lane (`v1-systems-rd`, `v6-surface-treatment-materials`, `v7-semiconductor-equipment`, or `v10-robotics-hardware`).
-
----
-
-## 4. Experience Blocks (Ready to Paste)
+Metal parts often fail at the surface first. At NovoSurface we use electrochemistry to make surfaces smoother and cleaner without changing the shape of the part. I look after the engineering side and work with our research and industry partners.
 
 ### System Lead Engineer | NTS Development & Engineering
-*Mar 2022 - Present | Hengelo & Eindhoven, Netherlands*
 
-System-level engineering, qualification tooling, competence leadership, and R&D strategy across ASML's DUV, EUV, and High-NA supply chain and global optical metrology OEMs.
+*Mar 2022 - Present | Hengelo, Netherlands*
 
-- Resolved recurring fatigue failures on ASML EXE:5000 Inconel 718 folded leaf springs by tracing crack initiation to wire-EDM recast damage and championing plasma polishing + Kolsterising (K33), validating 2x life on actual leaf springs (credited at ASML Technology Conference 2024).
-- Appointed Chair of the NTS Surface Treatment Competence: built an MS Access / SharePoint supplier database, screened 14+ European suppliers via controlled Inconel 718 coupon trials, advised on KLA Super Invar 32-5 high-P electroless nickel plating, ASML Tribobond 55 PVD coating defects, and YieldStar 500 Stavax EDM recast removal, and authored the Surface Treatment Laboratory (STL) R&D business case.
-- Led qualification-tooling workstreams (QTool Refurbishment, M90, NXT E-pin QTool, EXE:5000 E-pin QTool) linking automated pressure decay, particle validation, Golden Sample calibration, DAQ, and HMI guidelines; delivered M90 glue tooling, EXE:5000 cooling-plate testing, and EXE:5200 SCFS sensor assembly system engineering.
-- Led mockup architecture and cross-team alignment for the Safety PLC Emulator hardware-in-the-loop workstream (May 2025 refactoring milestone); introduced MBSE/PGP practices (INCOSE Sig-MBSE) and championed SVN-to-Git modernization.
-- Architected the Research Funding Initiative (RFI): built a ranking framework and 634-triple RDF/OWL 2 knowledge graph screening ~40 EU/Dutch R&D calls into four consortium pilots (Hummink, RUG Cryo-Stage, NXTGEN MBD/PMI viewer, Fraunhofer FIP); represented NTS in ASML Technology Angels.
-- Co-initiated the Mechanical Engineering competence cluster, co-founded the FEA/CAE team, initiated the Fluidics/Pneumatics team, and served as elected deputy secretary of the NTS D&E Works Council.
+- Chaired the surface treatment competence: compared European suppliers, set up a shared supplier database and advised project teams on polishing, plating and coatings.
+- Found out why a set of leaf springs kept breaking too early. Polishing and hardening the surface doubled their life, and ASML's engineers credited me with the idea.
+- Led work on the test equipment used to qualify modules, and on a mock-up for testing safety PLC software without the real machine.
+- Started NTS's research funding programme: screened about 40 Dutch and European calls and developed project ideas with universities and companies.
+- Co-founded the mechanical engineering, simulation and fluidics competences.
 
 ### Lead Mechanical Engineer | VDL ETG Technology & Development
+
 *Jul 2020 - Feb 2022 | Hengelo, Netherlands*
 
-Precision mechanics, multi-engineer tooling leadership, compliant mechanisms, and full ASML release execution across EUV and metrology platforms.
-
-- Led a multi-engineer team executing ASML EXE:5000 Cable Slab integration tooling across four coupled subtools (assembly fixture, CSI hose preforming tool, POMO shape molds, hose jacket tooling), guiding the program from inherited CAD interfaces through supplier DFM, machined hardware, and first validated cable bends.
-- Engineered micron-scale Z-direction compliant leaf springs for YieldStar 500 optical fiducials using parametric MATLAB stiffness scripts, Maxima worksheets, and Siemens NX structural FEA.
-- Matured NXE:3800 wafer-stage source heat shields and defectivity shields through analytical thermal calculations (wxMaxima), RCW/LCW flow checks, bolt calculations, ANSYS thermal reviews, and full ASML release closure (PDR, CDR, PIR, TPD/PMI, 12NC/BOM).
-- Delivered early mechanical feasibility on ATCM installation guiding and EXE:5000 VES 3-bellow vs. 4-bellow force decouplers (COMVAT supplier data, pressure drop, ANSYS/APDL); automated Siemens NX workflows via NXOpen (C#/Python) and initiated the VDL ETG NX engineering community.
+- Led a team of engineers designing the tooling for a cable and hose assembly in an EUV machine, up to the first bent cables.
+- Worked on leaf springs for optical parts and took heat shields for an EUV wafer stage through calculations, design reviews and release for manufacturing.
+- Automated repeated CAD work in Siemens NX with C# and Python, and started the NX user group.
 
 ### Co-founder | PneuRobotics
-*Enschede / Apeldoorn, Netherlands*
 
-- Co-founded PneuRobotics to translate and commercialize MRI-compatible pneumatic actuation and surgical-robotics technologies originating from doctoral research (PneuAct) alongside translational clinical projects such as PneuARMM with the University of Twente and Medisch Spectrum Twente.
+Started to bring the air-powered motors and robots from my PhD to hospitals.
 
-### PhD Researcher, Surgical Robotics | University of Twente
+### Researcher and PhD candidate, surgical robotics | University of Twente
+
 *2014 - 2020 | Enschede, Netherlands*
 
-Surgical Robotics Laboratory (SRL) & Robotics and Mechatronics (RAM).
+- Invented PneuAct, a 3D-printed stepper motor that runs on air and works inside MRI scanners.
+- Co-wrote the winning proposal for MURAB, a Horizon 2020 project on robot-assisted breast biopsy, and served as its deputy coordinator and interim project manager.
+- Helped win Pioneers in Healthcare funding for PneuARMM, a robot arm for lung procedures (MST, Enschede), and PanoSurg, 3D views from bladder endoscopy (ZGT, Hengelo).
+- Set up and ran the rapid prototyping lab and supervised around twenty BSc and MSc students.
 
-- Invented PneuAct, a fully 3D-printed, non-magnetic, lubricant-free 850 RPM pneumatic stepper actuator safe inside MRI scanners (two robotics patents, IEEE ICRA & RA-L publications, Hackaday feature).
-- Contributed to the EU Horizon 2020 MURAB robotic biopsy consortium (EUR 4.34M budget; KUKA safety & Elmer FEM tissue modeling), PneuARMM (EUR 70K Pioneers in Healthcare grant with MST Enschede), and PanoSurg (EUR 50K award with ZGT Hengelo).
-- Built and ran the Rapid Prototyping Laboratory (Stratasys Fortus 250mc, CNC, Fusion 360 CAM/Python G-code, laser cutter) and supervised 15+ MSc/BSc thesis students.
+### Researcher | Eindhoven University of Technology
 
-### Junior Researcher, Surgical Robotics | Eindhoven University of Technology (TU/e)
-*Aug 2012 - Feb 2014 | Eindhoven, Netherlands*
+*2012 - 2014 | Eindhoven, Netherlands*
 
-Control Systems Technology group (Prof. Maarten Steinbuch).
+- Developed McRobot further, a needle robot that sits on the patient, and designed an MRI-compatible force sensor.
 
-- Designed biomimetic patient-mounted MRI/CT-compatible thorax intervention mechanisms, Simulink control loops, and a compliant MRI/CT force cell.
+### Research assistant | Amirkabir University of Technology
 
-### MSc Research Assistant, Motion Analysis Lab | Amirkabir University of Technology
 *2006 - 2009 | Tehran, Iran*
 
-- Designed, simulated, and prototyped tendon-actuated MRI/CT needle-insertion robots with remote-center-of-motion (RCM) kinematics; co-supervised 6+ students, co-authored 4 peer-reviewed publications, and earned 2 robotics patents.
+- Co-invented McRobot, a needle robot for use in MRI and CT scanners, which led to a patent.
 
-### Lead Mechanical Engineer & Project Manager | Deble Co.
+### Team lead | Deble Co.
+
 *2004 - 2005 | Tehran, Iran*
 
-- Led a multidisciplinary team designing and prototyping a robotic plaster (gatch) 3D-printing gantry across SolidWorks architecture, CATIA multidomain dynamics, ANSYS structural FEA, and extrusion trials (alongside B.Sc. Mechanical Engineering at Sharif University of Technology, with internships at ACECR-Sharif and Saipa Press).
+- Led a small team building a machine that 3D-printed with plaster, alongside my bachelor's at Sharif University of Technology.
 
----
+## 5. Skills to pin
 
-## 5. Skills & Recruiter Keyword Matrix
-
-**Top 10 Priority Skills to Pin:**
-1. Systems Engineering (ASML PGP / V-Model / MBSE)
-2. Precision Mechanical Engineering & Compliant Mechanisms
-3. Surface Treatment & Fatigue Failure Analysis
-4. Semiconductor Equipment & Lithography (DUV / EUV / High-NA)
-5. Qualification Tooling (QTool) & Hardware-in-the-Loop (HIL)
-6. Siemens NX & NXOpen Automation
-7. Finite Element Analysis (ANSYS / NX FEA / Elmer FEM)
-8. Python & C# / .NET Engineering Software
-9. Robotics Hardware & Novel Actuators
-10. EU & Dutch R&D Grant Strategy (Horizon Europe, Chips JU, NXTGEN)
+1. Systems engineering
+2. Mechanical engineering
+3. Surface treatment
+4. Semiconductor equipment
+5. Failure analysis
+6. Siemens NX
+7. Finite element analysis (ANSYS)
+8. Python and C#
+9. Robotics
+10. Research funding (Horizon Europe, Chips JU)
